@@ -36,3 +36,15 @@ test('preserve header to Insights divider while later sections stay borderless',
  assert.ok(!html.includes('#content > section { border-top: 0; }'));
  assert.match(html,/section \{[^}]*border-top: \.5px solid var\(--line\)/);
 });
+
+test('player graphics and timing font ship locally with both entry points and daily renders', () => {
+  const read = file => fs.readFileSync(new URL('../' + file, import.meta.url), 'utf8');
+  const {date} = JSON.parse(read('audio/manifest.json'));
+  const rendered = buildHtml([{date}]);
+  for (const html of [rendered, read('index.html'), read('listen.html')]) {
+    if (!html.includes('id="listen"')) continue;
+    const files = new Set(html.match(/audio\/player\/[\w.-]+\.(?:svg|woff2)/g));
+    assert.equal(files.size, 7);
+    for (const file of files) assert.ok(fs.statSync(new URL('../' + file, import.meta.url)).size > 0, file);
+  }
+});

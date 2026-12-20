@@ -107,10 +107,16 @@
     a, summary, .date-trigger { transition: color 160ms cubic-bezier(.22,1,.36,1); }
     summary:hover, a:hover { color: var(--ink); }
     @media (max-width: 640px) { h3 { font-size: 16px; } }
-/* Center both states without adding a click-blocking overlay across the page. */
+@font-face {
+  font-family:"Roboto Mono";
+  src:url("audio/player/roboto-mono-latin-400-normal.woff2") format("woff2");
+  font-weight:400;
+  font-display:swap;
+}
+/* The floating surface alone intercepts taps, leaving the page scrollable. */
 .listen-slot {
-  --inset:max(20px,env(safe-area-inset-left),env(safe-area-inset-right));
-  --offset:max(28px, env(safe-area-inset-bottom));
+  --inset:max(14px,env(safe-area-inset-left),env(safe-area-inset-right));
+  --offset:max(14px,env(safe-area-inset-bottom));
   position:fixed;
   left:0;
   right:0;
@@ -123,7 +129,7 @@
 }
 .listen-slot[hidden],.pod [hidden] {display:none !important}
 .pod {
-  --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+  --mono:"Roboto Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
   --warm:#f1efe9;
   color:var(--ink);
   line-height:1.4;
@@ -131,85 +137,80 @@
 .pod button {font:inherit;background:none;padding:0;border:0;color:inherit;cursor:pointer}
 .pod button:focus-visible {outline:2px solid var(--moss);outline-offset:3px}
 .pod button:focus:not(:focus-visible){outline:none}
-.pod button svg {width:18px;height:18px;flex:none}
-.pod-line,.listen-trigger,.pod-select,.transport,.pod-timeline {display:flex;align-items:center}
+.pod img {display:block;flex:none}
+.pod-line,.listen-trigger,.pod-select,.pod-timeline {display:flex;align-items:center}
 .pod .listen-trigger {
   text-decoration:none;
   justify-content:center;
-  gap:8px;
-  padding:0 18px 0 16px;
+  gap:6px;
+  width:77px;
   height:44px;
+  padding:0 12px 0 10px;
   background:#fff;
   color:var(--ink);
-  border:0.5px solid rgba(36,35,32,.16);
-  border-radius:24px;
-  font-size:14px;
-  font-weight:500;
+  border-radius:22px;
+  font:500 14px/1.4 "PingFang SC",sans-serif;
+  white-space:nowrap;
   letter-spacing:.015em;
-  box-shadow:0 1px 3px #30241108,0 4px 14px #3024110e;
-  transition:box-shadow .18s,transform .18s;
+  box-shadow:inset 0 0 0 .5px #24232014,0 1px 3px #30241108,0 4px 14px #30241114;
+  transition:transform .18s;
 }
-.pod .listen-trigger svg {width:19px;height:19px;fill:currentColor}
-.pod .listen-trigger:hover{box-shadow:0 2px 4px #3024110a,0 5px 16px #30241114;transform:translateY(-1px)}
 .pod .listen-trigger:active{transform:scale(.98)}
 #pod-panel {
   position:relative;
   isolation:isolate;
-  width:min(480px,calc(100vw - 2 * var(--inset)));
+  width:min(365px,calc(100vw - 2 * var(--inset)));
   max-width:100%;
-  padding:8px 16px 15px;
-  background:var(--paper);
-  border:.5px solid #29241520;
-  border-radius:20px;
-  box-shadow:0 2px 5px #3024110a,0 10px 36px #3024111c;
+  padding:11px 14.5px 13px;
+  background:#fff;
+  border-radius:28px;
+  box-shadow:inset 0 0 0 .5px #29241514,0 2px 5px #3024110a,0 2px 40px #3024110f;
   transform-origin:center bottom;
   animation:pod-in .20s ease-out;
 }
-/* Keep the continuous corners at a fixed size on short and tall panels.
-   The vector stroke also avoids rounding a half pixel up on 1x screens. */
-@supports (border-image-width: 32px) {
-  #pod-panel {background:transparent;border-color:transparent}
+/* Nine-slice the smooth corners so their curvature survives narrow screens. */
+@supports (border-image-width: 45px) {
+  #pod-panel {background:transparent}
   #pod-panel::before {
     content:"";
     position:absolute;
-    inset:-.5px;
+    inset:0;
     pointer-events:none;
     z-index:-1;
-    border-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cpath fill='%23fcfbf9' stroke='%23292415' stroke-opacity='.125' stroke-width='.5' d='M31 .25H49C61 .25 66.8 .9 71.1 3.2C73.6 4.5 75.5 6.4 76.8 8.9C79.1 13.2 79.75 19 79.75 31V49C79.75 61 79.1 66.8 76.8 71.1C75.5 73.6 73.6 75.5 71.1 76.8C66.8 79.1 61 79.75 49 79.75H31C19 79.75 13.2 79.1 8.9 76.8C6.4 75.5 4.5 73.6 3.2 71.1C.9 66.8 .25 61 .25 49V31C.25 19 .9 13.2 3.2 8.9C4.5 6.4 6.4 4.5 8.9 3.2C13.2 .9 19 .25 31 .25Z'/%3E%3C/svg%3E") 32 fill / 32px;
+    border-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Cpath fill='white' stroke='%23292415' stroke-opacity='.08' stroke-width='.5' d='M44.8 .25H55.2C70.9 .25 78.75 .25 84.75 3.28A27.75 27.75 0 0 1 96.72 15.25C99.75 21.25 99.75 29.1 99.75 44.8V55.2C99.75 70.9 99.75 78.75 96.72 84.75A27.75 27.75 0 0 1 84.75 96.72C78.75 99.75 70.9 99.75 55.2 99.75H44.8C29.1 99.75 21.25 99.75 15.25 96.72A27.75 27.75 0 0 1 3.28 84.75C.25 78.75 .25 70.9 .25 55.2V44.8C.25 29.1 .25 21.25 3.28 15.25A27.75 27.75 0 0 1 15.25 3.28C21.25 .25 29.1 .25 44.8 .25Z'/%3E%3C/svg%3E") 45 fill / 45px;
   }
 }
-.pod-line {gap:6px;margin:0 -7px 5px 1px}
-.pod-picker {position:relative;max-width:100%;min-width:0}
-.pod button.pod-select {gap:8px;height:36px;max-width:100%;white-space:nowrap;font-weight:550}
-.pod button.pod-select:hover,.pod button.pod-select[aria-expanded=true] {color:var(--oxblood)}
-.pod .chapter {margin-right:auto}
+.pod-line {gap:6px;height:36px}
+.pod-picker {position:relative;min-width:0}
+.pod button.pod-select {justify-content:center;height:36px;max-width:100%;white-space:nowrap;font-weight:600}
+.pod .chapter {flex:1;display:flex;justify-content:center}
 .pod .chapter-name {overflow:hidden;text-overflow:ellipsis}
-.pod .chapter .signal {color:var(--oxblood);width:16px;height:16px}
-.pod .chapter .signal + span + svg {color:var(--muted);width:16px;height:16px;margin-left:-5px}
-.pod .chapter [aria-expanded=true] svg:last-child {transform:rotate(180deg)}
-.pod.is-playing .signal {animation:pod-beat 1.5s ease-in-out infinite}
+.pod .chapter img {transform:rotate(90deg)}
+.pod .chapter [aria-expanded=true] img {transform:rotate(180deg)}
 .pod .speed {flex:none}
-.pod .speed .pod-select {
-  min-width:50px;
+.pod .speed .pod-select,.pod .pod-close {
+  position:relative;
+  display:grid;
+  place-items:center;
+  width:41px;
   height:28px;
-  padding:0 9px;
-  background:var(--warm);
-  border-radius:16px;
-  justify-content:center;
+  background:#f1efe980;
+  color:var(--muted);
+  border-radius:14px;
   font-size:12px;
+  font-weight:600;
   font-variant-numeric:tabular-nums;
 }
-.pod .pod-close {display:grid;place-items:center;flex:none;width:34px;height:34px;color:var(--muted);border-radius:50%}
-.pod .pod-close:hover {color:var(--ink);background:var(--warm)}
-.pod .pod-close svg {width:20px;height:20px}
+.pod .speed .pod-select::before,.pod .pod-close::before {content:"";position:absolute;inset:-8px 0}
+.pod .speed .pod-select:is(:hover,[aria-expanded=true]),.pod .pod-close:hover {background:var(--warm);color:var(--ink)}
 .pod-menu {
   position:absolute;
   z-index:2;
   bottom:calc(100% + 15px);
-  left:-14px;
+  left:50%;
+  transform:translateX(-50%);
   width:min(320px,calc(100vw - 2 * var(--inset) - 8px));
-  max-height:min(340px,52vh);
-  max-height:min(340px,calc(100dvh - var(--offset) - 135px));
+  max-height:min(50vh,360px,calc(100dvh - var(--offset) - 135px));
   overflow:auto;
   overscroll-behavior:contain;
   padding:5px;
@@ -217,10 +218,9 @@
   background:var(--paper);
   box-shadow:0 6px 28px #3830211c;
   border:1px solid var(--line);
-  animation:pod-in .13s ease-out;
 }
-.speed .pod-menu {width:104px;left:auto;right:0;bottom:calc(100% + 19px)}
-.pod-menu button{display:flex;gap:10px;align-items:center;justify-content:space-between;position:relative;width:100%;min-height:37px;text-align:left;padding:8px 32px 8px 10px;border-radius:7px;color:var(--secondary);font-size:13px}
+.speed .pod-menu {width:104px;left:0;transform:none;bottom:calc(100% + 19px)}
+.pod-menu button{display:flex;gap:10px;align-items:center;justify-content:space-between;position:relative;width:100%;min-height:42px;text-align:left;padding:8px 32px 8px 10px;border-radius:7px;color:var(--secondary);font-size:13px}
 .pod-menu button::after{content:'';position:absolute;right:13px;top:50%;width:5px;height:10px;transform:translateY(-60%) rotate(45deg);border:solid transparent;border-width:0 1.45px 1.45px 0}
 .pod-menu button[aria-pressed=true]::after {border-color:var(--oxblood)}
 .pod-menu button[aria-pressed=true] {color:var(--ink);font-weight:550;background:var(--warm)}
@@ -240,61 +240,50 @@
   --media-button-icon-width:24px;
   --media-control-padding:0;
 }
-.transport {gap:2px;width:100%}
-.transport > :not(.pod-timeline){flex:none;width:38px;height:38px;border-radius:50%;cursor:pointer}
-.transport svg {width:24px;height:24px;fill:var(--ink)}
-.transport .seek-icon {width:26px;height:26px;color:var(--ink);fill:none}
-.seek-icon path {stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.seek-icon text {fill:currentColor;font:600 11px -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.45px;text-anchor:middle}
-.transport .pod-play {--media-control-background:var(--ink);--media-control-hover-background:#484640;--media-button-icon-height:22px;--media-button-icon-width:22px;margin-right:7px;width:40px;height:40px}
-.pod-play svg {width:22px;height:22px;fill:var(--paper)}
-.pod-play [slot=play] {transform:translateX(1px)}
-.pod-timeline {gap:10px;margin:0 2px 0 10px;flex:1 1 auto;min-width:0;color:var(--secondary);font:11.5px/1 var(--mono);font-variant-numeric:tabular-nums}
+.transport {
+  display:grid;
+  grid-template-columns:1fr 53px 44px 53px 1fr;
+  grid-template-rows:32px 46px;
+  place-items:center;
+}
+.transport > :not(.pod-timeline){width:38px;height:38px;border-radius:50%;cursor:pointer}
+.transport media-seek-backward-button {grid-area:2/2;justify-self:start}
+.transport media-seek-forward-button {grid-area:2/4;justify-self:end}
+.seek-icon {display:grid;place-items:center;color:var(--muted);font:600 10.21px/12px -apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:-.42px}
+.seek-icon > * {grid-area:1/1}
+.seek-icon span {transform:translateY(1.4px)}
+.transport .pod-play {grid-area:2/3;--media-control-background:var(--ink);--media-control-hover-background:#484640;--media-button-icon-height:22px;--media-button-icon-width:22px;width:44px;height:44px}
+.pod-play [slot=play] {width:22px;height:22px;fill:var(--paper);transform:translateX(1px)}
+.pod-timeline {grid-area:1/1/2/6;justify-self:stretch;gap:10px;min-width:0;color:var(--muted);font:11.5px/14px var(--mono);font-variant-numeric:tabular-nums}
+.pod-timeline span {min-width:35px;text-align:center}
 .pod media-time-range {
-  flex:auto;min-width:30px;height:36px;cursor:pointer;
+  flex:auto;min-width:30px;height:32px;cursor:pointer;
   --media-range-padding:0;
-  --media-range-track-background:#dedbd5;
+  --media-range-track-background:#dedbd580;
   --media-range-track-height:4px;
   --media-range-track-border-radius:4px;
-  --media-range-bar-color:var(--oxblood);
-  --media-range-thumb-background:var(--oxblood);
+  --media-range-bar-color:var(--ink);
+  --media-range-thumb-background:var(--ink);
   --media-range-thumb-width:10px;
   --media-range-thumb-height:10px;
-  --media-time-range-buffered-color:#d4cfc5;
+  --media-time-range-buffered-color:#2423201a;
   --media-control-hover-background:transparent;
   --media-preview-time-display-background:var(--ink);
   --media-preview-time-display-color:var(--paper);
 }
-.pod media-time-range:hover{--media-range-thumb-width:12px;--media-range-thumb-height:12px}
-.pod .duration {color:var(--muted)}
 .pod .pod-error {padding-top:6px;color:var(--oxblood);font-size:12px}
 .pod .pod-error button{text-decoration:underline;text-underline-offset:3px}
 html:has(.listen-slot:not([hidden])) {--player-space:calc(96px + env(safe-area-inset-bottom));scroll-padding-bottom:var(--player-space)}
-html:has(.pod[data-state=open]) {--player-space:calc(168px + env(safe-area-inset-bottom))}
+html:has(.pod[data-state=open]) {--player-space:calc(196px + env(safe-area-inset-bottom))}
 body:has(.listen-slot:not([hidden])) .shell {padding-bottom:var(--player-space)}
 @keyframes pod-in {from{opacity:0;transform:translateY(5px) scale(.98)}to{opacity:1;transform:none}}
-@keyframes pod-beat {0%,100%{transform:scaleY(.79)}45%{transform:scaleY(1)}65%{transform:scaleY(.56)}}
-@media(max-width:540px) {
-  .listen-slot {--inset:max(14px,env(safe-area-inset-left),env(safe-area-inset-right));--offset:max(14px,env(safe-area-inset-bottom))}
-  #pod-panel {width:calc(100vw - 2 * var(--inset));padding:6px 14px 12px}
-  .pod-line {margin-bottom:0}
-  .pod .chapter .pod-select {gap:6px}
-  .pod .pod-menu button {min-height:42px}
-  .pod .pod-menu {max-height:min(320px,calc(100dvh - var(--offset) - 175px))}
-  .transport {display:grid;grid-template-columns:1fr 48px 64px 48px 1fr;grid-template-rows:32px 46px;gap:0;justify-items:center}
-  .pod-timeline {grid-area:1/1/2/6;justify-self:stretch;margin:0;gap:10px}
-  .transport .pod-play {grid-area:2/3;margin:0;width:44px;height:44px}
-  .transport media-seek-backward-button {grid-area:2/2}
-  .transport media-seek-forward-button {grid-area:2/4}
-  html:has(.pod[data-state=open]) {--player-space:calc(196px + env(safe-area-inset-bottom))}
-}
 @media(prefers-reduced-motion:reduce){.pod,.pod *{animation:none!important;transition:none!important}}
-  #content .cue-target {cursor:pointer;scroll-margin:70px 0 155px}
+
+#content .cue-target {cursor:pointer;scroll-margin:70px 0 155px}
 #content .card.speaking > h3,#content .longform .speaking {color:#994536}
 .cue-jump:not(:focus-visible) {position:absolute;width:1px;height:1px;padding:0;border:0;clip-path:inset(50%);overflow:hidden}
 .cue-jump:focus-visible {float:right;color:#994536;background:transparent;border:0;outline:1px solid currentColor}
-#pod-panel .pod-menu{max-height:min(50vh,360px);overflow-y:auto}
-</style>
+  </style>
 </head>
 <body>
   <main class="shell">
@@ -315,43 +304,36 @@ body:has(.listen-slot:not([hidden])) .shell {padding-bottom:var(--player-space)}
 <div class="listen-slot" id="listen" data-date="2026-12-20" hidden>
   <div class="pod" data-state="closed" aria-label="本期音频" role="group">
     <a class="listen-trigger" role="button" href="audio/2026-12-20/story-02-8981b35e03.mp3?v=8981b35e03" aria-controls="pod-panel" aria-expanded="false">
-      <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M12 4C7.58172 4 4 7.58172 4 12H7C8.10457 12 9 12.8954 9 14V19C9 20.1046 8.10457 21 7 21H4C2.89543 21 2 20.1046 2 19V12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12V19C22 20.1046 21.1046 21 20 21H17C15.8954 21 15 20.1046 15 19V14C15 12.8954 15.8954 12 17 12H20C20 7.58172 16.4183 4 12 4ZM4 14V19H7V14H4ZM17 14V19H20V14H17Z"/></svg>
-      <span class="listen-label">听音频</span>
+      <img src="audio/player/headphones.svg" alt="" draggable="false">
+      <span>收听</span>
     </a>
     <div id="pod-panel" hidden>
       <div class="pod-line">
-        <div class="pod-picker chapter">
-          <button class="pod-select" type="button" aria-controls="chapter-menu" aria-expanded="false">
-            <svg class="signal" viewBox="0 0 20 20" width="17" height="17" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M2.5 8v4M6.25 4v12M10 2v16M13.75 6v8M17.5 8v4"/></svg>
-            <span class="chapter-name"></span>
-            <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M11.9999 10.8284L7.0502 15.7782L5.63599 14.364L11.9999 8L18.3639 14.364L16.9497 15.7782L11.9999 10.8284Z"/></svg>
-          </button>
-          <div class="pod-menu" id="chapter-menu" hidden></div>
-        </div>
         <div class="pod-picker speed">
           <button class="pod-select" type="button" title="播放速度" aria-expanded="false" aria-controls="speed-menu">1×</button>
           <div class="pod-menu" id="speed-menu" hidden></div>
         </div>
-        <button class="pod-close" type="button" aria-label="关闭播放器" title="关闭播放器"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M11.9997 10.5865L16.9495 5.63672L18.3637 7.05093L13.4139 12.0007L18.3637 16.9504L16.9495 18.3646L11.9997 13.4149L7.04996 18.3646L5.63574 16.9504L10.5855 12.0007L5.63574 7.05093L7.04996 5.63672L11.9997 10.5865Z"/></svg></button>
+        <div class="pod-picker chapter">
+          <button class="pod-select" type="button" aria-controls="chapter-menu" aria-expanded="false">
+            <span class="chapter-name"></span>
+            <img src="audio/player/chevron.svg" alt="" draggable="false">
+          </button>
+          <div class="pod-menu" id="chapter-menu" hidden></div>
+        </div>
+        <button class="pod-close" type="button" aria-label="关闭播放器" title="关闭播放器"><img src="audio/player/close.svg" alt="" draggable="false"></button>
       </div>
       <media-controller audio nohotkeys id="pod-controller">
         <audio slot="media" preload="none" playsinline></audio>
         <div class="transport">
           <media-play-button class="pod-play" notooltip>
             <svg aria-hidden="true" slot="play" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M19.376 12.4161L8.77735 19.4818C8.54759 19.635 8.23715 19.5729 8.08397 19.3432C8.02922 19.261 8 19.1645 8 19.0658V4.93433C8 4.65818 8.22386 4.43433 8.5 4.43433C8.59871 4.43433 8.69522 4.46355 8.77735 4.5183L19.376 11.584C19.6057 11.7372 19.6678 12.0477 19.5146 12.2774C19.478 12.3323 19.4309 12.3795 19.376 12.4161Z"/></svg>
-            <svg aria-hidden="true" slot="pause" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M6 5H8V19H6V5ZM16 5H18V19H16V5Z"/></svg>
+            <img slot="pause" src="audio/player/pause.svg" alt="" draggable="false">
           </media-play-button>
           <media-seek-backward-button seekoffset="15" title="后退 15 秒" notooltip>
-            <svg class="seek-icon" slot="icon" aria-hidden="true" viewBox="0 0 28 28">
-              <path transform="translate(28 0) scale(-1 1)" d="M21.75 8.8A10.25 10.25 0 1 1 14 5.25h2.25M13 2l3.25 3.25L13 8.5"/>
-              <text class="value" x="14" y="19.5">15</text>
-            </svg>
+            <span class="seek-icon" slot="icon" aria-hidden="true"><img src="audio/player/back.svg" alt="" draggable="false"><span>15</span></span>
           </media-seek-backward-button>
           <media-seek-forward-button seekoffset="15" title="前进 15 秒" notooltip>
-            <svg class="seek-icon" slot="icon" aria-hidden="true" viewBox="0 0 28 28">
-              <path d="M21.75 8.8A10.25 10.25 0 1 1 14 5.25h2.25M13 2l3.25 3.25L13 8.5"/>
-              <text class="value" x="14" y="19.5">15</text>
-            </svg>
+            <span class="seek-icon" slot="icon" aria-hidden="true"><img src="audio/player/forward.svg" alt="" draggable="false"><span>15</span></span>
           </media-seek-forward-button>
           <div class="pod-timeline">
             <span class="elapsed">00:00</span>
@@ -643,8 +625,7 @@ body:has(.listen-slot:not([hidden])) .shell {padding-bottom:var(--player-space)}
   });
   const pressed=(button,selected)=>button.setAttribute('aria-pressed',String(selected));
   function refreshTitle(){
-    const t=closedTime();
-    $('.listen-label').textContent = t>1?'继续收听':'听音频';
+    start.setAttribute('aria-label',closedTime()>1?'继续收听':'收听');
   }
   function rateUpdate(){
     try {audio.defaultPlaybackRate=rate; audio.playbackRate=rate}
@@ -718,7 +699,6 @@ body:has(.listen-slot:not([hidden])) .shell {padding-bottom:var(--player-space)}
     rateUpdate();
   }
   function active(on){
-    pod.classList.toggle('is-playing',on);
     if(session && opened) try {session.playbackState=on?'playing':'paused'} catch {}
   }
   function fail(){

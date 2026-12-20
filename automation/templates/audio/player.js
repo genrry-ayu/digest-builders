@@ -69,8 +69,7 @@
   });
   const pressed=(button,selected)=>button.setAttribute('aria-pressed',String(selected));
   function refreshTitle(){
-    const t=closedTime();
-    $('.listen-label').textContent = t>1?'继续收听':'听音频';
+    start.setAttribute('aria-label',closedTime()>1?'继续收听':'收听');
   }
   function rateUpdate(){
     try {audio.defaultPlaybackRate=rate; audio.playbackRate=rate}
@@ -100,7 +99,6 @@
     rateUpdate();
   }
   function active(on){
-    pod.classList.toggle('is-playing',on);
     if(session && opened) try {session.playbackState=on?'playing':'paused'} catch {}
   }
   function fail(){
