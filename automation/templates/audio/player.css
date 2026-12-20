@@ -25,6 +25,23 @@
   color:var(--ink);
   line-height:1.4;
 }
+/* Separate Figma fades behind the controls, extended to the device safe area. */
+.pod::before {
+  content:"";
+  position:fixed;
+  inset:auto 0 0;
+  z-index:-1;
+  pointer-events:none;
+  height:calc(44px + var(--offset));
+  background:url("audio/player/fade-closed.png") center top / 100% 58px no-repeat;
+  border-bottom:calc(var(--offset) - 14px) solid var(--canvas);
+  box-sizing:border-box;
+}
+.pod[data-state="open"]::before {
+  height:calc(233px + var(--offset));
+  background-image:url("audio/player/fade-open.png");
+  background-size:100% 247px;
+}
 .pod button {font:inherit;background:none;padding:0;border:0;color:inherit;cursor:pointer}
 .pod button:focus-visible {outline:2px solid var(--moss);outline-offset:3px}
 .pod button:focus:not(:focus-visible){outline:none}

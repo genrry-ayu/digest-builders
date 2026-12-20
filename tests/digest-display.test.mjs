@@ -43,8 +43,10 @@ test('player graphics and timing font ship locally with both entry points and da
   const rendered = buildHtml([{date}]);
   for (const html of [rendered, read('index.html'), read('listen.html')]) {
     if (!html.includes('id="listen"')) continue;
-    const files = new Set(html.match(/audio\/player\/[\w.-]+\.(?:svg|woff2)/g));
-    assert.equal(files.size, 7);
+    const files = new Set(html.match(/audio\/player\/[\w.-]+\.(?:svg|woff2|png)/g));
+    assert.equal(files.size, 9);
+    assert.ok(files.has('audio/player/fade-closed.png'));
+    assert.ok(files.has('audio/player/fade-open.png'));
     for (const file of files) assert.ok(fs.statSync(new URL('../' + file, import.meta.url)).size > 0, file);
   }
 });
