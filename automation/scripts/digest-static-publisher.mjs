@@ -2,7 +2,7 @@
 
 import { spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import { existsSync, realpathSync } from "node:fs";
+import { existsSync, readFileSync, realpathSync } from "node:fs";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { homedir } from "node:os";
 import { dirname, join, resolve } from "node:path";
@@ -300,7 +300,29 @@ async function readHistory() {
   return { version: 1, entries: [] };
 }
 
+// Only attach the recorded edition while it is in the visible archive.
+function audioPlayer(entries) {
+  const manifest = join(repoDir, "audio/manifest.json");
+  if (!existsSync(manifest)) return null;
+  const issue = JSON.parse(readFileSync(manifest, "utf8"));
+  const track = issue.variants?.["story-sohee"];
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(issue.date) || !entries.some(entry => entry.date === issue.date)
+      || track?.path !== "audio/story-sohee.mp3" || !existsSync(join(repoDir, track.path))) return null;
+  const template = file => readFileSync(join(scriptDir, "../templates/audio", file), "utf8");
+  return {
+    style: template("player.css"),
+    html: template("player.html").replace("{{date}}", issue.date)
+      .replaceAll("{{audio-url}}", track.path + "?v=" + encodeURIComponent(track.revision)),
+    script: `<script id="listen-data" type="application/json">${JSON.stringify(issue).replaceAll("<", "\\u003c")}</script>
+<script defer src="audio/media-chrome.js"></script>
+<script>
+${template("player.js")}
+</script>`,
+  };
+}
+
 function buildHtml(entries) {
+  const player = audioPlayer(entries);
   const dataJson = JSON.stringify(entries).replaceAll("</script", "<\\/script");
   return `<!doctype html>
 <html lang="zh-CN">
@@ -411,7 +433,7 @@ function buildHtml(entries) {
     a, summary, .date-trigger { transition: color 160ms cubic-bezier(.22,1,.36,1); }
     summary:hover, a:hover { color: var(--ink); }
     @media (max-width: 640px) { h3 { font-size: 16px; } }
-  </style>
+${player?.style || ""}  </style>
 </head>
 <body>
   <main class="shell">
@@ -428,7 +450,7 @@ function buildHtml(entries) {
       </div>
     </header>
     <div id="content"></div>
-  </main>
+  </main>${player ? "\n" + player.html : ""}
   <script>
     const DIGESTS = ${dataJson};
     let selectedDate = DIGESTS.map(d => d.date).sort().at(-1);
@@ -621,14 +643,17 @@ function buildHtml(entries) {
       }
       selectedDate = d.date;
       renderDates();
-      renderStats(d);
+      renderStats(d);${player ? `
+      const listen = document.getElementById("listen");
+      listen.hidden = listen.dataset.date !== d.date;
+      document.dispatchEvent(new Event("digest:date"));` : ""}
       document.getElementById('content').innerHTML = renderHighlights(d) + renderMatters(d) + renderArticles(d, 'blogs', 'Blogs') + renderArticles(d, 'podcasts', 'Podcasts');
       setupArticleFolds();
     }
     render();
     setupDatePicker();
   </script>
-</body>
+${player ? player.script + "\n" : ""}</body>
 </html>
 `;
 }

@@ -1,0 +1,167 @@
+/* Center both states without adding a click-blocking overlay across the page. */
+.listen-slot {
+  --inset:max(20px,env(safe-area-inset-left),env(safe-area-inset-right));
+  --offset:max(28px, env(safe-area-inset-bottom));
+  position:fixed;
+  left:0;
+  right:0;
+  margin:0 auto;
+  width:fit-content;
+  bottom:var(--offset);
+  max-width:calc(100% - 2 * var(--inset));
+  z-index:9;
+  font-size:13px;
+}
+.listen-slot[hidden],.pod [hidden] {display:none !important}
+.pod {
+  --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+  --warm:#f1efe9;
+  color:var(--ink);
+  line-height:1.4;
+}
+.pod button {font:inherit;background:none;padding:0;border:0;color:inherit;cursor:pointer}
+.pod button:focus-visible {outline:2px solid var(--moss);outline-offset:3px}
+.pod button:focus:not(:focus-visible){outline:none}
+.pod button svg {width:18px;height:18px;flex:none}
+.pod-line,.listen-trigger,.pod-select,.transport,.pod-timeline {display:flex;align-items:center}
+.pod .listen-trigger {
+  text-decoration:none;
+  justify-content:center;
+  gap:8px;
+  padding:0 18px 0 16px;
+  height:44px;
+  background:#fff;
+  color:var(--ink);
+  border:0.5px solid rgba(36,35,32,.16);
+  border-radius:24px;
+  font-size:14px;
+  font-weight:500;
+  letter-spacing:.015em;
+  box-shadow:0 1px 3px #30241108,0 4px 14px #3024110e;
+  transition:box-shadow .18s,transform .18s;
+}
+.pod .listen-trigger svg {width:19px;height:19px;fill:currentColor}
+.pod .listen-trigger:hover{box-shadow:0 2px 4px #3024110a,0 5px 16px #30241114;transform:translateY(-1px)}
+.pod .listen-trigger:active{transform:scale(.98)}
+#pod-panel {
+  width:min(480px,calc(100vw - 2 * var(--inset)));
+  max-width:100%;
+  padding:8px 16px 15px;
+  background:var(--paper);
+  border:1px solid #29241520;
+  border-radius:18px;
+  box-shadow:0 2px 5px #3024110a,0 10px 36px #3024111c;
+  transform-origin:center bottom;
+  animation:pod-in .20s ease-out;
+}
+.pod-line {gap:6px;margin:0 -7px 5px 1px}
+.pod-picker {position:relative;max-width:100%;min-width:0}
+.pod button.pod-select {gap:8px;height:36px;max-width:100%;white-space:nowrap;font-weight:550}
+.pod button.pod-select:hover,.pod button.pod-select[aria-expanded=true] {color:var(--oxblood)}
+.pod .chapter {margin-right:auto}
+.pod .chapter-name {overflow:hidden;text-overflow:ellipsis}
+.pod .chapter .signal {color:var(--oxblood);width:16px;height:16px}
+.pod .chapter .signal + span + svg {color:var(--muted);width:16px;height:16px;margin-left:-5px}
+.pod .chapter [aria-expanded=true] svg:last-child {transform:rotate(180deg)}
+.pod.is-playing .signal {animation:pod-beat 1.5s ease-in-out infinite}
+.pod .speed {flex:none}
+.pod .speed .pod-select {
+  min-width:50px;
+  height:28px;
+  padding:0 9px;
+  background:var(--warm);
+  border-radius:16px;
+  justify-content:center;
+  font-size:12px;
+  font-variant-numeric:tabular-nums;
+}
+.pod .pod-close {display:grid;place-items:center;flex:none;width:34px;height:34px;color:var(--muted);border-radius:50%}
+.pod .pod-close:hover {color:var(--ink);background:var(--warm)}
+.pod .pod-close svg {width:20px;height:20px}
+.pod-menu {
+  position:absolute;
+  z-index:2;
+  bottom:calc(100% + 15px);
+  left:-14px;
+  width:min(320px,calc(100vw - 2 * var(--inset) - 8px));
+  max-height:min(340px,52vh);
+  max-height:min(340px,calc(100dvh - var(--offset) - 135px));
+  overflow:auto;
+  overscroll-behavior:contain;
+  padding:5px;
+  border-radius:13px;
+  background:var(--paper);
+  box-shadow:0 6px 28px #3830211c;
+  border:1px solid var(--line);
+  animation:pod-in .13s ease-out;
+}
+.speed .pod-menu {width:104px;left:auto;right:0;bottom:calc(100% + 19px)}
+.pod-menu button{display:flex;gap:10px;align-items:center;justify-content:space-between;position:relative;width:100%;min-height:37px;text-align:left;padding:8px 32px 8px 10px;border-radius:7px;color:var(--secondary);font-size:13px}
+.pod-menu button::after{content:'';position:absolute;right:13px;top:50%;width:5px;height:10px;transform:translateY(-60%) rotate(45deg);border:solid transparent;border-width:0 1.45px 1.45px 0}
+.pod-menu button[aria-pressed=true]::after {border-color:var(--oxblood)}
+.pod-menu button[aria-pressed=true] {color:var(--ink);font-weight:550;background:var(--warm)}
+.pod-menu button:hover{background:var(--warm)}
+.pod-menu button:focus-visible {outline-offset:-2px}
+.pod-menu button span {color:var(--muted);font:11px var(--mono)}
+.pod media-controller {
+  display:block;width:100%;overflow:visible;background:transparent;line-height:1.4;
+  --media-background-color:transparent;
+  --media-control-background:transparent;
+  --media-control-hover-background:var(--warm);
+  --media-primary-color:var(--ink);
+  --media-icon-color:var(--ink);
+  --media-focus-box-shadow:0 0 0 2px #998c7c;
+  --media-button-padding:0;
+  --media-button-icon-height:24px;
+  --media-button-icon-width:24px;
+  --media-control-padding:0;
+}
+.transport {gap:2px;width:100%}
+.transport > :not(.pod-timeline){flex:none;width:38px;height:38px;border-radius:50%;cursor:pointer}
+.transport svg {width:24px;height:24px;fill:var(--ink)}
+.transport .seek-icon {width:26px;height:26px;color:var(--ink);fill:none}
+.seek-icon path {stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.seek-icon text {fill:currentColor;font:600 11px -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.45px;text-anchor:middle}
+.transport .pod-play {--media-control-background:var(--ink);--media-control-hover-background:#484640;--media-button-icon-height:22px;--media-button-icon-width:22px;margin-right:7px;width:40px;height:40px}
+.pod-play svg {width:22px;height:22px;fill:var(--paper)}
+.pod-play [slot=play] {transform:translateX(1px)}
+.pod-timeline {gap:10px;margin:0 2px 0 10px;flex:1 1 auto;min-width:0;color:var(--secondary);font:11.5px/1 var(--mono);font-variant-numeric:tabular-nums}
+.pod media-time-range {
+  flex:auto;min-width:30px;height:36px;cursor:pointer;
+  --media-range-padding:0;
+  --media-range-track-background:#dedbd5;
+  --media-range-track-height:4px;
+  --media-range-track-border-radius:4px;
+  --media-range-bar-color:var(--oxblood);
+  --media-range-thumb-background:var(--oxblood);
+  --media-range-thumb-width:10px;
+  --media-range-thumb-height:10px;
+  --media-time-range-buffered-color:#d4cfc5;
+  --media-control-hover-background:transparent;
+  --media-preview-time-display-background:var(--ink);
+  --media-preview-time-display-color:var(--paper);
+}
+.pod media-time-range:hover{--media-range-thumb-width:12px;--media-range-thumb-height:12px}
+.pod .duration {color:var(--muted)}
+.pod .pod-error {padding-top:6px;color:var(--oxblood);font-size:12px}
+.pod .pod-error button{text-decoration:underline;text-underline-offset:3px}
+html:has(.listen-slot:not([hidden])) {--player-space:calc(96px + env(safe-area-inset-bottom));scroll-padding-bottom:var(--player-space)}
+html:has(.pod[data-state=open]) {--player-space:calc(168px + env(safe-area-inset-bottom))}
+body:has(.listen-slot:not([hidden])) .shell {padding-bottom:var(--player-space)}
+@keyframes pod-in {from{opacity:0;transform:translateY(5px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes pod-beat {0%,100%{transform:scaleY(.79)}45%{transform:scaleY(1)}65%{transform:scaleY(.56)}}
+@media(max-width:540px) {
+  .listen-slot {--inset:max(14px,env(safe-area-inset-left),env(safe-area-inset-right));--offset:max(14px,env(safe-area-inset-bottom))}
+  #pod-panel {width:calc(100vw - 2 * var(--inset));padding:6px 14px 12px}
+  .pod-line {margin-bottom:0}
+  .pod .chapter .pod-select {gap:6px}
+  .pod .pod-menu button {min-height:42px}
+  .pod .pod-menu {max-height:min(320px,calc(100dvh - var(--offset) - 175px))}
+  .transport {display:grid;grid-template-columns:1fr 48px 64px 48px 1fr;grid-template-rows:32px 46px;gap:0;justify-items:center}
+  .pod-timeline {grid-area:1/1/2/6;justify-self:stretch;margin:0;gap:10px}
+  .transport .pod-play {grid-area:2/3;margin:0;width:44px;height:44px}
+  .transport media-seek-backward-button {grid-area:2/2}
+  .transport media-seek-forward-button {grid-area:2/4}
+  html:has(.pod[data-state=open]) {--player-space:calc(196px + env(safe-area-inset-bottom))}
+}
+@media(prefers-reduced-motion:reduce){.pod,.pod *{animation:none!important;transition:none!important}}

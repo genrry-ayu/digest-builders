@@ -112,8 +112,9 @@
   --inset:max(20px,env(safe-area-inset-left),env(safe-area-inset-right));
   --offset:max(28px, env(safe-area-inset-bottom));
   position:fixed;
-  inset-inline:0;
-  margin-inline:auto;
+  left:0;
+  right:0;
+  margin:0 auto;
   width:fit-content;
   bottom:var(--offset);
   max-width:calc(100% - 2 * var(--inset));
@@ -132,7 +133,8 @@
 .pod button:focus:not(:focus-visible){outline:none}
 .pod button svg {width:18px;height:18px;flex:none}
 .pod-line,.listen-trigger,.pod-select,.transport,.pod-timeline {display:flex;align-items:center}
-.pod button.listen-trigger {
+.pod .listen-trigger {
+  text-decoration:none;
   justify-content:center;
   gap:8px;
   padding:0 18px 0 16px;
@@ -147,9 +149,9 @@
   box-shadow:0 1px 3px #30241108,0 4px 14px #3024110e;
   transition:box-shadow .18s,transform .18s;
 }
-.pod .listen-trigger svg {width:19px;height:19px}
-.pod button.listen-trigger:hover{box-shadow:0 2px 4px #3024110a,0 5px 16px #30241114;transform:translateY(-1px)}
-.pod button.listen-trigger:active{transform:scale(.98)}
+.pod .listen-trigger svg {width:19px;height:19px;fill:currentColor}
+.pod .listen-trigger:hover{box-shadow:0 2px 4px #3024110a,0 5px 16px #30241114;transform:translateY(-1px)}
+.pod .listen-trigger:active{transform:scale(.98)}
 #pod-panel {
   width:min(480px,calc(100vw - 2 * var(--inset)));
   max-width:100%;
@@ -291,12 +293,12 @@ body:has(.listen-slot:not([hidden])) .shell {padding-bottom:var(--player-space)}
     </header>
     <div id="content"></div>
   </main>
-<div class="listen-slot" id="listen" hidden>
+<div class="listen-slot" id="listen" data-date="2026-12-20" hidden>
   <div class="pod" data-state="closed" aria-label="本期音频" role="group">
-    <button class="listen-trigger" type="button" aria-controls="pod-panel" aria-expanded="false">
+    <a class="listen-trigger" role="button" href="audio/story-sohee.mp3?v=fcfaf93d2e" aria-controls="pod-panel" aria-expanded="false">
       <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M12 4C7.58172 4 4 7.58172 4 12H7C8.10457 12 9 12.8954 9 14V19C9 20.1046 8.10457 21 7 21H4C2.89543 21 2 20.1046 2 19V12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12V19C22 20.1046 21.1046 21 20 21H17C15.8954 21 15 20.1046 15 19V14C15 12.8954 15.8954 12 17 12H20C20 7.58172 16.4183 4 12 4ZM4 14V19H7V14H4ZM17 14V19H20V14H17Z"/></svg>
       <span class="listen-label">听音频</span>
-    </button>
+    </a>
     <div id="pod-panel" hidden>
       <div class="pod-line">
         <div class="pod-picker chapter">
@@ -339,7 +341,7 @@ body:has(.listen-slot:not([hidden])) .shell {padding-bottom:var(--player-space)}
           </div>
         </div>
       </media-controller>
-      <div class="pod-error" role="status" hidden>音频暂时无法播放。<button type="button">重试</button></div>
+      <div class="pod-error" role="status" hidden>音频暂时无法播放。<button type="button">重试</button> · <a href="audio/story-sohee.mp3?v=fcfaf93d2e">直接收听</a></div>
     </div>
   </div>
 </div>
@@ -537,6 +539,8 @@ body:has(.listen-slot:not([hidden])) .shell {padding-bottom:var(--player-space)}
       selectedDate = d.date;
       renderDates();
       renderStats(d);
+      const listen = document.getElementById("listen");
+      listen.hidden = listen.dataset.date !== d.date;
       document.dispatchEvent(new Event("digest:date"));
       document.getElementById('content').innerHTML = renderHighlights(d) + renderMatters(d) + renderArticles(d, 'blogs', 'Blogs') + renderArticles(d, 'podcasts', 'Podcasts');
       setupArticleFolds();
@@ -545,7 +549,7 @@ body:has(.listen-slot:not([hidden])) .shell {padding-bottom:var(--player-space)}
     setupDatePicker();
   </script>
 <script id="listen-data" type="application/json">{"date":"2026-12-20","variants":{"story-sohee":{"path":"audio/story-sohee.mp3","duration":305.992,"chapters":[{"title":"开场","time":0},{"title":"Vercel 拦下的漏洞","time":13.04},{"title":"谁来定义成功","time":55.89},{"title":"布料挂起来之前","time":107.91},{"title":"四条产品动态","time":142.82},{"title":"演示换配色，还要重录吗","time":192.822},{"title":"哪些代码可以免审","time":248.542}],"revision":"fcfaf93d2e","resumeId":"71f234d9c3"}}}</script>
-<script src="audio/media-chrome.js"></script>
+<script defer src="audio/media-chrome.js"></script>
 <script>
 (() => {
   const issue = JSON.parse(document.getElementById("listen-data").textContent);
@@ -622,8 +626,8 @@ body:has(.listen-slot:not([hidden])) .shell {padding-bottom:var(--player-space)}
     $('.listen-label').textContent = t>1?'继续收听':'听音频';
   }
   function rateUpdate(){
-    audio.defaultPlaybackRate=rate;
-    audio.playbackRate=rate;
+    try {audio.defaultPlaybackRate=rate; audio.playbackRate=rate}
+    catch {rate=audio.playbackRate || 1}
     $('.speed .pod-select').textContent=rate+'×';
     for(const b of rateMenu.querySelectorAll('button'))pressed(b,Number(b.dataset.rate)===rate);
   }
@@ -650,7 +654,7 @@ body:has(.listen-slot:not([hidden])) .shell {padding-bottom:var(--player-space)}
   }
   function active(on){
     pod.classList.toggle('is-playing',on);
-    if(session && opened) session.playbackState=on?'playing':'paused';
+    if(session && opened) try {session.playbackState=on?'playing':'paused'} catch {}
   }
   function fail(){
     if(opened){ warning.hidden=false;active(false) }
@@ -672,12 +676,12 @@ body:has(.listen-slot:not([hidden])) .shell {padding-bottom:var(--player-space)}
     pending=closedTime();
     warning.hidden=true;
     audio.pause();
-    audio.src=track.path+'?v='+track.revision;
+    audio.src=start.href;
     audio.load();
     rateUpdate();
     refreshTime();
     if(session && 'MediaMetadata' in window){
-      session.metadata=new MediaMetadata({title:'Digest · 12.20',artist:'Sohee',album:'AI Builders Digest'});
+      try {session.metadata=new MediaMetadata({title:'Digest · '+issue.date.slice(5).replace('-','.'),artist:'Sohee',album:'AI Builders Digest'})} catch {}
     }
     play();
   }
@@ -696,7 +700,7 @@ body:has(.listen-slot:not([hidden])) .shell {padding-bottom:var(--player-space)}
     if(!opened)return;
     save(true);opened=false;++serial;pending=null;currentChapter=-1;
     closeMenus();active(false);audio.pause();audio.removeAttribute('src');audio.load();
-    if(session){session.metadata=null;session.playbackState='none'}
+    if(session) try {session.metadata=null;session.playbackState='none'} catch {}
     const restoreFocus=pod.contains(document.activeElement);
     pod.dataset.state='closed';
     panel.hidden=true;
@@ -705,7 +709,16 @@ body:has(.listen-slot:not([hidden])) .shell {padding-bottom:var(--player-space)}
     refreshTitle();
     if(restoreFocus)start.focus({preventScroll:true});
   }
-  start.addEventListener('click',open);
+  // Keep the direct audio link usable until all custom controls are available.
+  start.addEventListener('click',e=>{
+    const controls=['media-controller','media-play-button','media-seek-backward-button','media-seek-forward-button','media-time-range'];
+    if(!controls.every(tag=>window.customElements?.get(tag)))return;
+    e.preventDefault();
+    open();
+  });
+  start.addEventListener('keydown',e=>{
+    if(e.key===' '){e.preventDefault();start.click()}
+  });
   $('.pod-close').addEventListener('click',close);
   $('.pod-error button').addEventListener('click',()=>load());
   pod.addEventListener('keydown',e=>{
@@ -741,12 +754,8 @@ body:has(.listen-slot:not([hidden])) .shell {padding-bottom:var(--player-space)}
     const actions={play:()=>{if(opened)play()},pause:()=>audio.pause(),seekbackward:e=>seek(time()-(e.seekOffset||15)),seekforward:e=>seek(time()+(e.seekOffset||15)),seekto:e=>seek(e.seekTime)};
     for(const [action,fn] of Object.entries(actions)){try {session.setActionHandler(action,fn)} catch {}}
   }
-  function setDate(){
-    if(selectedDate!==issue.date)close();
-    slot.hidden=selectedDate!==issue.date;
-  }
-  bind();setDate();
-  document.addEventListener('digest:date',setDate);
+  bind();
+  document.addEventListener('digest:date',()=>{if(slot.hidden)close()});
 })();
 
 </script>

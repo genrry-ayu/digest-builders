@@ -1,0 +1,52 @@
+<div class="listen-slot" id="listen" data-date="{{date}}" hidden>
+  <div class="pod" data-state="closed" aria-label="本期音频" role="group">
+    <a class="listen-trigger" role="button" href="{{audio-url}}" aria-controls="pod-panel" aria-expanded="false">
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M12 4C7.58172 4 4 7.58172 4 12H7C8.10457 12 9 12.8954 9 14V19C9 20.1046 8.10457 21 7 21H4C2.89543 21 2 20.1046 2 19V12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12V19C22 20.1046 21.1046 21 20 21H17C15.8954 21 15 20.1046 15 19V14C15 12.8954 15.8954 12 17 12H20C20 7.58172 16.4183 4 12 4ZM4 14V19H7V14H4ZM17 14V19H20V14H17Z"/></svg>
+      <span class="listen-label">听音频</span>
+    </a>
+    <div id="pod-panel" hidden>
+      <div class="pod-line">
+        <div class="pod-picker chapter">
+          <button class="pod-select" type="button" aria-controls="chapter-menu" aria-expanded="false">
+            <svg class="signal" viewBox="0 0 20 20" width="17" height="17" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M2.5 8v4M6.25 4v12M10 2v16M13.75 6v8M17.5 8v4"/></svg>
+            <span class="chapter-name"></span>
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M11.9999 10.8284L7.0502 15.7782L5.63599 14.364L11.9999 8L18.3639 14.364L16.9497 15.7782L11.9999 10.8284Z"/></svg>
+          </button>
+          <div class="pod-menu" id="chapter-menu" hidden></div>
+        </div>
+        <div class="pod-picker speed">
+          <button class="pod-select" type="button" title="播放速度" aria-expanded="false" aria-controls="speed-menu">1×</button>
+          <div class="pod-menu" id="speed-menu" hidden></div>
+        </div>
+        <button class="pod-close" type="button" aria-label="关闭播放器" title="关闭播放器"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M11.9997 10.5865L16.9495 5.63672L18.3637 7.05093L13.4139 12.0007L18.3637 16.9504L16.9495 18.3646L11.9997 13.4149L7.04996 18.3646L5.63574 16.9504L10.5855 12.0007L5.63574 7.05093L7.04996 5.63672L11.9997 10.5865Z"/></svg></button>
+      </div>
+      <media-controller audio nohotkeys id="pod-controller">
+        <audio slot="media" preload="none" playsinline></audio>
+        <div class="transport">
+          <media-play-button class="pod-play" notooltip>
+            <svg aria-hidden="true" slot="play" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M19.376 12.4161L8.77735 19.4818C8.54759 19.635 8.23715 19.5729 8.08397 19.3432C8.02922 19.261 8 19.1645 8 19.0658V4.93433C8 4.65818 8.22386 4.43433 8.5 4.43433C8.59871 4.43433 8.69522 4.46355 8.77735 4.5183L19.376 11.584C19.6057 11.7372 19.6678 12.0477 19.5146 12.2774C19.478 12.3323 19.4309 12.3795 19.376 12.4161Z"/></svg>
+            <svg aria-hidden="true" slot="pause" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M6 5H8V19H6V5ZM16 5H18V19H16V5Z"/></svg>
+          </media-play-button>
+          <media-seek-backward-button seekoffset="15" title="后退 15 秒" notooltip>
+            <svg class="seek-icon" slot="icon" aria-hidden="true" viewBox="0 0 28 28">
+              <path transform="translate(28 0) scale(-1 1)" d="M21.75 8.8A10.25 10.25 0 1 1 14 5.25h2.25M13 2l3.25 3.25L13 8.5"/>
+              <text class="value" x="14" y="19.5">15</text>
+            </svg>
+          </media-seek-backward-button>
+          <media-seek-forward-button seekoffset="15" title="前进 15 秒" notooltip>
+            <svg class="seek-icon" slot="icon" aria-hidden="true" viewBox="0 0 28 28">
+              <path d="M21.75 8.8A10.25 10.25 0 1 1 14 5.25h2.25M13 2l3.25 3.25L13 8.5"/>
+              <text class="value" x="14" y="19.5">15</text>
+            </svg>
+          </media-seek-forward-button>
+          <div class="pod-timeline">
+            <span class="elapsed">00:00</span>
+            <media-time-range aria-label="播放进度"></media-time-range>
+            <span class="duration"></span>
+          </div>
+        </div>
+      </media-controller>
+      <div class="pod-error" role="status" hidden>音频暂时无法播放。<button type="button">重试</button> · <a href="{{audio-url}}">直接收听</a></div>
+    </div>
+  </div>
+</div>
