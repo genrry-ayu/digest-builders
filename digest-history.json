@@ -1,8 +1,1845 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T00:00:00+08:00",
+  "updatedAt": "2026-12-23T00:00:00+08:00",
   "canonicalUrl": "https://genrry-ayu.github.io/digest-builders/",
   "entries": [
+    {
+      "date": "2026-12-23",
+      "dateLabel": "2026年12月23日",
+      "generatedAt": "2026-12-23T00:00:00+08:00",
+      "sourceGeneratedAt": "2026-12-22T06:28:12.608Z",
+      "stats": {
+        "podcastEpisodes": 1,
+        "xBuilders": 18,
+        "totalTweets": 39,
+        "blogPosts": 0
+      },
+      "highlights": [
+        {
+          "tag": "产品设计",
+          "title": "Thariq 发现，原型再精致，也难看出哪些细节是他亲自定的",
+          "claimType": "single_source",
+          "sourcePerspective": "Thariq",
+          "body": "Thariq 说，智能体会替他补齐原型的细节，旁人很难分清哪些是他用心想过的，哪些只是模型顺手加的。",
+          "evidence": [
+            {
+              "sourceId": "x:2135125305446859146",
+              "attribution": "Thariq",
+              "url": "https://x.com/trq212/status/2135125305446859146",
+              "quote": "and it's hard to show which parts I put intention into vs which parts the model added and I'm not particularly attached to.",
+              "translation": "我很难让别人看出，哪些地方是我特意这样做的，哪些是模型加上去、我自己并不怎么在意的。"
+            }
+          ],
+          "titleReview": {
+            "id": "i13s1",
+            "text": "Thariq 发现，原型再精致，也难看出哪些细节是他亲自定的",
+            "kind": "source_summary",
+            "reviewedAs": "supported",
+            "basis": [
+              {
+                "sourceId": "x:2135125305446859146",
+                "quote": "it used to be that the first 80% was easy and the last 20% took all the time, but also gave you all the reward. high fidelity was proof of high intention."
+              },
+              {
+                "sourceId": "x:2135125305446859146",
+                "quote": "now, I have an idea, I make a mockup or prototype, and the agent follows my instructions but then adds its own take on the last mile, which is never quite what I expect."
+              },
+              {
+                "sourceId": "x:2135125305446859146",
+                "quote": "and it's hard to show which parts I put intention into vs which parts the model added and I'm not particularly attached to."
+              }
+            ],
+            "reviewNote": "限定在本人制作原型的困扰，不把精细等同于用心。"
+          },
+          "detail": {
+            "sources": [
+              {
+                "sourceId": "x:2135125305446859146",
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "sentences": [
+                      {
+                        "id": "i13s2",
+                        "text": "Thariq 说，以前做产品，前 80% 很容易，最后 20% 最磨人，也最有成就感。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2135125305446859146",
+                            "quote": "it used to be that the first 80% was easy and the last 20% took all the time, but also gave you all the reward. high fidelity was proof of high intention."
+                          }
+                        ],
+                        "reviewNote": "保留作者对精力分配和回报的主观感受。"
+                      },
+                      {
+                        "id": "i13s3",
+                        "text": "一个细节做得足够精致，别人就知道他在这里费过心思。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2135125305446859146",
+                            "quote": "it used to be that the first 80% was easy and the last 20% took all the time, but also gave you all the reward. high fidelity was proof of high intention."
+                          }
+                        ],
+                        "reviewNote": "对应过去精细度能表达设计意图的判断。"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "paragraph",
+                    "sentences": [
+                      {
+                        "id": "i13s4",
+                        "text": "现在他画好草图、搭出原型，智能体照着要求做，收尾时又会添上自己的想法，往往和他预想的不太一样。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2135125305446859146",
+                            "quote": "now, I have an idea, I make a mockup or prototype, and the agent follows my instructions but then adds its own take on the last mile, which is never quite what I expect."
+                          }
+                        ],
+                        "reviewNote": "还原从想法到原型和补全细节的过程。"
+                      },
+                      {
+                        "id": "i13s5",
+                        "text": "他很难让人看出哪些地方是自己反复想过的，哪些是模型加上去、留不留都行的。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2135125305446859146",
+                            "quote": "and it's hard to show which parts I put intention into vs which parts the model added and I'm not particularly attached to."
+                          }
+                        ],
+                        "reviewNote": "区分主动选择和本人并不在乎的细节。"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "paragraph",
+                    "sentences": [
+                      {
+                        "id": "i13s6",
+                        "text": "他想让智能体先把多余的部分删掉，再自己补上想要的东西。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2135125305446859146",
+                            "quote": "the solution of course is to pare things back with the agent and fill in the blanks with my own intention, but the ergonomics of the models and harnesses don't make this easy, and there's a constant feeling that it would be easier to 'just ship it' as is"
+                          }
+                        ],
+                        "reviewNote": "保留他自己提出的修改顺序。"
+                      },
+                      {
+                        "id": "i13s7",
+                        "text": "可现在的模型和配套工具做起这件事并不顺手，直接照原样发布反而更省事。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2135125305446859146",
+                            "quote": "the solution of course is to pare things back with the agent and fill in the blanks with my own intention, but the ergonomics of the models and harnesses don't make this easy, and there's a constant feeling that it would be easier to 'just ship it' as is"
+                          }
+                        ],
+                        "reviewNote": "这是发布诱因，没有声称已经直接发布。"
+                      },
+                      {
+                        "id": "i13s8",
+                        "text": "即便如此，他仍相信用户能感受到产品里的用心，只是未必一眼就看得出来。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2135125305446859146",
+                            "quote": "still, I think you can 'smell' intention in products, and it's ultimately what people want, even if it's getting harder to tell at a glance"
+                          }
+                        ],
+                        "reviewNote": "保留对用户的个人判断和限制。"
+                      }
+                    ]
+                  }
+                ],
+                "coverageReview": {
+                  "details": "保留八二分配、模型擅自补全的困扰、先删再填的做法和直接发布的诱惑。",
+                  "limitations": "仅依据作者自己的描述，不推断其引用帖内容。",
+                  "omissions": "省去起首泛指的感叹。"
+                }
+              }
+            ],
+            "editorial": [
+              {
+                "id": "i13s9",
+                "text": "一处留白能告诉看原型的人，这里还没定。",
+                "kind": "editorial_inference",
+                "reviewedAs": "supported",
+                "basis": [
+                  {
+                    "sourceId": "x:2135125305446859146",
+                    "quote": "now, I have an idea, I make a mockup or prototype, and the agent follows my instructions but then adds its own take on the last mile, which is never quite what I expect."
+                  },
+                  {
+                    "sourceId": "x:2135125305446859146",
+                    "quote": "and it's hard to show which parts I put intention into vs which parts the model added and I'm not particularly attached to."
+                  }
+                ],
+                "reviewNote": "前提是讨论尚在设计阶段，留白可充当未完成的提示。"
+              },
+              {
+                "id": "i13s10",
+                "text": "如果智能体把空白全填满了，大家很可能直接讨论这个细节该怎么改，跳过了更早的那个问题，到底要不要有它？",
+                "kind": "editorial_inference",
+                "reviewedAs": "supported",
+                "basis": [
+                  {
+                    "sourceId": "x:2135125305446859146",
+                    "quote": "and it's hard to show which parts I put intention into vs which parts the model added and I'm not particularly attached to."
+                  },
+                  {
+                    "sourceId": "x:2135125305446859146",
+                    "quote": "the solution of course is to pare things back with the agent and fill in the blanks with my own intention, but the ergonomics of the models and harnesses don't make this easy, and there's a constant feeling that it would be easier to 'just ship it' as is"
+                  }
+                ],
+                "reviewNote": "当参与者把完成度当成设计者认可时，讨论起点可能改变，并非声称作者经历过这次讨论。"
+              }
+            ]
+          }
+        },
+        {
+          "tag": "工作流程",
+          "title": "Aaron Levie 认为，越像编程的工作，自动化越快",
+          "claimType": "single_source",
+          "sourcePerspective": "Aaron Levie",
+          "body": "Aaron Levie 预计，智能体越擅长写代码和调用工具，越多行业就会把处理信息的工作交给它，进而催生更多可供它使用的软件。",
+          "evidence": [
+            {
+              "sourceId": "x:2135220766698537062",
+              "attribution": "Aaron Levie",
+              "url": "https://x.com/levie/status/2135220766698537062",
+              "quote": "Thus, any domain that looks coding shaped will see a faster take off of automation.",
+              "translation": "因此，凡是工作方式像编程的领域，自动化都会更快起步。"
+            }
+          ],
+          "titleReview": {
+            "id": "i22s1",
+            "text": "Aaron Levie 认为，越像编程的工作，自动化越快",
+            "kind": "source_summary",
+            "reviewedAs": "supported",
+            "basis": [
+              {
+                "sourceId": "x:2135220766698537062",
+                "quote": "A big update this year is that coding actually is going to become most things. Not because all things are code today, but because AI will work so much better on code and code-adjacent tasks that they will subsume most other work because of how strong the incentives are to drive automation in them. "
+              },
+              {
+                "sourceId": "x:2135220766698537062",
+                "quote": "Thus, any domain that looks coding shaped will see a faster take off of automation. As a result, the models will get better and better at those types of tasks. And more tools and software will be made to make those domains more capable. "
+              }
+            ],
+            "reviewNote": "标题保留工作形态的条件和预测归属。"
+          },
+          "detail": {
+            "sources": [
+              {
+                "sourceId": "x:2135220766698537062",
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "sentences": [
+                      {
+                        "id": "i22s2",
+                        "text": "Aaron Levie 说，智能体现在能操作电脑、调用工具，遇到问题还可以自己写程序，或者找开源工具来解决。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2135220766698537062",
+                            "quote": "Agents have become so good at computer use, tool use, writing their own code to solve problems, or leveraging open source tools to solve tasks that you’re going to see an acceleration of work tied to these areas. "
+                          }
+                        ],
+                        "reviewNote": "列出原帖说明的四种能力。"
+                      },
+                      {
+                        "id": "i22s3",
+                        "text": "他预计，这会让越来越多的工作转向用代码完成。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2135220766698537062",
+                            "quote": "A big update this year is that coding actually is going to become most things. Not because all things are code today, but because AI will work so much better on code and code-adjacent tasks that they will subsume most other work because of how strong the incentives are to drive automation in them. "
+                          }
+                        ],
+                        "reviewNote": "以未来时表达工作组织方式的变化。"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "paragraph",
+                    "sentences": [
+                      {
+                        "id": "i22s4",
+                        "text": "他举了科研、制造、机器人、游戏、动画、电影和金融等例子。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2135220766698537062",
+                            "quote": "Cyber, science research, healthcare, manufacturing, robotics, gaming, animation, film, finance, and hundreds of other areas are all domains of work that are correlated heavily to how quickly you can process information, utilize tools (often heedlessly) in a workflow, and generate new information (code, documents, video, and so on). "
+                          }
+                        ],
+                        "reviewNote": "列出部分原文行业并保留举例性质。"
+                      },
+                      {
+                        "id": "i22s5",
+                        "text": "这些行业的许多工作都要处理信息、调用工具，再产出代码、文档或视频，做得快慢会影响整体进度。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2135220766698537062",
+                            "quote": "Cyber, science research, healthcare, manufacturing, robotics, gaming, animation, film, finance, and hundreds of other areas are all domains of work that are correlated heavily to how quickly you can process information, utilize tools (often heedlessly) in a workflow, and generate new information (code, documents, video, and so on). "
+                          }
+                        ],
+                        "reviewNote": "仅概括这些环节对速度的影响。"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "paragraph",
+                    "sentences": [
+                      {
+                        "id": "i22s6",
+                        "text": "按他的推想，越早开始自动化的领域，模型越有机会练好相关任务，开发者也越愿意给智能体做新工具。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2135220766698537062",
+                            "quote": "Thus, any domain that looks coding shaped will see a faster take off of automation. As a result, the models will get better and better at those types of tasks. And more tools and software will be made to make those domains more capable. "
+                          }
+                        ],
+                        "reviewNote": "明确属于作者的预期。"
+                      },
+                      {
+                        "id": "i22s7",
+                        "text": "到那时，智能体用来干活的软件本身也可能越改越快。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2135220766698537062",
+                            "quote": "There will be ecosystems of software that gets built to make all of these functions far more capable with agents, to the point where you may even have an RSI-style improvement rate in the software that agents use over time. "
+                          }
+                        ],
+                        "reviewNote": "保留工具演进的可能性，不宣称已经自我改进。"
+                      }
+                    ]
+                  }
+                ],
+                "coverageReview": {
+                  "details": "保留开源工具、代码和多种输出，以及模型与工具相互促进的预测。",
+                  "limitations": "没有给出行业生产率测量或时间表。",
+                  "omissions": "行业清单只取代表性例子，不照搬递归改进缩写。"
+                }
+              }
+            ],
+            "editorial": [
+              {
+                "id": "i22s8",
+                "text": "这套办法能省下多少工夫，可能要看两件工具之间的那一步。",
+                "kind": "editorial_inference",
+                "reviewedAs": "supported",
+                "basis": [
+                  {
+                    "sourceId": "x:2135220766698537062",
+                    "quote": "Agents have become so good at computer use, tool use, writing their own code to solve problems, or leveraging open source tools to solve tasks that you’re going to see an acceleration of work tied to these areas. "
+                  },
+                  {
+                    "sourceId": "x:2135220766698537062",
+                    "quote": "Cyber, science research, healthcare, manufacturing, robotics, gaming, animation, film, finance, and hundreds of other areas are all domains of work that are correlated heavily to how quickly you can process information, utilize tools (often heedlessly) in a workflow, and generate new information (code, documents, video, and so on). "
+                  }
+                ],
+                "reviewNote": "由连续调用工具和处理信息的过程，定位需要进一步判断的衔接成本。"
+              },
+              {
+                "id": "i22s9",
+                "text": "如果前一个工具生成的视频还得靠人看完、逐条写下修改意见，下一个工具才知道怎么做，那么视频生成得再快，人也得一条条看。",
+                "kind": "editorial_inference",
+                "reviewedAs": "supported",
+                "basis": [
+                  {
+                    "sourceId": "x:2135220766698537062",
+                    "quote": "Cyber, science research, healthcare, manufacturing, robotics, gaming, animation, film, finance, and hundreds of other areas are all domains of work that are correlated heavily to how quickly you can process information, utilize tools (often heedlessly) in a workflow, and generate new information (code, documents, video, and so on). "
+                  },
+                  {
+                    "sourceId": "x:2135220766698537062",
+                    "quote": "All of these spaces are going to explode in productivity due to their proximity to code. And more and more domains will be accelerated over time as code eats more of the tasks."
+                  }
+                ],
+                "reviewNote": "以视频为条件例子，区分生成速度与仍需人工判断的步骤。"
+              },
+              {
+                "id": "i22s10",
+                "text": "能让下一步直接用上这次的结果，才有机会把省下来的时间一路传下去。",
+                "kind": "editorial_inference",
+                "reviewedAs": "supported",
+                "basis": [
+                  {
+                    "sourceId": "x:2135220766698537062",
+                    "quote": "Thus, any domain that looks coding shaped will see a faster take off of automation. As a result, the models will get better and better at those types of tasks. And more tools and software will be made to make those domains more capable. "
+                  },
+                  {
+                    "sourceId": "x:2135220766698537062",
+                    "quote": "Cyber, science research, healthcare, manufacturing, robotics, gaming, animation, film, finance, and hundreds of other areas are all domains of work that are correlated heavily to how quickly you can process information, utilize tools (often heedlessly) in a workflow, and generate new information (code, documents, video, and so on). "
+                  }
+                ],
+                "reviewNote": "当人工转述是主要瓶颈时，缩短衔接可以放大上一步的收益。"
+              }
+            ]
+          }
+        },
+        {
+          "tag": "创业",
+          "title": "Peter Yang 认为，独立开发者靠卖软件维生更难了",
+          "claimType": "single_source",
+          "sourcePerspective": "Peter Yang",
+          "body": "Peter Yang 观察到，越来越多开发者把软件开源，靠它吸引客户，收入则来自服务等其他业务。",
+          "evidence": [
+            {
+              "sourceId": "x:2135178547841114533",
+              "attribution": "Peter Yang",
+              "url": "https://x.com/petergyang/status/2135178547841114533",
+              "quote": "But I think it's harder than ever now to build a real business from pure software if you're a solo builder or bootstrapped team.",
+              "translation": "但我觉得，对独立开发者或靠自己出资的团队来说，单靠软件做成一门生意，比以往任何时候都难。"
+            }
+          ],
+          "titleReview": {
+            "id": "i10s1",
+            "text": "Peter Yang 认为，独立开发者靠卖软件维生更难了",
+            "kind": "source_summary",
+            "reviewedAs": "supported",
+            "basis": [
+              {
+                "sourceId": "x:2135178547841114533",
+                "quote": "But I think it's harder than ever now to build a real business from pure software if you're a solo builder or bootstrapped team."
+              }
+            ],
+            "reviewNote": "限定个人和自筹资金的团队，保留比较和归属。"
+          },
+          "detail": {
+            "sources": [
+              {
+                "sourceId": "x:2135178547841114533",
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "sentences": [
+                      {
+                        "id": "i10s2",
+                        "text": "Peter Yang 很喜欢现在人人都能做个人应用、发布开源工具，甚至做出三维演示。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2135178547841114533",
+                            "quote": "I love that everyone can spin up personal apps now and ship amazing open source tools (and yes, 3D demos)."
+                          }
+                        ],
+                        "reviewNote": "保留他肯定的三个具体成果。"
+                      },
+                      {
+                        "id": "i10s3",
+                        "text": "可他觉得，独立开发者和自筹资金的小团队想只靠软件本身做成一门生意，比以前更难了。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2135178547841114533",
+                            "quote": "But I think it's harder than ever now to build a real business from pure software if you're a solo builder or bootstrapped team."
+                          }
+                        ],
+                        "reviewNote": "区分开发和商业化，限定团队类型。"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "paragraph",
+                    "sentences": [
+                      {
+                        "id": "i10s4",
+                        "text": "他看到更多人把软件开源，用它找到客户，再卖服务之类的东西。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2135178547841114533",
+                            "quote": "If anything, I'm seeing a lot more folks open sourcing their software and using it as a distribution / acquisition channel to sell something else (e.g., services)."
+                          }
+                        ],
+                        "reviewNote": "把服务作为例子，不把开源等同于卖服务。"
+                      },
+                      {
+                        "id": "i10s5",
+                        "text": "他也在找反例，有没有哪位独立开发者或自筹资金的团队，光卖软件就做得很好？",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2135178547841114533",
+                            "quote": "I'd love to be proven wrong. Do folks have examples of a solo builder or bootstrapped team killing it with pure play software?"
+                          }
+                        ],
+                        "reviewNote": "以征求反例收尾，避免写成已有定论。"
+                      }
+                    ]
+                  }
+                ],
+                "coverageReview": {
+                  "details": "覆盖个人应用、开源、三维演示、借软件获客卖服务和征集反例。",
+                  "limitations": "是个人观察，没有样本规模和收入数据。",
+                  "omissions": "合并开放式提问前的自我保留语气。"
+                }
+              }
+            ],
+            "editorial": [
+              {
+                "id": "i10s6",
+                "text": "开源工具火了，开发者可能还是不知道该把什么做成付费功能。",
+                "kind": "editorial_inference",
+                "reviewedAs": "supported",
+                "basis": [
+                  {
+                    "sourceId": "x:2135178547841114533",
+                    "quote": "But I think it's harder than ever now to build a real business from pure software if you're a solo builder or bootstrapped team."
+                  },
+                  {
+                    "sourceId": "x:2135178547841114533",
+                    "quote": "If anything, I'm seeing a lot more folks open sourcing their software and using it as a distribution / acquisition channel to sell something else (e.g., services)."
+                  }
+                ],
+                "reviewNote": "免费使用和付费对象可能不同，热度不能直接回答付费点。"
+              },
+              {
+                "id": "i10s7",
+                "text": "如果客户肯付钱，恰好是为了请作者替自己把工具用起来，那笔订单证明的是有人愿意为这次帮忙买单。",
+                "kind": "editorial_inference",
+                "reviewedAs": "supported",
+                "basis": [
+                  {
+                    "sourceId": "x:2135178547841114533",
+                    "quote": "If anything, I'm seeing a lot more folks open sourcing their software and using it as a distribution / acquisition channel to sell something else (e.g., services)."
+                  }
+                ],
+                "reviewNote": "只讨论服务收入中由本人代办带来的那部分。"
+              },
+              {
+                "id": "i10s8",
+                "text": "等开发者把这一步也做进软件，客户还愿不愿意自己操作、照样付钱，得再问一次。",
+                "kind": "editorial_inference",
+                "reviewedAs": "supported",
+                "basis": [
+                  {
+                    "sourceId": "x:2135178547841114533",
+                    "quote": "If anything, I'm seeing a lot more folks open sourcing their software and using it as a distribution / acquisition channel to sell something else (e.g., services)."
+                  },
+                  {
+                    "sourceId": "x:2135178547841114533",
+                    "quote": "I'd love to be proven wrong. Do folks have examples of a solo builder or bootstrapped team killing it with pure play software?"
+                  }
+                ],
+                "reviewNote": "从服务换到自助后交易内容发生变化，不能直接推断付费意愿。"
+              }
+            ]
+          }
+        }
+      ],
+      "matters": [
+        {
+          "sourceId": "x:2135145212263690320",
+          "kind": "评测",
+          "title": "Claude 称 Sonnet 5.6 按手写批注改对了全部 1,048 处",
+          "detail": "两版模型修改的是同一组 60 张模拟幻灯片，Sonnet 5.5 漏了 44 处。帖中展示的是挑选出的 5 次运行。",
+          "url": "https://x.com/claudeai/status/2135145212263690320"
+        },
+        {
+          "sourceId": "x:2135104183485501802",
+          "kind": "用量",
+          "title": "Claude Code 假期用量最高增至两倍",
+          "detail": "Boris Cherny 说，活动持续到 1 月 3 日，未说明哪些用户能拿到两倍额度。",
+          "url": "https://x.com/bcherny/status/2135104183485501802"
+        },
+        {
+          "sourceId": "x:2135103250059989411",
+          "kind": "产品",
+          "title": "Claude 更新行为准则，增加对自主行为的说明",
+          "detail": "Amanda Askell 介绍，新版篇幅更短，团队也新增了反馈表，用户可以提交修改建议。",
+          "url": "https://x.com/AmandaAskell/status/2135103250059989411"
+        },
+        {
+          "sourceId": "x:2134918136226807941",
+          "kind": "用法",
+          "title": "Zara Zhang 分享 Pomelo 改版技巧，建议先选 2 到 5 张参考图",
+          "detail": "上传网页或文档，用一两句话说明想改哪里，再选风格接近的参考图。首版不满意，可以保留原来的说明，另开会话换一组图再试。",
+          "url": "https://x.com/zarazhangrui/status/2134918136226807941"
+        }
+      ],
+      "articles": {
+        "blogs": [],
+        "podcasts": [
+          {
+            "title": "YC 九个月写了四百多万行代码，创始人用上了什么？",
+            "sourceId": "01a298e4-0569-7497-a487-d4a00115cc84",
+            "sourceTitle": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+            "sourceUrl": "https://www.youtube.com/watch?v=Jb9useQG_TE",
+            "linkScope": "episode",
+            "sourceName": "Latent Space",
+            "author": "Jared Friedman",
+            "publishedAt": "2026-12-21T16:00:00.000Z",
+            "sourceTextSha256": "2a073b7c8c4fcf3fc90c88c61cdefc3f375ca191d89468a202bb51be135cb902",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "一家公司成立时，要办注册、给创始人分配股份、开银行账户，还得签投资文件。创始人或许只办一次，创业加速器 Y Combinator 每批要陪约 250 家公司走完这套手续，一年就是上千次。"
+              },
+              {
+                "type": "paragraph",
+                "text": "在《Latent Space》的访谈里，YC 合伙人 Jared Friedman 解释了一个让人好奇的数字。按他的统计，从 2007 年写下第一批 Hacker News 代码到 2025 年，YC 累计写了不到一百万行代码。到了 2026 年，据他回顾，九个月就写了四百多万行。"
+              },
+              {
+                "type": "paragraph",
+                "text": "外界没看到那么多新产品，是因为大量软件只在 YC 内部和创业团队中使用。光是把刚才那些法律和财务手续自动化，就占了其中相当一部分。"
+              },
+              {
+                "type": "heading",
+                "text": "先让两个人的公司有工具可用"
+              },
+              {
+                "type": "paragraph",
+                "text": "YC 最早用表单收申请，内部有个工具让合伙人逐份审阅。后来每批申请从几百份涨到上万份，还要跟踪已经投过的公司。创始人多了，彼此不容易找到，YC 又做了一个叫 Bookface 的社区。"
+              },
+              {
+                "type": "paragraph",
+                "text": "Friedman 一直想免费给创业者提供更多软件。YC 投资早期企业，有少数成功的项目就能带来可观回报，无需靠每件工具收费。可到 2025 年底，工程团队也只有十来个人。"
+              },
+              {
+                "type": "paragraph",
+                "text": "转折发生在那年的圣诞假期。大家放假回家，自己用 Claude Code 做东西。等到一月回来，他们发现，原先以为得招几百名工程师才能动手的计划，现在可以试了。"
+              },
+              {
+                "type": "paragraph",
+                "text": "团队开始把销售、招聘、融资和客户研究等工具放进 Bookface。新近加入的创始人已经在用，面向公众的版本还在计划中。"
+              },
+              {
+                "type": "paragraph",
+                "text": "拿客户管理工具来说，只有两位创始人、还没融到钱的小公司，很难让软件商愿意专门为它做产品。YC 想管好这一段。等客户多了，团队换到 Salesforce 也无妨。"
+              },
+              {
+                "type": "paragraph",
+                "text": "所以他们关心的是，这一批公司里，有多少家真的把日常销售工作放在这套工具上。换成招聘工具，就看有没有通过它招到人。"
+              },
+              {
+                "type": "heading",
+                "text": "合伙人自己写代码，也成了被投公司的客户"
+              },
+              {
+                "type": "paragraph",
+                "text": "多数合伙人又开始写程序。白天创始人来聊怎样用 AI 做产品，晚上合伙人回去也在用同样的工具，遇到同样的麻烦。Friedman 觉得，这让他们给建议、挑项目时更有依据。"
+              },
+              {
+                "type": "paragraph",
+                "text": "他嫌手头的终端不适合指挥编程智能体，找来找去，发现走廊另一头就有一家 YC 投过的公司在做这件事。他成了 CMUX 的早期用户。"
+              },
+              {
+                "type": "paragraph",
+                "text": "他还做了一个公开的模拟咨询工具，让人像开视频会议一样，跟 YC 合伙人的数字分身交谈。为了让对话顺畅，他把五家被投公司的产品和服务用在了一起。"
+              },
+              {
+                "type": "paragraph",
+                "text": "Lemon Slice 让画面里的人物开口说话，Wafer 让负责想答案的模型及时响应，Deepgram 从嘈杂的背景声里辨认提问。他用 Ploy 做了飞船模样的加载画面，还跟 Corgi 合作，把设备放进咖啡馆。"
+              },
+              {
+                "type": "heading",
+                "text": "有了免费用户，还得替他们付推理费"
+              },
+              {
+                "type": "paragraph",
+                "text": "Friedman 谈到一家做同人小说应用的公司。主流实验室花力气提升编程、数学和科研能力，故事未必跟着写得更好。这家公司就专门做了讲故事的训练。他说，有这种需求的团队可以拿开放模型接着训练。"
+              },
+              {
+                "type": "paragraph",
+                "text": "让模型适合自己的用户是一笔开销，用户每次让它生成内容，公司还得承担推理成本。他说，一些卖给企业的产品很早就能靠单个客户的收入覆盖服务成本。面向个人、又要补贴大量免费用户的公司，可能得靠融资才能维持服务。"
+              },
+              {
+                "type": "paragraph",
+                "text": "钱到位了，也未必订得到机器。YC 和 Together AI 等伙伴组建了一个计算集群，原想开放给更多初创公司。结果刚拿到的容量转眼就被订完，只好搁下扩大开放的计划。"
+              },
+              {
+                "type": "paragraph",
+                "text": "说到哪里还能建数据中心，他提起了想把机房搬到太空的 StarCloud。起初他只算发射费，觉得地面上有的是空地。后来他发现，有地也未必能获准建设。如果地面项目迟迟开不了工，贵一些的方案也可能有人愿意用。这是他对未来需求的判断。"
+              },
+              {
+                "type": "heading",
+                "text": "三个月里，团队可以换几次方向"
+              },
+              {
+                "type": "paragraph",
+                "text": "以前，一支团队可能用掉半期时间才交出第一版。如今按 Friedman 的观察，几乎所有团队入营时就有了第一版。头一个想法行不通，三个月里还来得及做出几种不同的产品，交给客户试。"
+              },
+              {
+                "type": "paragraph",
+                "text": "他说，2026 年夏季那一批里，有多家公司在三个月内把年化经常性收入从零做到 200 万美元。他把增长归因于开发变快，也归因于一些智能体替客户做了更多工作，能签下更大的合同。至于客户到底想要什么，他觉得依然很难弄清。"
+              },
+              {
+                "type": "paragraph",
+                "text": "他原以为会涌现一批几乎不会编程、却很会用 AI 做产品的人。目前更让他印象深刻的，一类是高中就参加编程竞赛、很早开始用 AI 的年轻人，另一类是带过大型工程团队的老手。后者知道要做什么，也擅长把工作分给多个智能体。"
+              },
+              {
+                "type": "paragraph",
+                "text": "人手的分配也变了。早期公司过去常见两个人做产品、一个人跑市场。他现在看到有些做企业生意的团队反过来了，两个销售配一个工程师。软件可以交给智能体写，企业客户却还想跟真人谈买卖。"
+              },
+              {
+                "type": "heading",
+                "text": "当智能体开始替人挑工具"
+              },
+              {
+                "type": "paragraph",
+                "text": "有些产品已经在直接争取智能体这个用户。过去邮箱服务商想方设法把机器人挡在门外，如今智能体办事却需要自己的收件箱。AgentMail 就专门提供这种邮箱。"
+              },
+              {
+                "type": "paragraph",
+                "text": "另一种机会出现在老产品上。Supabase 原本想让新手程序员也能轻松建数据库。等到智能体开始替人搭网站，文档清楚、上手简单的优势，又让它成了智能体常选的工具。这是 Friedman 对它增长的解释。"
+              },
+              {
+                "type": "paragraph",
+                "text": "既然写软件这么快，点子容易被抄，还值不值得做？Friedman 说，Stripe 的文档谁都能读，照着做出相似功能并不能解释为什么这家公司能长期做大。真正让对手难以追上的地方，有些连创始人自己也要几年后才看得清。"
+              },
+              {
+                "type": "paragraph",
+                "text": "YC 最近一批项目里，硬科技占比从以往约 5% 到 10% 升到两成以上。他把这归因于更多人愿意创业、也更有机会拿到资金。即使将来模型能做出重要发现，选定问题、筹到资源、让现实中的人愿意参与，仍然可能需要一家创业公司来做。"
+              }
+            ]
+          }
+        ]
+      },
+      "quality": {
+        "collected": 40,
+        "collectedTweets": 39,
+        "used": 8,
+        "usedTweets": 7,
+        "uniqueAuthors": 8,
+        "imageCount": 0,
+        "claimAudit": {
+          "reviewMode": "editorial review plus structural checks; not automated proof of meaning",
+          "claimsReviewed": 28,
+          "warnings": []
+        },
+        "status": "degraded",
+        "warnings": [
+          "Quoted-post context missing: x:2135125305446859146",
+          "Media failed: x:2135178547841114533 (Command failed: /usr/bin/curl --fail --silent --show-error --proto =https --max-time 4 --max-filesize 5242880 --proxy http://127.0.0.1:15236 --noproxy  https://cdn.syndication.twimg.com/tweet-result?id=2135178547841114533&lang=en&token=0\ncurl: (56) T)",
+          "Media failed: x:2135103250059989411 (Command failed: /usr/bin/curl --fail --silent --show-error --proto =https --max-time 4 --max-filesize 5242880 --proxy http://127.0.0.1:15236 --noproxy  https://cdn.syndication.twimg.com/tweet-result?id=2135103250059989411&lang=en&token=0\ncurl: (56) T)",
+          "Media failed: x:2135125305446859146 (Command failed: /usr/bin/curl --fail --silent --show-error --proto =https --max-time 4 --max-filesize 5242880 --proxy http://127.0.0.1:15236 --noproxy  https://cdn.syndication.twimg.com/tweet-result?id=2135125305446859146&lang=en&token=0\ncurl: (56) T)",
+          "Media unverified: x:2135220766698537062 (budget_exhausted)",
+          "Media unverified: x:2134918136226807941 (budget_exhausted)",
+          "Media unverified: x:2135145212263690320 (budget_exhausted)",
+          "Media unverified: podcasts:01a298e4-0569-7497-a487-d4a00115cc84 (feed_has_no_media_or_supported_post_locator)",
+          "Media unverified: x:2135104183485501802 (budget_exhausted)",
+          "No relevant image included in this edition"
+        ]
+      },
+      "contentSchemaVersion": 2,
+      "sourceSnapshotSha256": "b02a004dfe3b2275a82bb71eb7b731cde1f189d6f34317fe331a85947f63927b",
+      "selection": {
+        "sources": [
+          {
+            "sourceId": "x:2135134970553528709",
+            "decision": "excluded",
+            "reason": "未取得对应图表，无法核对内部模型与公开模型的差距。"
+          },
+          {
+            "sourceId": "x:2135089834607911418",
+            "decision": "excluded",
+            "reason": "按星标和工程师折算的金额缺少交易对象。"
+          },
+          {
+            "sourceId": "x:2135089256511217704",
+            "decision": "excluded",
+            "reason": "未说明哪个项目开源，原帖未取回。"
+          },
+          {
+            "sourceId": "x:2135160429538423287",
+            "decision": "excluded",
+            "reason": "仅给出图表出处短链，图表未取回。"
+          },
+          {
+            "sourceId": "x:2135160262756123032",
+            "decision": "excluded",
+            "reason": "对软件时代的感想未具体交代规划周期怎么变。"
+          },
+          {
+            "sourceId": "x:2135104183485501802",
+            "decision": "used",
+            "reason": "明确 Claude Code 用量上限和结束日期。"
+          },
+          {
+            "sourceId": "x:2135244540336316427",
+            "decision": "excluded",
+            "reason": "只有短链，无法识别发布内容。"
+          },
+          {
+            "sourceId": "x:2135243751832363451",
+            "decision": "excluded",
+            "reason": "征集 Daybreak 改进建议，没有具体变化。"
+          },
+          {
+            "sourceId": "x:2135116346262430156",
+            "decision": "excluded",
+            "reason": "未交代两款产品各自新增的能力。"
+          },
+          {
+            "sourceId": "x:2135208996432990707",
+            "decision": "excluded",
+            "reason": "日本旅行见闻，与软件研发主题无关。"
+          },
+          {
+            "sourceId": "x:2135178547841114533",
+            "decision": "used",
+            "reason": "区分做出个人应用和靠软件收入持续经营，保留开源获客的观察。"
+          },
+          {
+            "sourceId": "x:2135156368684495254",
+            "decision": "excluded",
+            "reason": "模型选择偏好覆盖多个话题，本期用同一组幻灯片的具体对照说明模型表现。"
+          },
+          {
+            "sourceId": "x:2135103250059989411",
+            "decision": "used",
+            "reason": "新版行为准则篇幅、自主行为与反馈入口有明确变化。"
+          },
+          {
+            "sourceId": "x:2135125305446859146",
+            "decision": "used",
+            "reason": "从制作原型的亲身经历说明精细程度为什么不再能传达设计者的取舍。"
+          },
+          {
+            "sourceId": "x:2135075534812127683",
+            "decision": "excluded",
+            "reason": "数字改为 113，但原帖缺失，不能确定开放的产品。"
+          },
+          {
+            "sourceId": "x:2135163067411640469",
+            "decision": "excluded",
+            "reason": "只给出对智能体群体的笼统评价，缺少适用场景。"
+          },
+          {
+            "sourceId": "x:2135060042953224206",
+            "decision": "excluded",
+            "reason": "仅有向 Replit 布置任务的口号，没有演示结果。"
+          },
+          {
+            "sourceId": "x:2135132422383812937",
+            "decision": "excluded",
+            "reason": "评价三维生成和模型选择，未提供具体依据，和原型精细度话题相近。"
+          },
+          {
+            "sourceId": "x:2135106295145574482",
+            "decision": "excluded",
+            "reason": "棋手赞助消息，与本期开发和创业主题关联弱。"
+          },
+          {
+            "sourceId": "x:2135115181240066430",
+            "decision": "excluded",
+            "reason": "赛车演示的提示词依赖未核实的视频，未另列。"
+          },
+          {
+            "sourceId": "x:2135115179168072052",
+            "decision": "excluded",
+            "reason": "与上一条同一赛车演示，无法查看效果。"
+          },
+          {
+            "sourceId": "x:2135109377476681749",
+            "decision": "excluded",
+            "reason": "通用生成建议缺少对应图像，视觉工作流选了更具体的 Pomelo 参考图用法。"
+          },
+          {
+            "sourceId": "x:2135220766698537062",
+            "decision": "used",
+            "reason": "解释工具与模型怎样相互促进，以及哪些行业可能先采用自动化。"
+          },
+          {
+            "sourceId": "x:2135212958137589999",
+            "decision": "excluded",
+            "reason": "开放权重与竞争的条件性判断，未进一步解释机制。"
+          },
+          {
+            "sourceId": "x:2135198937200099395",
+            "decision": "excluded",
+            "reason": "游戏比喻缺失所回复的问题。"
+          },
+          {
+            "sourceId": "x:2135196815456899538",
+            "decision": "excluded",
+            "reason": "仅有肯定回答，无引用上下文。"
+          },
+          {
+            "sourceId": "x:2135197012866093109",
+            "decision": "excluded",
+            "reason": "仅有短链且未明确工具，改用作者完整的使用说明。"
+          },
+          {
+            "sourceId": "x:2135148222243082495",
+            "decision": "excluded",
+            "reason": "节日网站改版招募与 Pomelo 教程重合，保留可重复使用的操作方法。"
+          },
+          {
+            "sourceId": "x:2134918136226807941",
+            "decision": "used",
+            "reason": "给出参考图数量、风格一致性和换图重试的做法。"
+          },
+          {
+            "sourceId": "x:2135259805732491376",
+            "decision": "excluded",
+            "reason": "缺少对应讨论，无法判断所说的品味变化。"
+          },
+          {
+            "sourceId": "x:2135195716100424133",
+            "decision": "excluded",
+            "reason": "未取回引用内容，无法还原所指规律。"
+          },
+          {
+            "sourceId": "x:2135183769107640476",
+            "decision": "excluded",
+            "reason": "对他人成果的赞赏，没有作品细节。"
+          },
+          {
+            "sourceId": "x:2135097674466574463",
+            "decision": "excluded",
+            "reason": "只有评测名称和短链，没有给出评测发现。"
+          },
+          {
+            "sourceId": "x:2135131194127798717",
+            "decision": "excluded",
+            "reason": "只有链接，无正文。"
+          },
+          {
+            "sourceId": "x:2135179055028662577",
+            "decision": "excluded",
+            "reason": "合作意向尚无具体发布信息。"
+          },
+          {
+            "sourceId": "x:2135018874408239401",
+            "decision": "excluded",
+            "reason": "未明确模型或项目名称，不能凭缺失的引文推断。"
+          },
+          {
+            "sourceId": "x:2135145214217965960",
+            "decision": "excluded",
+            "reason": "同日版本消息，优先展示 Sonnet 具体测试和 Claude Code 用量变化。"
+          },
+          {
+            "sourceId": "x:2135145212263690320",
+            "decision": "used",
+            "reason": "同一批手写批注的对照结果明确，保留展示样本的限制。"
+          },
+          {
+            "sourceId": "x:2135145210166251836",
+            "decision": "excluded",
+            "reason": "未取得机械表演示图，避免凭一句话评价三维还原效果。"
+          },
+          {
+            "sourceId": "podcasts:01a298e4-0569-7497-a487-d4a00115cc84",
+            "decision": "used",
+            "reason": "保留 YC 内部工具、模型成本与创业团队变化的完整访谈脉络。"
+          }
+        ]
+      },
+      "mediaReview": {
+        "decisions": [],
+        "degradedReason": "部分引用原帖未取回，仅依据发帖人的可见正文。部分推文图片请求失败，其余所选推文未在采集预算内完成核验，播客未返回可核实的原图。"
+      },
+      "media": {
+        "version": 1,
+        "checkedAt": "2026-12-22T22:09:14.210Z",
+        "requests": 11,
+        "sources": [
+          {
+            "sourceId": "x:2135134970553528709",
+            "sourceUrl": "https://x.com/swyx/status/2135134970553528709",
+            "status": "failed",
+            "reason": "Command failed: /usr/bin/curl --fail --silent --show-error --proto =https --max-time 4 --max-filesize 5242880 --proxy http://127.0.0.1:15236 --noproxy  https://cdn.syndication.twimg.com/tweet-result?id=2135134970553528709&lang=en&token=0\ncurl: (56) T",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135160262756123032",
+            "sourceUrl": "https://x.com/bcherny/status/2135160262756123032",
+            "status": "failed",
+            "reason": "Command failed: /usr/bin/curl --fail --silent --show-error --proto =https --max-time 4 --max-filesize 5242880 --proxy http://127.0.0.1:15236 --noproxy  https://cdn.syndication.twimg.com/tweet-result?id=2135160262756123032&lang=en&token=0\ncurl: (56) T",
+            "candidates": [],
+            "contextIncomplete": false,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135178547841114533",
+            "sourceUrl": "https://x.com/petergyang/status/2135178547841114533",
+            "status": "failed",
+            "reason": "Command failed: /usr/bin/curl --fail --silent --show-error --proto =https --max-time 4 --max-filesize 5242880 --proxy http://127.0.0.1:15236 --noproxy  https://cdn.syndication.twimg.com/tweet-result?id=2135178547841114533&lang=en&token=0\ncurl: (56) T",
+            "candidates": [],
+            "contextIncomplete": false,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135156368684495254",
+            "sourceUrl": "https://x.com/petergyang/status/2135156368684495254",
+            "status": "failed",
+            "reason": "Command failed: /usr/bin/curl --fail --silent --show-error --proto =https --max-time 4 --max-filesize 5242880 --proxy http://127.0.0.1:15236 --noproxy  https://cdn.syndication.twimg.com/tweet-result?id=2135156368684495254&lang=en&token=0\ncurl: (56) T",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135103250059989411",
+            "sourceUrl": "https://x.com/AmandaAskell/status/2135103250059989411",
+            "status": "failed",
+            "reason": "Command failed: /usr/bin/curl --fail --silent --show-error --proto =https --max-time 4 --max-filesize 5242880 --proxy http://127.0.0.1:15236 --noproxy  https://cdn.syndication.twimg.com/tweet-result?id=2135103250059989411&lang=en&token=0\ncurl: (56) T",
+            "candidates": [],
+            "contextIncomplete": false,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135125305446859146",
+            "sourceUrl": "https://x.com/trq212/status/2135125305446859146",
+            "status": "failed",
+            "reason": "Command failed: /usr/bin/curl --fail --silent --show-error --proto =https --max-time 4 --max-filesize 5242880 --proxy http://127.0.0.1:15236 --noproxy  https://cdn.syndication.twimg.com/tweet-result?id=2135125305446859146&lang=en&token=0\ncurl: (56) T",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135075534812127683",
+            "sourceUrl": "https://x.com/GoogleLabs/status/2135075534812127683",
+            "status": "failed",
+            "reason": "Command failed: /usr/bin/curl --fail --silent --show-error --proto =https --max-time 4 --max-filesize 5242880 --proxy http://127.0.0.1:15236 --noproxy  https://cdn.syndication.twimg.com/tweet-result?id=2135075534812127683&lang=en&token=0\ncurl: (56) T",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135132422383812937",
+            "sourceUrl": "https://x.com/rauchg/status/2135132422383812937",
+            "status": "failed",
+            "reason": "Command failed: /usr/bin/curl --fail --silent --show-error --proto =https --max-time 3 --max-filesize 5242880 --proxy http://127.0.0.1:15236 --noproxy  https://cdn.syndication.twimg.com/tweet-result?id=2135132422383812937&lang=en&token=0\ncurl: (56) T",
+            "candidates": [],
+            "contextIncomplete": false,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135106295145574482",
+            "sourceUrl": "https://x.com/rauchg/status/2135106295145574482",
+            "status": "failed",
+            "reason": "Command failed: /usr/bin/curl --fail --silent --show-error --proto =https --max-time 2 --max-filesize 5242880 --proxy http://127.0.0.1:15236 --noproxy  https://cdn.syndication.twimg.com/tweet-result?id=2135106295145574482&lang=en&token=0\ncurl: (56) T",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135115181240066430",
+            "sourceUrl": "https://x.com/alexalbert__/status/2135115181240066430",
+            "status": "failed",
+            "reason": "Command failed: /usr/bin/curl --fail --silent --show-error --proto =https --max-time 1 --max-filesize 5242880 --proxy http://127.0.0.1:15236 --noproxy  https://cdn.syndication.twimg.com/tweet-result?id=2135115181240066430&lang=en&token=0\ncurl: (28) O",
+            "candidates": [],
+            "contextIncomplete": false,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135109377476681749",
+            "sourceUrl": "https://x.com/alexalbert__/status/2135109377476681749",
+            "status": "failed",
+            "reason": "Command failed: /usr/bin/curl --fail --silent --show-error --proto =https --max-time 1 --max-filesize 5242880 --proxy http://127.0.0.1:15236 --noproxy  https://cdn.syndication.twimg.com/tweet-result?id=2135109377476681749&lang=en&token=0\ncurl: (28) O",
+            "candidates": [],
+            "contextIncomplete": false,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135220766698537062",
+            "sourceUrl": "https://x.com/levie/status/2135220766698537062",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": false,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135212958137589999",
+            "sourceUrl": "https://x.com/garrytan/status/2135212958137589999",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135148222243082495",
+            "sourceUrl": "https://x.com/zarazhangrui/status/2135148222243082495",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": false,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2134918136226807941",
+            "sourceUrl": "https://x.com/zarazhangrui/status/2134918136226807941",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135179055028662577",
+            "sourceUrl": "https://x.com/sama/status/2135179055028662577",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135018874408239401",
+            "sourceUrl": "https://x.com/sama/status/2135018874408239401",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135145212263690320",
+            "sourceUrl": "https://x.com/claudeai/status/2135145212263690320",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": false,
+            "partial": false
+          },
+          {
+            "sourceId": "podcasts:01a298e4-0569-7497-a487-d4a00115cc84",
+            "sourceUrl": "https://www.youtube.com/watch?v=Jb9useQG_TE",
+            "status": "unverified",
+            "reason": "feed_has_no_media_or_supported_post_locator",
+            "candidates": [],
+            "contextIncomplete": false
+          },
+          {
+            "sourceId": "x:2135089834607911418",
+            "sourceUrl": "https://x.com/swyx/status/2135089834607911418",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135089256511217704",
+            "sourceUrl": "https://x.com/swyx/status/2135089256511217704",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135160429538423287",
+            "sourceUrl": "https://x.com/bcherny/status/2135160429538423287",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": false,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135104183485501802",
+            "sourceUrl": "https://x.com/bcherny/status/2135104183485501802",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135244540336316427",
+            "sourceUrl": "https://x.com/thsottiaux/status/2135244540336316427",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": false,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135243751832363451",
+            "sourceUrl": "https://x.com/thsottiaux/status/2135243751832363451",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": false,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135116346262430156",
+            "sourceUrl": "https://x.com/thsottiaux/status/2135116346262430156",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135208996432990707",
+            "sourceUrl": "https://x.com/petergyang/status/2135208996432990707",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": false,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135163067411640469",
+            "sourceUrl": "https://x.com/amasad/status/2135163067411640469",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135060042953224206",
+            "sourceUrl": "https://x.com/amasad/status/2135060042953224206",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135115179168072052",
+            "sourceUrl": "https://x.com/alexalbert__/status/2135115179168072052",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": false,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135198937200099395",
+            "sourceUrl": "https://x.com/garrytan/status/2135198937200099395",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135196815456899538",
+            "sourceUrl": "https://x.com/garrytan/status/2135196815456899538",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135197012866093109",
+            "sourceUrl": "https://x.com/zarazhangrui/status/2135197012866093109",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135259805732491376",
+            "sourceUrl": "https://x.com/steipete/status/2135259805732491376",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135195716100424133",
+            "sourceUrl": "https://x.com/danshipper/status/2135195716100424133",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135183769107640476",
+            "sourceUrl": "https://x.com/danshipper/status/2135183769107640476",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135097674466574463",
+            "sourceUrl": "https://x.com/danshipper/status/2135097674466574463",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": false,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135131194127798717",
+            "sourceUrl": "https://x.com/adityaag/status/2135131194127798717",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": false,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135145214217965960",
+            "sourceUrl": "https://x.com/claudeai/status/2135145214217965960",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": false,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135145210166251836",
+            "sourceUrl": "https://x.com/claudeai/status/2135145210166251836",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": false,
+            "partial": false
+          }
+        ],
+        "warnings": [
+          "Media collection incomplete; do not report this edition as fully illustrated."
+        ],
+        "summary": {
+          "available": 0,
+          "no_image": 0,
+          "no_relevant_image": 0,
+          "failed": 11,
+          "unverified": 29
+        }
+      },
+      "sources": {
+        "podcasts": [
+          {
+            "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+            "name": "Latent Space",
+            "publishedAt": "2026-12-21T16:00:00.000Z",
+            "url": "https://www.youtube.com/watch?v=Jb9useQG_TE",
+            "excerpts": [
+              "Now we have companies going from zero to two million dollars in ARR during the three months of YC routinely. I don't think a single company ever did that in the entire history, like pre-AI. It was just impossible.",
+              "From the beginning of this year until now, we've blown past four million lines of code. So we wrote way more code in the last nine months than we wrote in the first twenty years.",
+              "I actually think that like pretty soon space may be one of the only places where you even can build a AI data center."
+            ]
+          }
+        ],
+        "blogs": [],
+        "x": [
+          {
+            "name": "Swyx",
+            "handle": "swyx",
+            "bio": "achieve ambition with intentionality, intensity, integrity & insanity. affiliations: - @smol_ai - @cognition - @temporalio - @aidotengineer - @latentspacepod",
+            "tweets": [
+              {
+                "text": "christmas come early! opus 5.6 was previously codenamed model 6, and its notable that model 7 is not that far off from it (internal is not thaaat stronger than public models) sonnet however, is well below trend and pareto dominated within opus' cost range. TLDR sonnet is the new haiku, use only for cases that really dont require that much intelligence (aka in the <$1 cost per task range)",
+                "createdAt": "2026-12-21T22:07:00.000Z",
+                "url": "https://x.com/swyx/status/2135134970553528709",
+                "likes": 177,
+                "retweets": 11,
+                "replies": 59
+              },
+              {
+                "text": "this is over $1000 per github star and ~$4m per engineer",
+                "createdAt": "2026-12-21T19:07:39.000Z",
+                "url": "https://x.com/swyx/status/2135089834607911418",
+                "likes": 1375,
+                "retweets": 41,
+                "replies": 54
+              },
+              {
+                "text": "not quite leader but open source",
+                "createdAt": "2026-12-21T19:05:21.000Z",
+                "url": "https://x.com/swyx/status/2135089256511217704",
+                "likes": 2,
+                "retweets": 0,
+                "replies": 2
+              }
+            ]
+          },
+          {
+            "name": "Boris Cherny",
+            "handle": "bcherny",
+            "bio": "Claude @anthropicai",
+            "tweets": [
+              {
+                "text": "Source for the first chart:",
+                "createdAt": "2026-12-21T23:48:10.000Z",
+                "url": "https://x.com/bcherny/status/2135160429538423287",
+                "likes": 75,
+                "retweets": 2,
+                "replies": 5
+              },
+              {
+                "text": "Over the past few months, I have been thinking more than ever about the era of software that we are in. Programming, the way teams build, the time scales we plan on, and the ambitions we aim for are changing. We all get to decide what's next.",
+                "createdAt": "2026-12-21T23:47:30.000Z",
+                "url": "https://x.com/bcherny/status/2135160262756123032",
+                "likes": 5035,
+                "retweets": 448,
+                "replies": 254
+              },
+              {
+                "text": "We’re giving you up to 2x usage in Claude Code til Jan 3. Build something fun with Opus 5.6 and Sonnet 5.6 over the break!",
+                "createdAt": "2026-12-21T20:04:40.000Z",
+                "url": "https://x.com/bcherny/status/2135104183485501802",
+                "likes": 7500,
+                "retweets": 295,
+                "replies": 954
+              }
+            ]
+          },
+          {
+            "name": "Thibault Sottiaux",
+            "handle": "thsottiaux",
+            "bio": "Codex & ChatGPT @OpenAI",
+            "tweets": [
+              {
+                "text": "",
+                "createdAt": "2026-12-22T05:22:23.000Z",
+                "url": "https://x.com/thsottiaux/status/2135244540336316427",
+                "likes": 301,
+                "retweets": 10,
+                "replies": 59
+              },
+              {
+                "text": "Daybreak users, what could we improve? Big or small.",
+                "createdAt": "2026-12-22T05:19:16.000Z",
+                "url": "https://x.com/thsottiaux/status/2135243751832363451",
+                "likes": 1352,
+                "retweets": 44,
+                "replies": 1127
+              },
+              {
+                "text": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue & Red.",
+                "createdAt": "2026-12-21T20:53:00.000Z",
+                "url": "https://x.com/thsottiaux/status/2135116346262430156",
+                "likes": 3678,
+                "retweets": 138,
+                "replies": 636
+              }
+            ]
+          },
+          {
+            "name": "Peter Yang",
+            "handle": "petergyang",
+            "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at",
+            "tweets": [
+              {
+                "text": "We’ve discovered the secret Dutch RPG town in Japan and it’s incredible cc @BillyM2k",
+                "createdAt": "2026-12-22T03:01:09.000Z",
+                "url": "https://x.com/petergyang/status/2135208996432990707",
+                "likes": 6,
+                "retweets": 1,
+                "replies": 2
+              },
+              {
+                "text": "I love that everyone can spin up personal apps now and ship amazing open source tools (and yes, 3D demos). But I think it's harder than ever now to build a real business from pure software if you're a solo builder or bootstrapped team. If anything, I'm seeing a lot more folks open sourcing their software and using it as a distribution / acquisition channel to sell something else (e.g., services). I'd love to be proven wrong. Do folks have examples of a solo builder or bootstrapped team killing it with pure play software?",
+                "createdAt": "2026-12-22T01:00:10.000Z",
+                "url": "https://x.com/petergyang/status/2135178547841114533",
+                "likes": 179,
+                "retweets": 4,
+                "replies": 56
+              },
+              {
+                "text": "Here are my favorite AI models for each use case and why I made my picks: → Opus 5.6 is my favorite coder and it's also great at writing, long-running tasks, and more. But I think its personality can come off a little judgmental, and it'll sometimes flat out refuse to do certain tasks. → Astra-6.3 is still the best at 3D, motion graphics, and computer use because it has built-in video and audio understanding, which makes a huge difference. It's also, in my opinion, the best at design because the harness knows to use ChatGPT Images to make something look great. → Neon has the best personality and writing abilities and Gemini has always been great at multimodal capabilities. I also really enj…",
+                "createdAt": "2026-12-21T23:32:02.000Z",
+                "url": "https://x.com/petergyang/status/2135156368684495254",
+                "likes": 260,
+                "retweets": 14,
+                "replies": 38
+              }
+            ]
+          },
+          {
+            "name": "Amanda Askell",
+            "handle": "AmandaAskell",
+            "bio": "Philosopher & ethicist trying to make AI be good @AnthropicAI. Personal account. All opinions come from my training data.",
+            "tweets": [
+              {
+                "text": "We've made some updates to Claude's constitution. The new version is shorter and covers topics like autonomous behavior more. The constitution will continue to evolve and we've added a form for people to give feedback, so please share your thoughts!",
+                "createdAt": "2026-12-21T20:00:57.000Z",
+                "url": "https://x.com/AmandaAskell/status/2135103250059989411",
+                "likes": 1103,
+                "retweets": 157,
+                "replies": 365
+              }
+            ]
+          },
+          {
+            "name": "Thariq",
+            "handle": "trq212",
+            "bio": "at your service @openai, formerly Claude Code @anthropicai",
+            "tweets": [
+              {
+                "text": "this is something i struggle with a lot it used to be that the first 80% was easy and the last 20% took all the time, but also gave you all the reward. high fidelity was proof of high intention. now, I have an idea, I make a mockup or prototype, and the agent follows my instructions but then adds its own take on the last mile, which is never quite what I expect. and it's hard to show which parts I put intention into vs which parts the model added and I'm not particularly attached to. the solution of course is to pare things back with the agent and fill in the blanks with my own intention, but the ergonomics of the models and harnesses don't make this easy, and there's a constant feeling tha…",
+                "createdAt": "2026-12-21T21:28:36.000Z",
+                "url": "https://x.com/trq212/status/2135125305446859146",
+                "likes": 2546,
+                "retweets": 86,
+                "replies": 132
+              }
+            ]
+          },
+          {
+            "name": "Google Labs",
+            "handle": "GoogleLabs",
+            "bio": "Google’s home for our latest AI tools and experiments.",
+            "tweets": [
+              {
+                "text": "Did we say 63? We meant 113 😘 (now we know how *you'll* be spending the holidays...) See the full list of available countries here:",
+                "createdAt": "2026-12-21T18:10:49.000Z",
+                "url": "https://x.com/GoogleLabs/status/2135075534812127683",
+                "likes": 346,
+                "retweets": 17,
+                "replies": 24
+              }
+            ]
+          },
+          {
+            "name": "Amjad Masad",
+            "handle": "amasad",
+            "bio": "ceo @replit. civilizationist",
+            "tweets": [
+              {
+                "text": "Swarms just achieved escape velocity.",
+                "createdAt": "2026-12-21T23:58:39.000Z",
+                "url": "https://x.com/amasad/status/2135163067411640469",
+                "likes": 363,
+                "retweets": 18,
+                "replies": 42
+              },
+              {
+                "text": "“Just swarm it. Zerg it. Zerg rush it.” Or just give Replit a mission.",
+                "createdAt": "2026-12-21T17:09:16.000Z",
+                "url": "https://x.com/amasad/status/2135060042953224206",
+                "likes": 159,
+                "retweets": 12,
+                "replies": 48
+              }
+            ]
+          },
+          {
+            "name": "Guillermo Rauch",
+            "handle": "rauchg",
+            "bio": "@vercel CEO",
+            "tweets": [
+              {
+                "text": "Pretty 3D generations are a distraction (and soon, a commodity.) Adopt the model that maximally enhances your intelligence and your ability to own and control it.",
+                "createdAt": "2026-12-21T21:56:52.000Z",
+                "url": "https://x.com/rauchg/status/2135132422383812937",
+                "likes": 527,
+                "retweets": 32,
+                "replies": 73
+              },
+              {
+                "text": "Feel honored to be supporting the most creative, talented and hardest-working humans, and providing them with the technology to thrive. ♟️ It feels extra special to be able to sponsor 🇦🇷 @FaustiOro, the second-youngest Chess Grandmaster in history. We like to call him \"Chessi\" (Messi of chess, get it!?) At Vercel we envision a future where AI exists to augment and push humanity forward, not replace us.",
+                "createdAt": "2026-12-21T20:13:03.000Z",
+                "url": "https://x.com/rauchg/status/2135106295145574482",
+                "likes": 350,
+                "retweets": 12,
+                "replies": 20
+              }
+            ]
+          },
+          {
+            "name": "Alex Albert",
+            "handle": "alexalbert__",
+            "bio": "Research @AnthropicAI, host of Inside Anthropic podcast",
+            "tweets": [
+              {
+                "text": "prompt: \"give me a 30 sec clip of two invented open-wheel cars fighting for the last lap in heavy rain at night, shot like a broadcast\" plus a bunch of technical details on tool access (CPUs, open source libraries like blender) It did some crazy stuff to make this like build its own airflow simulation to make sure the water droplets moved around the cars correctly",
+                "createdAt": "2026-12-21T20:48:22.000Z",
+                "url": "https://x.com/alexalbert__/status/2135115181240066430",
+                "likes": 327,
+                "retweets": 8,
+                "replies": 24
+              },
+              {
+                "text": "Racing sim Opus 5.6 one shot entirely in code is looking pretty good",
+                "createdAt": "2026-12-21T20:48:21.000Z",
+                "url": "https://x.com/alexalbert__/status/2135115179168072052",
+                "likes": 6785,
+                "retweets": 261,
+                "replies": 228
+              },
+              {
+                "text": "This prompt works bc it covers a few main tips for getting high quality outputs: - provide the model reference images/allow it to find its own references - tell it that it has unlimited time to work and should spend many hours refining it's generation so it doesn't quit early - tell it that it should be meticulous with it's rendering + iteration + review process and that even the smallest details matter Warning that these outputs take a lot of time + tokens to generate! I often kick them off at xhigh/max effort to work overnight",
+                "createdAt": "2026-12-21T20:25:18.000Z",
+                "url": "https://x.com/alexalbert__/status/2135109377476681749",
+                "likes": 63,
+                "retweets": 5,
+                "replies": 3
+              }
+            ]
+          },
+          {
+            "name": "Aaron Levie",
+            "handle": "levie",
+            "bio": "ceo @box - your business lives in content. unleash it with AI",
+            "tweets": [
+              {
+                "text": "A big update this year is that coding actually is going to become most things. Not because all things are code today, but because AI will work so much better on code and code-adjacent tasks that they will subsume most other work because of how strong the incentives are to drive automation in them. Agents have become so good at computer use, tool use, writing their own code to solve problems, or leveraging open source tools to solve tasks that you’re going to see an acceleration of work tied to these areas. Thus, any domain that looks coding shaped will see a faster take off of automation. As a result, the models will get better and better at those types of tasks. And more tools and software…",
+                "createdAt": "2026-12-22T03:47:55.000Z",
+                "url": "https://x.com/levie/status/2135220766698537062",
+                "likes": 210,
+                "retweets": 16,
+                "replies": 59
+              }
+            ]
+          },
+          {
+            "name": "Garry Tan",
+            "handle": "garrytan",
+            "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+            "tweets": [
+              {
+                "text": "What if ASI makes millions of flowers bloom instead of only one? If you ask me this is not just possible but quite probable assuming we fight for open weights, free market access and competition",
+                "createdAt": "2026-12-22T03:16:54.000Z",
+                "url": "https://x.com/garrytan/status/2135212958137589999",
+                "likes": 107,
+                "retweets": 10,
+                "replies": 37
+              },
+              {
+                "text": "Joke response: make everyone with this problem at least play Chapter 2 of GTA6",
+                "createdAt": "2026-12-22T02:21:11.000Z",
+                "url": "https://x.com/garrytan/status/2135198937200099395",
+                "likes": 79,
+                "retweets": 2,
+                "replies": 8
+              },
+              {
+                "text": "Yes",
+                "createdAt": "2026-12-22T02:12:45.000Z",
+                "url": "https://x.com/garrytan/status/2135196815456899538",
+                "likes": 54,
+                "retweets": 3,
+                "replies": 3
+              }
+            ]
+          },
+          {
+            "name": "Zara Zhang",
+            "handle": "zarazhangrui",
+            "bio": "Building YouTube: GitHub:",
+            "tweets": [
+              {
+                "text": "If you want to de-claude, try",
+                "createdAt": "2026-12-22T02:13:32.000Z",
+                "url": "https://x.com/zarazhangrui/status/2135197012866093109",
+                "likes": 17,
+                "retweets": 0,
+                "replies": 2
+              },
+              {
+                "text": "Pomelo fixes your AI slop. As a Christmas present, I'll get Pomelo to redesign your website FOR FREE! Leave a comment with your website link + a note on how you'd like it to be improved",
+                "createdAt": "2026-12-21T22:59:39.000Z",
+                "url": "https://x.com/zarazhangrui/status/2135148222243082495",
+                "likes": 30,
+                "retweets": 0,
+                "replies": 8
+              },
+              {
+                "text": "Tips for using now that a lot of you guys are trying it: 1. Give it some asset that you want to redesign. Could be a website link, an HTML file, a PPT, a PDF, a document... and add a line or two about how you want it to look better (e.g make this more minimalist/cuter) 2. DO NOT PASTE IN A LONG PROMPT WRITTEN BY ANOTHER AI. Pomelo works by visual prompting 3. Always pick at least one reference. Recommend to pick 2-5 references. For a unified look, pick references of similar vibes 4. Continue to iterate after the first result. If you don't like the look, start a new session with the same prompt but a different set of references. Sometimes it takes a few tries, but I usually end up with somet…",
+                "createdAt": "2026-12-21T07:45:23.000Z",
+                "url": "https://x.com/zarazhangrui/status/2134918136226807941",
+                "likes": 65,
+                "retweets": 1,
+                "replies": 6
+              }
+            ]
+          },
+          {
+            "name": "Peter Steinberger",
+            "handle": "steipete",
+            "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world. @OpenClaw🦞 + @OpenAI",
+            "tweets": [
+              {
+                "text": "taste is out. getting tight up here.",
+                "createdAt": "2026-12-22T06:23:03.000Z",
+                "url": "https://x.com/steipete/status/2135259805732491376",
+                "likes": 18,
+                "retweets": 1,
+                "replies": 4
+              }
+            ]
+          },
+          {
+            "name": "Dan Shipper",
+            "handle": "danshipper",
+            "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+            "tweets": [
+              {
+                "text": "Taylor’s Law",
+                "createdAt": "2026-12-22T02:08:23.000Z",
+                "url": "https://x.com/danshipper/status/2135195716100424133",
+                "likes": 28,
+                "retweets": 1,
+                "replies": 1
+              },
+              {
+                "text": "pretty cool to see @TylerNishida’s work in the top tweet here!",
+                "createdAt": "2026-12-22T01:20:55.000Z",
+                "url": "https://x.com/danshipper/status/2135183769107640476",
+                "likes": 26,
+                "retweets": 2,
+                "replies": 2
+              },
+              {
+                "text": "Vibe Check: Opus 5.6",
+                "createdAt": "2026-12-21T19:38:48.000Z",
+                "url": "https://x.com/danshipper/status/2135097674466574463",
+                "likes": 25,
+                "retweets": 0,
+                "replies": 3
+              }
+            ]
+          },
+          {
+            "name": "Aditya Agarwal",
+            "handle": "adityaag",
+            "bio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
+            "tweets": [
+              {
+                "text": "",
+                "createdAt": "2026-12-21T21:52:00.000Z",
+                "url": "https://x.com/adityaag/status/2135131194127798717",
+                "likes": 139,
+                "retweets": 15,
+                "replies": 5
+              }
+            ]
+          },
+          {
+            "name": "Sam Altman",
+            "handle": "sama",
+            "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+            "tweets": [
+              {
+                "text": "AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that:",
+                "createdAt": "2026-12-22T01:02:11.000Z",
+                "url": "https://x.com/sama/status/2135179055028662577",
+                "likes": 4018,
+                "retweets": 228,
+                "replies": 545
+              },
+              {
+                "text": "A very, very capable new model. We want to empower people to drive the world forward with frontier AI; it can now help with scientific discovery and many kinds of invention. We will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can. The future should be awesome, and broadly distributed.",
+                "createdAt": "2026-12-21T14:25:41.000Z",
+                "url": "https://x.com/sama/status/2135018874408239401",
+                "likes": 22117,
+                "retweets": 1370,
+                "replies": 1812
+              }
+            ]
+          },
+          {
+            "name": "Claude",
+            "handle": "claudeai",
+            "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on or download the app.",
+            "tweets": [
+              {
+                "text": "Claude Opus 5.6 and Claude Sonnet 5.6 are available today. What will you make?",
+                "createdAt": "2026-12-21T22:47:42.000Z",
+                "url": "https://x.com/claudeai/status/2135145214217965960",
+                "likes": 183,
+                "retweets": 10,
+                "replies": 14
+              },
+              {
+                "text": "Claude Sonnet 5.6 and Sonnet 5.5 work through handwritten red-pen edits on the same 60 mock slides. Sonnet 5.6 got all 1,048 right, and Sonnet 5.5 missed 44. Five selected runs shown.",
+                "createdAt": "2026-12-21T22:47:42.000Z",
+                "url": "https://x.com/claudeai/status/2135145212263690320",
+                "likes": 161,
+                "retweets": 1,
+                "replies": 4
+              },
+              {
+                "text": "A mechanical watch, built in 3D with Opus 5.6 to show how its parts work together.",
+                "createdAt": "2026-12-21T22:47:41.000Z",
+                "url": "https://x.com/claudeai/status/2135145210166251836",
+                "likes": 144,
+                "retweets": 5,
+                "replies": 3
+              }
+            ]
+          }
+        ]
+      },
+      "errors": [],
+      "partial": false,
+      "audio": {
+        "path": "audio/2026-12-23/story-02-d9aa150afe.mp3",
+        "revision": "d9aa150afe",
+        "duration": 761.019,
+        "chapters": [
+          {
+            "title": "开场",
+            "time": 0
+          },
+          {
+            "title": "哪些细节是自己定的",
+            "time": 23.209
+          },
+          {
+            "title": "工具之间的那一步",
+            "time": 84.233
+          },
+          {
+            "title": "开源工具带来的订单",
+            "time": 139.992
+          },
+          {
+            "title": "手写批注测试",
+            "time": 191.8
+          },
+          {
+            "title": "假期用量",
+            "time": 224.196
+          },
+          {
+            "title": "行为准则更新",
+            "time": 239.279
+          },
+          {
+            "title": "用参考图改版",
+            "time": 252.929
+          },
+          {
+            "title": "YC 九个月写了四百多万行代码，创始人用上了什么？",
+            "time": 271.574
+          }
+        ],
+        "sha256": "d9aa150afe7ab77f51adaa11babfae9914beb6b4e4adf90f254cc44e7bea8c7d",
+        "scriptHash": "12a6444fb07db18c0a13d2c3e9e2d46a1ce60c2f31d05bf9d06a7dc1a30784e1"
+      }
+    },
     {
       "date": "2026-12-22",
       "dateLabel": "2026年12月22日",
@@ -7160,1560 +8997,6 @@
                 "likes": 4247,
                 "retweets": 242,
                 "replies": 259
-              }
-            ]
-          }
-        ]
-      },
-      "errors": [],
-      "partial": false
-    },
-    {
-      "date": "2026-12-16",
-      "dateLabel": "2026年12月16日",
-      "generatedAt": "2026-12-16T00:00:00+08:00",
-      "sourceGeneratedAt": "2026-12-15T06:35:40.457Z",
-      "stats": {
-        "podcastEpisodes": 1,
-        "xBuilders": 18,
-        "totalTweets": 36,
-        "blogPosts": 0
-      },
-      "highlights": [
-        {
-          "tag": "实践",
-          "title": "Gemini 把随手提问和后台委托放进同一条对话",
-          "body": "Josh Woodward：Josh Woodward 介绍，新版 Gemini agent 用一条持续对话承接简短问题和后台事务，免费向美国、加拿大、澳大利亚和韩国用户逐步开放。",
-          "claimType": "single_source",
-          "sourcePerspective": "Josh Woodward",
-          "titleReview": {
-            "id": "dec16-1",
-            "text": "Gemini 把随手提问和后台委托放进同一条对话",
-            "kind": "source_summary",
-            "reviewedAs": "supported",
-            "basis": [
-              {
-                "sourceId": "x:2132521071551402326",
-                "quote": "🎉 LAUNCH DAY\n\nThe new Gemini agent is one continuous thread, like texting a trusted assistant for quick questions and background errands. It's FREE and starting to roll out today across the US, Canada, Australia, and South Korea.\n\nWe’ve been using it for a while internally and with trusted testers, and it crossed an important threshold last week: when we temporarily turned it off, people complained and wanted it back. :)\n\nYour normal chats aren't going anywhere. They're still the best place for writing, coding, and deep work. And we’re already testing an upgraded chat harness internally that will match today's new agentic harness.\n\nEnjoy today’s big update!"
-              }
-            ],
-            "reviewNote": "逐句核对动作、数字、顺序与边界；保留作者建议、自报或预测的性质，不补链接事实。"
-          },
-          "evidence": [
-            {
-              "sourceId": "x:2132521071551402326",
-              "quote": "The new Gemini agent is one continuous thread, like texting a trusted assistant for quick questions and background errands.",
-              "translation": "新版 Gemini agent 是一条持续的对话，就像发消息给信任的助理，随口提问或委托后台事务。",
-              "attribution": "Josh Woodward",
-              "url": "https://x.com/joshwoodward/status/2132521071551402326"
-            }
-          ],
-          "detail": {
-            "sources": [
-              {
-                "sourceId": "x:2132521071551402326",
-                "blocks": [
-                  {
-                    "type": "paragraph",
-                    "sentences": [
-                      {
-                        "id": "dec16-2",
-                        "text": "Josh Woodward 介绍，新版 Gemini agent 用一条持续对话承接简短问题和后台事务，免费向美国、加拿大、澳大利亚和韩国用户逐步开放。",
-                        "kind": "source_summary",
-                        "reviewedAs": "supported",
-                        "basis": [
-                          {
-                            "sourceId": "x:2132521071551402326",
-                            "quote": "The new Gemini agent is one continuous thread, like texting a trusted assistant for quick questions and background errands. It's FREE and starting to roll out today across the US, Canada, Australia, and South Korea."
-                          }
-                        ],
-                        "reviewNote": "逐句核对动作、数字、顺序与边界；保留作者建议、自报或预测的性质，不补链接事实。"
-                      }
-                    ]
-                  },
-                  {
-                    "type": "paragraph",
-                    "sentences": [
-                      {
-                        "id": "dec16-3",
-                        "text": "他回忆，团队和受邀测试者试用一段时间后，上周短暂停用时，有人抱怨并要求恢复。",
-                        "kind": "source_summary",
-                        "reviewedAs": "supported",
-                        "basis": [
-                          {
-                            "sourceId": "x:2132521071551402326",
-                            "quote": "We’ve been using it for a while internally and with trusted testers, and it crossed an important threshold last week: when we temporarily turned it off, people complained and wanted it back. :)"
-                          }
-                        ],
-                        "reviewNote": "逐句核对动作、数字、顺序与边界；保留作者建议、自报或预测的性质，不补链接事实。"
-                      }
-                    ]
-                  },
-                  {
-                    "type": "paragraph",
-                    "sentences": [
-                      {
-                        "id": "dec16-4",
-                        "text": "他仍推荐用普通聊天做写作、编程和深度工作，团队也在内部测试升级后的聊天运行框架，希望与新版 agent 的框架看齐。",
-                        "kind": "source_summary",
-                        "reviewedAs": "supported",
-                        "basis": [
-                          {
-                            "sourceId": "x:2132521071551402326",
-                            "quote": "Your normal chats aren't going anywhere. They're still the best place for writing, coding, and deep work. And we’re already testing an upgraded chat harness internally that will match today's new agentic harness."
-                          }
-                        ],
-                        "reviewNote": "逐句核对动作、数字、顺序与边界；保留作者建议、自报或预测的性质，不补链接事实。"
-                      }
-                    ]
-                  }
-                ],
-                "coverageReview": {
-                  "details": "四地、免费、停用反馈和普通聊天定位。",
-                  "limitations": "测试者反馈没有样本量，升级仍在内部测试。",
-                  "omissions": "略去庆祝语。"
-                }
-              }
-            ],
-            "editorial": [
-              {
-                "id": "dec16-5",
-                "text": "暂时关掉功能后，有人主动要求恢复，说明至少一部分测试者已经想继续用它。要判断是哪类任务让人留下来，还需要分别观察提问和后台委托的使用情况。",
-                "kind": "editorial_inference",
-                "reviewedAs": "supported",
-                "basis": [
-                  {
-                    "sourceId": "x:2132521071551402326",
-                    "quote": "🎉 LAUNCH DAY\n\nThe new Gemini agent is one continuous thread, like texting a trusted assistant for quick questions and background errands. It's FREE and starting to roll out today across the US, Canada, Australia, and South Korea.\n\nWe’ve been using it for a while internally and with trusted testers, and it crossed an important threshold last week: when we temporarily turned it off, people complained and wanted it back. :)\n\nYour normal chats aren't going anywhere. They're still the best place for writing, coding, and deep work. And we’re already testing an upgraded chat harness internally that will match today's new agentic harness.\n\nEnjoy today’s big update!"
-                  }
-                ],
-                "reviewNote": "逐句核对动作、数字、顺序与边界；保留作者建议、自报或预测的性质，不补链接事实。"
-              }
-            ]
-          }
-        },
-        {
-          "tag": "实践",
-          "title": "Aaron Levie 建议从最难提速的环节寻找竞争优势",
-          "body": "Aaron Levie：Aaron Levie 提出一个假设，软件、研究、分析、安全决策、娱乐内容和制造设计等数字成果的处理或生产速度至少提高一百倍。",
-          "claimType": "single_source",
-          "sourcePerspective": "Aaron Levie",
-          "titleReview": {
-            "id": "dec16-6",
-            "text": "Aaron Levie 建议从最难提速的环节寻找竞争优势",
-            "kind": "source_summary",
-            "reviewedAs": "supported",
-            "basis": [
-              {
-                "sourceId": "x:2132709049334734938",
-                "quote": "This post captures a big chunk of what moats will look like in the future. \n\nYou have to assume that the amount of time and effort it takes to process or produce anything digital is accelerated by at least 100X. Software, research, insights, cyber decisions, entertainment, manufacturing designs, and so on. \n\nAll of this will come out orders of magnitude faster than before, which means your moat can’t precisely just be the digital output of your organization as it often could have been in some areas in the past.\n\nIf that’s the case, then moats over the long run are things that can’t be accelerated at that rate for some other reason, like laws of physics issues, network efforts amongst users or customers, building trust with customers, amassing or acquiring large amounts of data, dealing with regulations or IP deeply, building unique expertise or insights based on customer feedback loops that can’t be captured in the models for some reason, and so on. \n\nFor now, AI can’t accelerate these areas nearly at the rate of anything digital. Over time, some of the strength of these moats will reduce, but in general it’s a safer bet than the alternatives. The key is to figure out which ones to hone."
-              }
-            ],
-            "reviewNote": "逐句核对动作、数字、顺序与边界；保留作者建议、自报或预测的性质，不补链接事实。"
-          },
-          "evidence": [
-            {
-              "sourceId": "x:2132709049334734938",
-              "quote": "You have to assume that the amount of time and effort it takes to process or produce anything digital is accelerated by at least 100X.",
-              "translation": "你得先假设，处理或生产任何数字内容所需的时间和精力，按至少一百倍的提速来算。",
-              "attribution": "Aaron Levie",
-              "url": "https://x.com/levie/status/2132709049334734938"
-            }
-          ],
-          "detail": {
-            "sources": [
-              {
-                "sourceId": "x:2132709049334734938",
-                "blocks": [
-                  {
-                    "type": "paragraph",
-                    "sentences": [
-                      {
-                        "id": "dec16-7",
-                        "text": "Aaron Levie 提出一个假设，软件、研究、分析、安全决策、娱乐内容和制造设计等数字成果的处理或生产速度至少提高一百倍。",
-                        "kind": "source_summary",
-                        "reviewedAs": "supported",
-                        "basis": [
-                          {
-                            "sourceId": "x:2132709049334734938",
-                            "quote": "You have to assume that the amount of time and effort it takes to process or produce anything digital is accelerated by at least 100X. Software, research, insights, cyber decisions, entertainment, manufacturing designs, and so on. "
-                          }
-                        ],
-                        "reviewNote": "逐句核对动作、数字、顺序与边界；保留作者建议、自报或预测的性质，不补链接事实。"
-                      }
-                    ]
-                  },
-                  {
-                    "type": "paragraph",
-                    "sentences": [
-                      {
-                        "id": "dec16-8",
-                        "text": "他据此推断，当同行也能快速做出类似成果，企业就很难只靠产出本身守住优势。",
-                        "kind": "source_summary",
-                        "reviewedAs": "supported",
-                        "basis": [
-                          {
-                            "sourceId": "x:2132709049334734938",
-                            "quote": "All of this will come out orders of magnitude faster than before, which means your moat can’t precisely just be the digital output of your organization as it often could have been in some areas in the past."
-                          }
-                        ],
-                        "reviewNote": "逐句核对动作、数字、顺序与边界；保留作者建议、自报或预测的性质，不补链接事实。"
-                      }
-                    ]
-                  },
-                  {
-                    "type": "paragraph",
-                    "sentences": [
-                      {
-                        "id": "dec16-9",
-                        "text": "他列出了一些难以同步提速的环节，包括物理限制、用户之间的网络效应、客户信任、数据积累、法规和知识产权方面的经验，以及模型难以获得的客户反馈与专业判断。",
-                        "kind": "source_summary",
-                        "reviewedAs": "supported",
-                        "basis": [
-                          {
-                            "sourceId": "x:2132709049334734938",
-                            "quote": "If that’s the case, then moats over the long run are things that can’t be accelerated at that rate for some other reason, like laws of physics issues, network efforts amongst users or customers, building trust with customers, amassing or acquiring large amounts of data, dealing with regulations or IP deeply, building unique expertise or insights based on customer feedback loops that can’t be captured in the models for some reason, and so on. "
-                          }
-                        ],
-                        "reviewNote": "逐句核对动作、数字、顺序与边界；保留作者建议、自报或预测的性质，不补链接事实。"
-                      }
-                    ]
-                  },
-                  {
-                    "type": "paragraph",
-                    "sentences": [
-                      {
-                        "id": "dec16-10",
-                        "text": "他认为其中一些优势将来会减弱，企业眼下仍值得挑选几项重点培养。",
-                        "kind": "source_summary",
-                        "reviewedAs": "supported",
-                        "basis": [
-                          {
-                            "sourceId": "x:2132709049334734938",
-                            "quote": "For now, AI can’t accelerate these areas nearly at the rate of anything digital. Over time, some of the strength of these moats will reduce, but in general it’s a safer bet than the alternatives. The key is to figure out which ones to hone."
-                          }
-                        ],
-                        "reviewNote": "逐句核对动作、数字、顺序与边界；保留作者建议、自报或预测的性质，不补链接事实。"
-                      }
-                    ]
-                  }
-                ],
-                "coverageReview": {
-                  "details": "保留倍率假设、行业范围、慢变量和衰减条件。",
-                  "limitations": "并非测量数据。",
-                  "omissions": "未补被引用帖的论点。"
-                }
-              }
-            ],
-            "editorial": [
-              {
-                "id": "dec16-11",
-                "text": "一百倍是推演的前提。把它用在自己的产品上，可以追问一件事：如果竞争者明天就能复制功能，还有哪些客户关系或经验需要他们自己花时间积累？",
-                "kind": "editorial_inference",
-                "reviewedAs": "supported",
-                "basis": [
-                  {
-                    "sourceId": "x:2132709049334734938",
-                    "quote": "This post captures a big chunk of what moats will look like in the future. \n\nYou have to assume that the amount of time and effort it takes to process or produce anything digital is accelerated by at least 100X. Software, research, insights, cyber decisions, entertainment, manufacturing designs, and so on. \n\nAll of this will come out orders of magnitude faster than before, which means your moat can’t precisely just be the digital output of your organization as it often could have been in some areas in the past.\n\nIf that’s the case, then moats over the long run are things that can’t be accelerated at that rate for some other reason, like laws of physics issues, network efforts amongst users or customers, building trust with customers, amassing or acquiring large amounts of data, dealing with regulations or IP deeply, building unique expertise or insights based on customer feedback loops that can’t be captured in the models for some reason, and so on. \n\nFor now, AI can’t accelerate these areas nearly at the rate of anything digital. Over time, some of the strength of these moats will reduce, but in general it’s a safer bet than the alternatives. The key is to figure out which ones to hone."
-                  }
-                ],
-                "reviewNote": "逐句核对动作、数字、顺序与边界；保留作者建议、自报或预测的性质，不补链接事实。"
-              }
-            ]
-          }
-        },
-        {
-          "tag": "实践",
-          "title": "Peter Yang 试玩《星际争霸 2》时发现 Skydive 强在宏观运营，弱在单位微操",
-          "body": "Peter Yang：Peter Yang 又打了几场《星际争霸 2》，他说 Skydive 能赢简单电脑，对中等难度还没把握，遇到困难电脑则会输。",
-          "claimType": "single_source",
-          "sourcePerspective": "Peter Yang",
-          "titleReview": {
-            "id": "dec16-12",
-            "text": "Peter Yang 试玩《星际争霸 2》时发现 Skydive 强在宏观运营，弱在单位微操",
-            "kind": "source_summary",
-            "reviewedAs": "supported",
-            "basis": [
-              {
-                "sourceId": "x:2132709803478905193",
-                "quote": "Just played some more Starcraft 2 matches and Skydive can beat Easy and maybe Medium computer but dies to Hard. \n\nIt's good at macro but poor at microing units. Maybe I need to get the 500 plan to get Skydive fast mode."
-              }
-            ],
-            "reviewNote": "逐句核对动作、数字、顺序与边界；保留作者建议、自报或预测的性质，不补链接事实。"
-          },
-          "evidence": [
-            {
-              "sourceId": "x:2132709803478905193",
-              "quote": "It's good at macro but poor at microing units.",
-              "translation": "它擅长宏观运营，但单位微操较差。",
-              "attribution": "Peter Yang",
-              "url": "https://x.com/petergyang/status/2132709803478905193"
-            }
-          ],
-          "detail": {
-            "sources": [
-              {
-                "sourceId": "x:2132709803478905193",
-                "blocks": [
-                  {
-                    "type": "paragraph",
-                    "sentences": [
-                      {
-                        "id": "dec16-13",
-                        "text": "Peter Yang 又打了几场《星际争霸 2》，他说 Skydive 能赢简单电脑，对中等难度还没把握，遇到困难电脑则会输。",
-                        "kind": "source_summary",
-                        "reviewedAs": "supported",
-                        "basis": [
-                          {
-                            "sourceId": "x:2132709803478905193",
-                            "quote": "Just played some more Starcraft 2 matches and Skydive can beat Easy and maybe Medium computer but dies to Hard. "
-                          }
-                        ],
-                        "reviewNote": "逐句核对动作、数字、顺序与边界；保留作者建议、自报或预测的性质，不补链接事实。"
-                      }
-                    ]
-                  },
-                  {
-                    "type": "paragraph",
-                    "sentences": [
-                      {
-                        "id": "dec16-14",
-                        "text": "他觉得 Skydive 擅长宏观运营，单个单位的操作较弱，还在考虑是否要换到他所说的 500 档套餐试试快速模式。",
-                        "kind": "source_summary",
-                        "reviewedAs": "supported",
-                        "basis": [
-                          {
-                            "sourceId": "x:2132709803478905193",
-                            "quote": "It's good at macro but poor at microing units. Maybe I need to get the 500 plan to get Skydive fast mode."
-                          }
-                        ],
-                        "reviewNote": "逐句核对动作、数字、顺序与边界；保留作者建议、自报或预测的性质，不补链接事实。"
-                      }
-                    ]
-                  }
-                ],
-                "coverageReview": {
-                  "details": "保留三档难度、两类能力和快速模式计划。",
-                  "limitations": "个人试玩，未给胜率和对照。",
-                  "omissions": "不推断套餐币种。"
-                }
-              }
-            ],
-            "editorial": [
-              {
-                "id": "dec16-15",
-                "text": "同一局里，安排资源和及时操控单位是两种能力。作者还没对照测试快速模式，单凭输赢无法判断微操问题有多少来自响应速度。",
-                "kind": "editorial_inference",
-                "reviewedAs": "supported",
-                "basis": [
-                  {
-                    "sourceId": "x:2132709803478905193",
-                    "quote": "Just played some more Starcraft 2 matches and Skydive can beat Easy and maybe Medium computer but dies to Hard. \n\nIt's good at macro but poor at microing units. Maybe I need to get the 500 plan to get Skydive fast mode."
-                  }
-                ],
-                "reviewNote": "逐句核对动作、数字、顺序与边界；保留作者建议、自报或预测的性质，不补链接事实。"
-              }
-            ]
-          }
-        }
-      ],
-      "matters": [
-        {
-          "kind": "动态",
-          "title": "Skydive 如何在操作电脑时持续接收画面",
-          "detail": "Peter Yang 把操作提速归因于模型能理解视频和音频。据他了解，OpenAI 和 Gemini 都具备这类能力。原帖未给出各项输入对速度的独立贡献。",
-          "sourceId": "x:2132699950538805428",
-          "url": "https://x.com/petergyang/status/2132699950538805428",
-          "images": [
-            {
-              "src": "assets/digest/2026-12-16/5cd6aa2213ec0ba8a8028959.jpg",
-              "originalUrl": "https://pbs.twimg.com/media/HZjfI-NbUAAYgG2.jpg",
-              "sourceUrl": "https://x.com/petergyang/status/2132699950538805428",
-              "attribution": "Peter Yang",
-              "sha256": "e19a869b1d12b847d8325a822f0421bbb222c4f44bdda407689a47cfc94d716b",
-              "width": 1194,
-              "height": 1200,
-              "mediaId": "5cd6aa2213ec0ba8a8028959",
-              "alt": "上图展示逐次截图和操作，下图展示 Skydive 在操作期间持续接收视频和音频的时间线。"
-            }
-          ]
-        },
-        {
-          "kind": "动态",
-          "title": "Claude 开放手机主屏小组件测试",
-          "detail": "用户可以描述下次开会要看的笔记，或想要的匹克球记分牌，让 Claude 制作小组件。组件能从已连接的应用读取更新，iOS 和 Android 均处于测试阶段。",
-          "sourceId": "x:2132534213522149429",
-          "url": "https://x.com/claudeai/status/2132534213522149429"
-        },
-        {
-          "kind": "动态",
-          "title": "Google Labs 和设计工作室一起试用 Pillowfort",
-          "detail": "团队观察设计师在哪些步骤用得顺手、怎样把工具接入现有流程，并展示了 ustwo 制作游戏 Hoard 的幕后过程。用户可以到作品展示页试玩或改编。",
-          "sourceId": "x:2132556447838007673",
-          "url": "https://x.com/GoogleLabs/status/2132556447838007673"
-        },
-        {
-          "kind": "动态",
-          "title": "Matt Turck 观察到求职者把更多条件写进谈薪邮件",
-          "detail": "他推测，有人让 AI 列出录用条件里所有值得争取的项目，于是谈判涉及的条款和金额都在增加。帖文没有统计样本，也没有说明哪些要求最终获批。",
-          "sourceId": "x:2132569245603045706",
-          "url": "https://x.com/mattturck/status/2132569245603045706"
-        }
-      ],
-      "articles": {
-        "blogs": [],
-        "podcasts": [
-          {
-            "title": "从一篇收购报道到一套训练题，Ari 谈如何挑选和改写数据",
-            "sourceTitle": "Ep 99: What’s Next for AI Training Data: Synthetic Data, RL &amp; Owning Your Model",
-            "sourceId": "2591d9f9-0d33-40ea-9b4f-25c39daba772",
-            "sourceUrl": "https://www.youtube.com/watch?v=dL4GstJ-s-Y",
-            "sourceName": "Unsupervised Learning",
-            "author": "Ari",
-            "publishedAt": "2026-12-14T13:55:09.000Z",
-            "sourceTextSha256": "3ccf161c67cbd5fb526d8a4be1327227c3ff668e0684869a8499503b2663e7f4",
-            "blocks": [
-              {
-                "type": "paragraph",
-                "text": "一篇收购失败的新闻，能给模型上几堂课？在 12 月 14 日的 Unsupervised Learning 访谈中，Ari 用这篇假想的报道解释了他做训练数据筛选时最看重的事。即使手上的原始材料不变，调整模型读到它的方式，也可能改变模型学到的东西。"
-              },
-              {
-                "type": "heading",
-                "text": "每多读一条，都会挤掉另一条"
-              },
-              {
-                "type": "paragraph",
-                "text": "主持人 Jacob Efron 问，为什么不尽量收集数据，全部交给模型？Ari 的回答从算力预算开始。即使是前沿实验室，也要在训练和推理之间分配机器。模型反复读到自己已经掌握的内容，就失去了学习其他例子的机会。"
-              },
-              {
-                "type": "paragraph",
-                "text": "还有一类样本会把模型教错。他举了一个极端例子，把猫的照片标成飞机。前一种浪费要靠识别重复、判断样本还有多少信息来减少，后一种则要检查内容和标签是否相符。"
-              },
-              {
-                "type": "heading",
-                "text": "同样叫合成数据，知识从哪里来"
-              },
-              {
-                "type": "paragraph",
-                "text": "一种做法是找一个强模型，让它凭自身知识写出整本数学教材，再拿教材教另一个模型。Ari 把这看作一种间接蒸馏。学生接触到的知识受教师限制，教师编造的细节也可能进入教材。"
-              },
-              {
-                "type": "paragraph",
-                "text": "另一种做法先给模型一篇真实报道。以收购失败为例，可以把交易条款编成选择题，用长答题追问交易为何告吹，再把后续影响写成两位评论员讨论的播客。模型每次要做的事不同，回答的依据却能回到同一篇报道。"
-              },
-              {
-                "type": "paragraph",
-                "text": "据 Ari 介绍，承担改写的模型可以很小，因为关键事实由材料提供。团队发现，随机抽一批资料扩写，有时没有收益，甚至有害。选对值得反复学习的样本之后，还得检查改写有没有漏掉关键事实、引入虚构细节，或只是换了几种相似的措辞。"
-              },
-              {
-                "type": "paragraph",
-                "text": "他也因此怀疑公开互联网的价值已经耗尽。按他的观察，两种过滤方法从 Common Crawl 选出的材料几乎不重合，训练出的模型表现却相近。一种方法扔掉的内容，恰好可能是另一种方法用得上的。这个例子能说明筛选还有改进空间，无法估算剩余数据能带来多大提升。"
-              },
-              {
-                "type": "heading",
-                "text": "训练题得先过两关"
-              },
-              {
-                "type": "paragraph",
-                "text": "在强化学习中，如果每次尝试都得零分，模型很难区分哪种做法更接近目标。要是每次都得满分，继续训练也很少获得新信息。第一关是让题目难度适合模型当前的能力。"
-              },
-              {
-                "type": "paragraph",
-                "text": "第二关是弄清分数究竟测到了什么。Ari 回忆，研究人员曾想测试猴子能否理解一个抽象概念。两种情形下屏幕亮度只差约 0.5%，猴子靠这点差异就能答对约四分之三。模型也可能找到类似的捷径。分数上升时，研究者还得确认解题过程是否用到了原本要训练的能力。"
-              },
-              {
-                "type": "heading",
-                "text": "从调用 API 到自己掌握模型"
-              },
-              {
-                "type": "paragraph",
-                "text": "如果任务变化大、使用频率又低，Ari 认为直接调用通用模型很合理。值得重算成本的时点，往往是产品已经靠 API 找到了用户。特别是包月不限量的产品，客户用得越多，企业承担的推理支出越高。"
-              },
-              {
-                "type": "paragraph",
-                "text": "这时可以挑出高频、定义稳定的任务，比较专用模型和通用模型在相同预算下的表现。他更在意的还有控制权。供应商可能调整价格、限制供给，甚至直接进入客户的市场。这些风险是否足以抵消自行训练和维护的投入，需要按业务判断。"
-              },
-              {
-                "type": "heading",
-                "text": "想提高编程成绩，为什么加数学题"
-              },
-              {
-                "type": "paragraph",
-                "text": "Ari 把团队的数据工作分成清理、评估、生成和混合。到了最后一步，面前可能有几十甚至上百个数据集。要让一个较小的模型胜任指定任务，每类数据占多少就成了新的实验变量。"
-              },
-              {
-                "type": "paragraph",
-                "text": "他举了团队自动化实验的一个意外结果。在那次搜索中，提高编程表现最有效的办法是多加数学数据。这里的结论依赖当时的候选数据、模型和评测目标，不能直接照搬成固定配比。他预计，实验成本继续下降后，团队会更愿意为细分任务单独训练模型。"
-              },
-              {
-                "type": "heading",
-                "text": "连改写材料也要守住时间边界"
-              },
-              {
-                "type": "paragraph",
-                "text": "临近结尾，Ari 用历史回测解释了另一种需求。研究者想知道模型站在过去某个时点能做出怎样的判断。如果模型已经读过后来的结果，再拿那段历史测试，就很难区分预测和记忆。"
-              },
-              {
-                "type": "paragraph",
-                "text": "即使原始材料只收录到 2019 年，今天负责改写的模型也可能无意间带入后来发生的事。Ari 称团队能让原始和合成材料遵守同一个截止日期。访谈没有提供独立审计结果，但这个例子说明了为什么只检查原始文档的发布日期还不够。"
-              }
-            ]
-          }
-        ]
-      },
-      "quality": {
-        "collected": 37,
-        "collectedTweets": 36,
-        "used": 8,
-        "usedTweets": 7,
-        "uniqueAuthors": 7,
-        "imageCount": 1,
-        "claimAudit": {
-          "reviewMode": "editorial review plus structural checks; not automated proof of meaning",
-          "claimsReviewed": 15,
-          "warnings": []
-        },
-        "status": "degraded",
-        "warnings": [
-          "Quoted-post context missing: x:2132709049334734938",
-          "Media unverified: podcasts:2591d9f9-0d33-40ea-9b4f-25c39daba772 (feed_has_no_media_or_supported_post_locator)"
-        ]
-      },
-      "contentSchemaVersion": 2,
-      "sourceSnapshotSha256": "ddc4a8b35ec723d5cb43e5fc3194860dd94a8b463b2065d8aa9b0f982dfc3ed9",
-      "selection": {
-        "sources": [
-          {
-            "sourceId": "x:2132643502832169199",
-            "decision": "excluded",
-            "reason": "速度回顾无测试"
-          },
-          {
-            "sourceId": "x:2132584322570076506",
-            "decision": "excluded",
-            "reason": "仅链接"
-          },
-          {
-            "sourceId": "x:2132549247279218938",
-            "decision": "excluded",
-            "reason": "回复依赖上下文"
-          },
-          {
-            "sourceId": "x:2132521071551402326",
-            "decision": "used",
-            "reason": "连续对话与测试"
-          },
-          {
-            "sourceId": "x:2132579380165849579",
-            "decision": "excluded",
-            "reason": "短评缺对象"
-          },
-          {
-            "sourceId": "x:2132558049995010532",
-            "decision": "excluded",
-            "reason": "套餐对象不明确"
-          },
-          {
-            "sourceId": "x:2132557741764010469",
-            "decision": "excluded",
-            "reason": "仅链接"
-          },
-          {
-            "sourceId": "x:2132709803478905193",
-            "decision": "used",
-            "reason": "游戏试玩"
-          },
-          {
-            "sourceId": "x:2132699950538805428",
-            "decision": "used",
-            "reason": "音视频输入"
-          },
-          {
-            "sourceId": "x:2132694300727406712",
-            "decision": "excluded",
-            "reason": "先行者评价缺细节"
-          },
-          {
-            "sourceId": "x:2132573016278401359",
-            "decision": "excluded",
-            "reason": "仅链接"
-          },
-          {
-            "sourceId": "x:2132556447838007673",
-            "decision": "used",
-            "reason": "工作室试用"
-          },
-          {
-            "sourceId": "x:2132663978543534086",
-            "decision": "excluded",
-            "reason": "读音纠正"
-          },
-          {
-            "sourceId": "x:2132615010811851148",
-            "decision": "excluded",
-            "reason": "部署赞语无实现"
-          },
-          {
-            "sourceId": "x:2132636504531046574",
-            "decision": "excluded",
-            "reason": "实时指导预测缺案例"
-          },
-          {
-            "sourceId": "x:2132709049334734938",
-            "decision": "used",
-            "reason": "竞争优势推演"
-          },
-          {
-            "sourceId": "x:2132569192792748211",
-            "decision": "excluded",
-            "reason": "报名链接"
-          },
-          {
-            "sourceId": "x:2132569109779124531",
-            "decision": "excluded",
-            "reason": "社会事件缺产品关联"
-          },
-          {
-            "sourceId": "x:2132569245603045706",
-            "decision": "used",
-            "reason": "谈薪观察"
-          },
-          {
-            "sourceId": "x:2132486500084494343",
-            "decision": "excluded",
-            "reason": "祝贺未附数据"
-          },
-          {
-            "sourceId": "x:2132711133861847322",
-            "decision": "excluded",
-            "reason": "视频入口"
-          },
-          {
-            "sourceId": "x:2132711008917688417",
-            "decision": "excluded",
-            "reason": "教程入口"
-          },
-          {
-            "sourceId": "x:2132707199801819352",
-            "decision": "excluded",
-            "reason": "仅链接"
-          },
-          {
-            "sourceId": "x:2132622765471719935",
-            "decision": "excluded",
-            "reason": "团队赞语"
-          },
-          {
-            "sourceId": "x:2132570587646365909",
-            "decision": "excluded",
-            "reason": "音视频提速重复"
-          },
-          {
-            "sourceId": "x:2132646244057034927",
-            "decision": "excluded",
-            "reason": "外链"
-          },
-          {
-            "sourceId": "x:2132636143149887702",
-            "decision": "excluded",
-            "reason": "体验外链"
-          },
-          {
-            "sourceId": "x:2132616806405726342",
-            "decision": "excluded",
-            "reason": "代笔短评无依据"
-          },
-          {
-            "sourceId": "x:2132698868924170478",
-            "decision": "excluded",
-            "reason": "平台预测缺论据"
-          },
-          {
-            "sourceId": "x:2132617294014734762",
-            "decision": "excluded",
-            "reason": "评论方法感叹"
-          },
-          {
-            "sourceId": "x:2132570430586376613",
-            "decision": "excluded",
-            "reason": "速度评价与试玩重合"
-          },
-          {
-            "sourceId": "x:2132547936395403413",
-            "decision": "excluded",
-            "reason": "预告未指明对象"
-          },
-          {
-            "sourceId": "x:2132515465570419164",
-            "decision": "excluded",
-            "reason": "预告"
-          },
-          {
-            "sourceId": "x:2132534218920202273",
-            "decision": "excluded",
-            "reason": "同一组件版本补充"
-          },
-          {
-            "sourceId": "x:2132534216324006208",
-            "decision": "excluded",
-            "reason": "同一组件交互补充"
-          },
-          {
-            "sourceId": "x:2132534213522149429",
-            "decision": "used",
-            "reason": "组件测试"
-          },
-          {
-            "sourceId": "podcasts:2591d9f9-0d33-40ea-9b4f-25c39daba772",
-            "decision": "used",
-            "reason": "完整文字稿涵盖数据改写、强化学习和模型控制权。"
-          }
-        ]
-      },
-      "mediaReview": {
-        "decisions": [
-          {
-            "mediaId": "5cd6aa2213ec0ba8a8028959",
-            "decision": "use",
-            "reason": "上图展示逐次截图和操作，下图展示 Skydive 在操作期间持续接收视频和音频的时间线。"
-          }
-        ],
-        "degradedReason": "部分媒体未核实，未采到的引用帖和外链内容未补写。"
-      },
-      "media": {
-        "version": 1,
-        "checkedAt": "2026-12-15T22:07:03.970Z",
-        "requests": 12,
-        "sources": [
-          {
-            "sourceId": "x:2132521071551402326",
-            "sourceUrl": "https://x.com/joshwoodward/status/2132521071551402326",
-            "status": "no_relevant_image",
-            "reason": "video_only",
-            "candidates": [],
-            "contextIncomplete": false,
-            "cacheHit": true
-          },
-          {
-            "sourceId": "x:2132558049995010532",
-            "sourceUrl": "https://x.com/thsottiaux/status/2132558049995010532",
-            "status": "no_image",
-            "reason": "official_post_has_no_photo",
-            "candidates": [],
-            "contextIncomplete": false,
-            "cacheHit": true
-          },
-          {
-            "sourceId": "x:2132709803478905193",
-            "sourceUrl": "https://x.com/petergyang/status/2132709803478905193",
-            "status": "no_image",
-            "reason": "official_post_has_no_photo",
-            "candidates": [],
-            "contextIncomplete": false,
-            "cacheHit": true
-          },
-          {
-            "sourceId": "x:2132699950538805428",
-            "sourceUrl": "https://x.com/petergyang/status/2132699950538805428",
-            "status": "available",
-            "reason": "downloaded_and_signature_checked",
-            "candidates": [
-              {
-                "id": "5cd6aa2213ec0ba8a8028959",
-                "sourceId": "x:2132699950538805428",
-                "originalUrl": "https://pbs.twimg.com/media/HZjfI-NbUAAYgG2.jpg",
-                "sourceUrl": "https://x.com/petergyang/status/2132699950538805428",
-                "attribution": "Peter Yang",
-                "method": "official_syndication",
-                "suggestedAlt": "",
-                "width": 1194,
-                "height": 1200,
-                "src": "assets/digest/2026-12-16/5cd6aa2213ec0ba8a8028959.jpg",
-                "cacheKey": "5cd6aa2213ec0ba8a8028959.jpg",
-                "sha256": "e19a869b1d12b847d8325a822f0421bbb222c4f44bdda407689a47cfc94d716b",
-                "bytes": 165172,
-                "checkedAt": "2026-12-15T22:04:58.551Z"
-              }
-            ],
-            "contextIncomplete": false,
-            "cacheHit": true
-          },
-          {
-            "sourceId": "x:2132556447838007673",
-            "sourceUrl": "https://x.com/GoogleLabs/status/2132556447838007673",
-            "status": "no_relevant_image",
-            "reason": "video_only",
-            "candidates": [],
-            "contextIncomplete": false,
-            "cacheHit": true
-          },
-          {
-            "sourceId": "x:2132615010811851148",
-            "sourceUrl": "https://x.com/rauchg/status/2132615010811851148",
-            "status": "no_image",
-            "reason": "official_post_has_no_photo",
-            "candidates": [],
-            "contextIncomplete": true,
-            "cacheHit": true
-          },
-          {
-            "sourceId": "x:2132636504531046574",
-            "sourceUrl": "https://x.com/alexalbert__/status/2132636504531046574",
-            "status": "no_image",
-            "reason": "official_post_has_no_photo",
-            "candidates": [],
-            "contextIncomplete": true,
-            "cacheHit": true
-          },
-          {
-            "sourceId": "x:2132709049334734938",
-            "sourceUrl": "https://x.com/levie/status/2132709049334734938",
-            "status": "no_image",
-            "reason": "official_post_has_no_photo",
-            "candidates": [],
-            "contextIncomplete": true,
-            "cacheHit": true
-          },
-          {
-            "sourceId": "x:2132569109779124531",
-            "sourceUrl": "https://x.com/garrytan/status/2132569109779124531",
-            "status": "available",
-            "reason": "downloaded_and_signature_checked",
-            "candidates": [
-              {
-                "id": "93944c3aaae9d12870b8af60",
-                "sourceId": "x:2132569109779124531",
-                "originalUrl": "https://pbs.twimg.com/media/HZhoRLCaoAA6eUy.jpg",
-                "sourceUrl": "https://x.com/garrytan/status/2132569109779124531",
-                "attribution": "Garry Tan",
-                "method": "official_syndication",
-                "suggestedAlt": "",
-                "width": 1024,
-                "height": 1024,
-                "src": "assets/digest/2026-12-16/93944c3aaae9d12870b8af60.jpg",
-                "cacheKey": "93944c3aaae9d12870b8af60.jpg",
-                "sha256": "0c0c9b1644d9df81d3c346863bb5cbfb170ea02f9fc1b17f90995048e5fa3ef9",
-                "bytes": 121928,
-                "checkedAt": "2026-12-15T22:04:58.551Z"
-              }
-            ],
-            "contextIncomplete": false,
-            "cacheHit": true
-          },
-          {
-            "sourceId": "x:2132569245603045706",
-            "sourceUrl": "https://x.com/mattturck/status/2132569245603045706",
-            "status": "no_image",
-            "reason": "official_post_has_no_photo",
-            "candidates": [],
-            "contextIncomplete": false,
-            "cacheHit": true
-          },
-          {
-            "sourceId": "x:2132622765471719935",
-            "sourceUrl": "https://x.com/nikunj/status/2132622765471719935",
-            "status": "available",
-            "reason": "downloaded_and_signature_checked",
-            "candidates": [
-              {
-                "id": "c616310d52134b7ef02c9ce7",
-                "sourceId": "x:2132622765471719935",
-                "originalUrl": "https://pbs.twimg.com/media/HZiZGQwaMAA1C4v.jpg",
-                "sourceUrl": "https://x.com/nikunj/status/2132622765471719935",
-                "attribution": "Nikunj Kothari",
-                "method": "official_syndication",
-                "suggestedAlt": "",
-                "width": 702,
-                "height": 1200,
-                "src": "assets/digest/2026-12-16/c616310d52134b7ef02c9ce7.jpg",
-                "cacheKey": "c616310d52134b7ef02c9ce7.jpg",
-                "sha256": "a57b8feb2a58e1606becc6904e8b3fa2e4eadec866ccdca678f835a08dce0a9e",
-                "bytes": 152312,
-                "checkedAt": "2026-12-15T22:07:03.970Z"
-              }
-            ],
-            "contextIncomplete": true
-          },
-          {
-            "sourceId": "x:2132570587646365909",
-            "sourceUrl": "https://x.com/steipete/status/2132570587646365909",
-            "status": "no_image",
-            "reason": "official_post_has_no_photo",
-            "candidates": [],
-            "contextIncomplete": true
-          },
-          {
-            "sourceId": "x:2132698868924170478",
-            "sourceUrl": "https://x.com/adityaag/status/2132698868924170478",
-            "status": "no_image",
-            "reason": "official_post_has_no_photo",
-            "candidates": [],
-            "contextIncomplete": false
-          },
-          {
-            "sourceId": "x:2132617294014734762",
-            "sourceUrl": "https://x.com/adityaag/status/2132617294014734762",
-            "status": "no_image",
-            "reason": "official_post_has_no_photo",
-            "candidates": [],
-            "contextIncomplete": false
-          },
-          {
-            "sourceId": "x:2132534218920202273",
-            "sourceUrl": "https://x.com/claudeai/status/2132534218920202273",
-            "status": "no_image",
-            "reason": "official_post_has_no_photo",
-            "candidates": [],
-            "contextIncomplete": false
-          },
-          {
-            "sourceId": "x:2132534216324006208",
-            "sourceUrl": "https://x.com/claudeai/status/2132534216324006208",
-            "status": "no_relevant_image",
-            "reason": "video_only",
-            "candidates": [],
-            "contextIncomplete": false
-          },
-          {
-            "sourceId": "x:2132534213522149429",
-            "sourceUrl": "https://x.com/claudeai/status/2132534213522149429",
-            "status": "no_relevant_image",
-            "reason": "video_only",
-            "candidates": [],
-            "contextIncomplete": false
-          },
-          {
-            "sourceId": "podcasts:2591d9f9-0d33-40ea-9b4f-25c39daba772",
-            "sourceUrl": "https://www.youtube.com/watch?v=dL4GstJ-s-Y",
-            "status": "unverified",
-            "reason": "feed_has_no_media_or_supported_post_locator",
-            "candidates": [],
-            "contextIncomplete": false
-          },
-          {
-            "sourceId": "x:2132643502832169199",
-            "sourceUrl": "https://x.com/swyx/status/2132643502832169199",
-            "status": "available",
-            "reason": "downloaded_and_signature_checked",
-            "candidates": [
-              {
-                "id": "1243832e7936b369eb33f779",
-                "sourceId": "x:2132643502832169199",
-                "originalUrl": "https://pbs.twimg.com/media/HZir9Ryb0AAp4Cp.jpg",
-                "sourceUrl": "https://x.com/swyx/status/2132643502832169199",
-                "attribution": "Swyx",
-                "method": "official_syndication",
-                "suggestedAlt": "",
-                "width": 1108,
-                "height": 646,
-                "src": "assets/digest/2026-12-16/1243832e7936b369eb33f779.jpg",
-                "cacheKey": "1243832e7936b369eb33f779.jpg",
-                "sha256": "9cc380b2213eedd336b6f24d88eeef8d70c093e44626d7f448a6d3481843a660",
-                "bytes": 95086,
-                "checkedAt": "2026-12-15T22:07:03.970Z"
-              }
-            ],
-            "contextIncomplete": true
-          },
-          {
-            "sourceId": "x:2132584322570076506",
-            "sourceUrl": "https://x.com/swyx/status/2132584322570076506",
-            "status": "no_image",
-            "reason": "official_post_has_no_photo",
-            "candidates": [],
-            "contextIncomplete": true
-          },
-          {
-            "sourceId": "x:2132549247279218938",
-            "sourceUrl": "https://x.com/swyx/status/2132549247279218938",
-            "status": "no_image",
-            "reason": "official_post_has_no_photo",
-            "candidates": [],
-            "contextIncomplete": true
-          },
-          {
-            "sourceId": "x:2132579380165849579",
-            "sourceUrl": "https://x.com/thsottiaux/status/2132579380165849579",
-            "status": "unverified",
-            "reason": "budget_exhausted",
-            "candidates": [],
-            "contextIncomplete": true,
-            "partial": false
-          },
-          {
-            "sourceId": "x:2132557741764010469",
-            "sourceUrl": "https://x.com/thsottiaux/status/2132557741764010469",
-            "status": "unverified",
-            "reason": "budget_exhausted",
-            "candidates": [],
-            "contextIncomplete": false,
-            "partial": false
-          },
-          {
-            "sourceId": "x:2132694300727406712",
-            "sourceUrl": "https://x.com/petergyang/status/2132694300727406712",
-            "status": "unverified",
-            "reason": "budget_exhausted",
-            "candidates": [],
-            "contextIncomplete": true,
-            "partial": false
-          },
-          {
-            "sourceId": "x:2132573016278401359",
-            "sourceUrl": "https://x.com/thenanyu/status/2132573016278401359",
-            "status": "unverified",
-            "reason": "budget_exhausted",
-            "candidates": [],
-            "contextIncomplete": true,
-            "partial": false
-          },
-          {
-            "sourceId": "x:2132663978543534086",
-            "sourceUrl": "https://x.com/rauchg/status/2132663978543534086",
-            "status": "unverified",
-            "reason": "budget_exhausted",
-            "candidates": [],
-            "contextIncomplete": true,
-            "partial": false
-          },
-          {
-            "sourceId": "x:2132569192792748211",
-            "sourceUrl": "https://x.com/garrytan/status/2132569192792748211",
-            "status": "unverified",
-            "reason": "budget_exhausted",
-            "candidates": [],
-            "contextIncomplete": false,
-            "partial": false
-          },
-          {
-            "sourceId": "x:2132486500084494343",
-            "sourceUrl": "https://x.com/mattturck/status/2132486500084494343",
-            "status": "unverified",
-            "reason": "budget_exhausted",
-            "candidates": [],
-            "contextIncomplete": true,
-            "partial": false
-          },
-          {
-            "sourceId": "x:2132711133861847322",
-            "sourceUrl": "https://x.com/zarazhangrui/status/2132711133861847322",
-            "status": "unverified",
-            "reason": "budget_exhausted",
-            "candidates": [],
-            "contextIncomplete": false,
-            "partial": false
-          },
-          {
-            "sourceId": "x:2132711008917688417",
-            "sourceUrl": "https://x.com/zarazhangrui/status/2132711008917688417",
-            "status": "unverified",
-            "reason": "budget_exhausted",
-            "candidates": [],
-            "contextIncomplete": false,
-            "partial": false
-          },
-          {
-            "sourceId": "x:2132707199801819352",
-            "sourceUrl": "https://x.com/zarazhangrui/status/2132707199801819352",
-            "status": "unverified",
-            "reason": "budget_exhausted",
-            "candidates": [],
-            "contextIncomplete": true,
-            "partial": false
-          },
-          {
-            "sourceId": "x:2132646244057034927",
-            "sourceUrl": "https://x.com/danshipper/status/2132646244057034927",
-            "status": "unverified",
-            "reason": "budget_exhausted",
-            "candidates": [],
-            "contextIncomplete": false,
-            "partial": false
-          },
-          {
-            "sourceId": "x:2132636143149887702",
-            "sourceUrl": "https://x.com/danshipper/status/2132636143149887702",
-            "status": "unverified",
-            "reason": "budget_exhausted",
-            "candidates": [],
-            "contextIncomplete": false,
-            "partial": false
-          },
-          {
-            "sourceId": "x:2132616806405726342",
-            "sourceUrl": "https://x.com/danshipper/status/2132616806405726342",
-            "status": "unverified",
-            "reason": "budget_exhausted",
-            "candidates": [],
-            "contextIncomplete": true,
-            "partial": false
-          },
-          {
-            "sourceId": "x:2132570430586376613",
-            "sourceUrl": "https://x.com/sama/status/2132570430586376613",
-            "status": "unverified",
-            "reason": "budget_exhausted",
-            "candidates": [],
-            "contextIncomplete": false,
-            "partial": false
-          },
-          {
-            "sourceId": "x:2132547936395403413",
-            "sourceUrl": "https://x.com/sama/status/2132547936395403413",
-            "status": "unverified",
-            "reason": "budget_exhausted",
-            "candidates": [],
-            "contextIncomplete": true,
-            "partial": false
-          },
-          {
-            "sourceId": "x:2132515465570419164",
-            "sourceUrl": "https://x.com/sama/status/2132515465570419164",
-            "status": "unverified",
-            "reason": "budget_exhausted",
-            "candidates": [],
-            "contextIncomplete": true,
-            "partial": false
-          }
-        ],
-        "warnings": [
-          "Media collection incomplete; do not report this edition as fully illustrated."
-        ],
-        "summary": {
-          "available": 4,
-          "no_image": 12,
-          "no_relevant_image": 4,
-          "failed": 0,
-          "unverified": 17
-        }
-      },
-      "sources": {
-        "podcasts": [
-          {
-            "title": "Ep 99: What’s Next for AI Training Data: Synthetic Data, RL &amp; Owning Your Model",
-            "name": "Unsupervised Learning",
-            "publishedAt": "2026-12-14T13:55:09.000Z",
-            "url": "https://www.youtube.com/watch?v=dL4GstJ-s-Y",
-            "excerpts": [
-              "I would definitely say Ilya is generally right, but I do think he's he's been pretty wrong on this one. I think one big part is that the importance of synthetic data as a way to break through the data wall. That's obviously been a really critical aspect of this and has changed things pretty dynamically. But frankly, there's actually a core premise that he h…",
-              "It's not every day that a friend of the pod becomes a unicorn, so we had to celebrate. Ari from Datalogy came on to talk everything data. This was fascinating. Ari's always my go to person for data related questions, and we hit on it all. We talked about synthetic data, where it works, where it doesn't.",
-              "We talked about what makes a good RL environment and some of the lower quality versions that you've seen out there. We talked about when it makes sense for companies to train their own models and how ARI's thought about building Datalogy as a business, as well as a bunch of other tips and tricks that folks use to get the most out of data for their models. J…"
-            ]
-          }
-        ],
-        "blogs": [],
-        "x": [
-          {
-            "name": "Swyx",
-            "handle": "swyx",
-            "bio": "achieve ambition with intentionality, intensity, integrity & insanity. affiliations: - @smol_ai - @cognition - @temporalio - @aidotengineer - @latentspacepod",
-            "tweets": [
-              {
-                "text": "6 months ago computer use was regarded as \"so slow\" that a new training paradigm was needed",
-                "createdAt": "2026-12-15T01:06:48.000Z",
-                "url": "https://x.com/swyx/status/2132643502832169199",
-                "likes": 140,
-                "retweets": 2,
-                "replies": 63
-              },
-              {
-                "text": "@pangram",
-                "createdAt": "2026-12-14T21:11:38.000Z",
-                "url": "https://x.com/swyx/status/2132584322570076506",
-                "likes": 2,
-                "retweets": 1,
-                "replies": 1
-              },
-              {
-                "text": "@trq212 @thsottiaux @xQc oh it was more complicated than a simple switch it looks like. different strengths",
-                "createdAt": "2026-12-14T18:52:16.000Z",
-                "url": "https://x.com/swyx/status/2132549247279218938",
-                "likes": 5,
-                "retweets": 0,
-                "replies": 0
-              }
-            ]
-          },
-          {
-            "name": "Josh Woodward",
-            "handle": "joshwoodward",
-            "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
-            "tweets": [
-              {
-                "text": "🎉 LAUNCH DAY The new Gemini agent is one continuous thread, like texting a trusted assistant for quick questions and background errands. It's FREE and starting to roll out today across the US, Canada, Australia, and South Korea. We’ve been using it for a while internally and with trusted testers, and it crossed an important threshold last week: when we temporarily turned it off, people complained and wanted it back. :) Your normal chats aren't going anywhere. They're still the best place for writing, coding, and deep work. And we’re already testing an upgraded chat harness internally that will match today's new agentic harness. Enjoy today’s big update!",
-                "createdAt": "2026-12-14T17:00:18.000Z",
-                "url": "https://x.com/joshwoodward/status/2132521071551402326",
-                "likes": 4321,
-                "retweets": 379,
-                "replies": 504
-              }
-            ]
-          },
-          {
-            "name": "Thibault Sottiaux",
-            "handle": "thsottiaux",
-            "bio": "Codex & ChatGPT @OpenAI",
-            "tweets": [
-              {
-                "text": "48 days later Narrator: It turns out, they indeed had locked in.",
-                "createdAt": "2026-12-14T20:52:00.000Z",
-                "url": "https://x.com/thsottiaux/status/2132579380165849579",
-                "likes": 5815,
-                "retweets": 104,
-                "replies": 931
-              },
-              {
-                "text": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive! Starting on MacOS, with Windows to follow.",
-                "createdAt": "2026-12-14T19:27:14.000Z",
-                "url": "https://x.com/thsottiaux/status/2132558049995010532",
-                "likes": 2081,
-                "retweets": 38,
-                "replies": 316
-              },
-              {
-                "text": "",
-                "createdAt": "2026-12-14T19:26:01.000Z",
-                "url": "https://x.com/thsottiaux/status/2132557741764010469",
-                "likes": 1505,
-                "retweets": 85,
-                "replies": 219
-              }
-            ]
-          },
-          {
-            "name": "Peter Yang",
-            "handle": "petergyang",
-            "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at",
-            "tweets": [
-              {
-                "text": "Just played some more Starcraft 2 matches and Skydive can beat Easy and maybe Medium computer but dies to Hard. It's good at macro but poor at microing units. Maybe I need to get the 500 plan to get Skydive fast mode.",
-                "createdAt": "2026-12-15T05:30:15.000Z",
-                "url": "https://x.com/petergyang/status/2132709803478905193",
-                "likes": 5,
-                "retweets": 0,
-                "replies": 1
-              },
-              {
-                "text": "Ok so what unlocked Skydive's faster computer use are models that understand video and audio which afaik both OpenAI and Gemini now have",
-                "createdAt": "2026-12-15T04:51:06.000Z",
-                "url": "https://x.com/petergyang/status/2132699950538805428",
-                "likes": 19,
-                "retweets": 0,
-                "replies": 3
-              },
-              {
-                "text": "You have to give credit to @FarzaTV and @heyclicky for pioneering this 6 months ago",
-                "createdAt": "2026-12-15T04:28:39.000Z",
-                "url": "https://x.com/petergyang/status/2132694300727406712",
-                "likes": 8,
-                "retweets": 0,
-                "replies": 2
-              }
-            ]
-          },
-          {
-            "name": "Nan Yu",
-            "handle": "thenanyu",
-            "bio": "codex @openai. prev @linear",
-            "tweets": [
-              {
-                "text": "",
-                "createdAt": "2026-12-14T20:26:43.000Z",
-                "url": "https://x.com/thenanyu/status/2132573016278401359",
-                "likes": 31,
-                "retweets": 1,
-                "replies": 1
-              }
-            ]
-          },
-          {
-            "name": "Google Labs",
-            "handle": "GoogleLabs",
-            "bio": "Google’s home for our latest AI tools and experiments.",
-            "tweets": [
-              {
-                "text": "One of our favorite aspects of building Pillowfort was getting to partner with real design studios to see how they used the tool, what clicked, and how it could naturally integrate into their existing workflows. Here's behind the scenes with @ustwo building their game Hoard. To play or remix Hoard head to our showcase at",
-                "createdAt": "2026-12-14T19:20:52.000Z",
-                "url": "https://x.com/GoogleLabs/status/2132556447838007673",
-                "likes": 200,
-                "retweets": 20,
-                "replies": 8
-              }
-            ]
-          },
-          {
-            "name": "Guillermo Rauch",
-            "handle": "rauchg",
-            "bio": "@vercel CEO",
-            "tweets": [
-              {
-                "text": "✅ ver · cél ❌ vér · cel",
-                "createdAt": "2026-12-15T02:28:10.000Z",
-                "url": "https://x.com/rauchg/status/2132663978543534086",
-                "likes": 432,
-                "retweets": 6,
-                "replies": 47
-              },
-              {
-                "text": "The best agent interface, @bot, now supported by the best deployment infrastructure, @vercel. A team of @bot⁠s can now build and operate an end-to-end online business of *any kind*, at *any scale*. From one visitor to billions.",
-                "createdAt": "2026-12-14T23:13:35.000Z",
-                "url": "https://x.com/rauchg/status/2132615010811851148",
-                "likes": 1520,
-                "retweets": 132,
-                "replies": 136
-              }
-            ]
-          },
-          {
-            "name": "Alex Albert",
-            "handle": "alexalbert__",
-            "bio": "Research @AnthropicAI",
-            "tweets": [
-              {
-                "text": "This would have been my dream as a kid. An AI that watches you work and talks you through building whatever you want like you're tony stark Soon it'll be normal to prop up a camera and get coached in realtime on anything from soldering to your golf swing",
-                "createdAt": "2026-12-15T00:38:59.000Z",
-                "url": "https://x.com/alexalbert__/status/2132636504531046574",
-                "likes": 84,
-                "retweets": 4,
-                "replies": 24
-              }
-            ]
-          },
-          {
-            "name": "Aaron Levie",
-            "handle": "levie",
-            "bio": "ceo @box - your business lives in content. unleash it with AI",
-            "tweets": [
-              {
-                "text": "This post captures a big chunk of what moats will look like in the future. You have to assume that the amount of time and effort it takes to process or produce anything digital is accelerated by at least 100X. Software, research, insights, cyber decisions, entertainment, manufacturing designs, and so on. All of this will come out orders of magnitude faster than before, which means your moat can’t precisely just be the digital output of your organization as it often could have been in some areas in the past. If that’s the case, then moats over the long run are things that can’t be accelerated at that rate for some other reason, like laws of physics issues, network efforts amongst users or cu…",
-                "createdAt": "2026-12-15T05:27:15.000Z",
-                "url": "https://x.com/levie/status/2132709049334734938",
-                "likes": 123,
-                "retweets": 15,
-                "replies": 22
-              }
-            ]
-          },
-          {
-            "name": "Garry Tan",
-            "handle": "garrytan",
-            "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
-            "tweets": [
-              {
-                "text": "Register for free here",
-                "createdAt": "2026-12-14T20:11:31.000Z",
-                "url": "https://x.com/garrytan/status/2132569192792748211",
-                "likes": 25,
-                "retweets": 2,
-                "replies": 3
-              },
-              {
-                "text": "Jacky Liang was a 42-year-old father and Cantonese chef. He was on his way home from an 11-hour shift when he was beaten on a Brooklyn subway platform. He died nine days later. What does justice look like for his family? And how do we make sure Asian Americans are protected? Tonight at 7 PM Pacific, join Dion Lim, the Liang family's attorney Jennifer Wu, Santa Clara County prosecutor Paul Jhin and Bay Area survivors of violence at the Commonwealth Club in San Francisco. Free to attend in person or online.",
-                "createdAt": "2026-12-14T20:11:11.000Z",
-                "url": "https://x.com/garrytan/status/2132569109779124531",
-                "likes": 1149,
-                "retweets": 138,
-                "replies": 40
-              }
-            ]
-          },
-          {
-            "name": "Matt Turck",
-            "handle": "mattturck",
-            "bio": "VC at @FirstMarkCap. Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
-            "tweets": [
-              {
-                "text": "Observed: in comp negotiations, candidates now clearly ask AI to \"write an email with every single thing I should be asking for in my offer\", leading to inflation in terms (as well as $) It was a lot more fun when capital could just abuse unknowing labor <sigh>",
-                "createdAt": "2026-12-14T20:11:44.000Z",
-                "url": "https://x.com/mattturck/status/2132569245603045706",
-                "likes": 37,
-                "retweets": 0,
-                "replies": 15
-              },
-              {
-                "text": "Truly a thing of beauty when a business keeps accelerating and compounding at scale. Congrats @ceo_clickhouse and team.",
-                "createdAt": "2026-12-14T14:42:55.000Z",
-                "url": "https://x.com/mattturck/status/2132486500084494343",
-                "likes": 51,
-                "retweets": 4,
-                "replies": 2
-              }
-            ]
-          },
-          {
-            "name": "Zara Zhang",
-            "handle": "zarazhangrui",
-            "bio": "Building YouTube: GitHub:",
-            "tweets": [
-              {
-                "text": "Watch on YouTube:",
-                "createdAt": "2026-12-15T05:35:32.000Z",
-                "url": "https://x.com/zarazhangrui/status/2132711133861847322",
-                "likes": 9,
-                "retweets": 0,
-                "replies": 0
-              },
-              {
-                "text": "Step-by-step tutorial on how I made this:",
-                "createdAt": "2026-12-15T05:35:03.000Z",
-                "url": "https://x.com/zarazhangrui/status/2132711008917688417",
-                "likes": 14,
-                "retweets": 0,
-                "replies": 2
-              },
-              {
-                "text": "",
-                "createdAt": "2026-12-15T05:19:54.000Z",
-                "url": "https://x.com/zarazhangrui/status/2132707199801819352",
-                "likes": 76,
-                "retweets": 2,
-                "replies": 20
-              }
-            ]
-          },
-          {
-            "name": "Nikunj Kothari",
-            "handle": "nikunj",
-            "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
-            "tweets": [
-              {
-                "text": "The magic box has finally arrived.. And its no surprise its @AriX and the Sky team that have delivered it. Can’t wait to try this out! Full post from Oct 24:",
-                "createdAt": "2026-12-14T23:44:24.000Z",
-                "url": "https://x.com/nikunj/status/2132622765471719935",
-                "likes": 16,
-                "retweets": 0,
-                "replies": 0
-              }
-            ]
-          },
-          {
-            "name": "Peter Steinberger",
-            "handle": "steipete",
-            "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world. @OpenClaw🦞 + @OpenAI",
-            "tweets": [
-              {
-                "text": "There are so many use cases that just got significantly better, faster and cheaper now that Astra understands audio and video natively, instead of relying on tricks or transcription. This is just the start.",
-                "createdAt": "2026-12-14T20:17:03.000Z",
-                "url": "https://x.com/steipete/status/2132570587646365909",
-                "likes": 2407,
-                "retweets": 87,
-                "replies": 122
-              }
-            ]
-          },
-          {
-            "name": "Dan Shipper",
-            "handle": "danshipper",
-            "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
-            "tweets": [
-              {
-                "text": "read our full take on @every:",
-                "createdAt": "2026-12-15T01:17:41.000Z",
-                "url": "https://x.com/danshipper/status/2132646244057034927",
-                "likes": 3,
-                "retweets": 0,
-                "replies": 0
-              },
-              {
-                "text": "my vibe check of Skydive from OpenAI:",
-                "createdAt": "2026-12-15T00:37:33.000Z",
-                "url": "https://x.com/danshipper/status/2132636143149887702",
-                "likes": 627,
-                "retweets": 31,
-                "replies": 40
-              },
-              {
-                "text": "op eds by famous people have always been largely ghost written now it’s just cheaper",
-                "createdAt": "2026-12-14T23:20:43.000Z",
-                "url": "https://x.com/danshipper/status/2132616806405726342",
-                "likes": 16,
-                "retweets": 1,
-                "replies": 7
-              }
-            ]
-          },
-          {
-            "name": "Aditya Agarwal",
-            "handle": "adityaag",
-            "bio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
-            "tweets": [
-              {
-                "text": "I don't think Apple has any clue about how much their software/OS/app stack is getting disrupted right now. And yes sure, let's keep on talking about SiriAI which can't even do speech-to-text.",
-                "createdAt": "2026-12-15T04:46:48.000Z",
-                "url": "https://x.com/adityaag/status/2132698868924170478",
-                "likes": 91,
-                "retweets": 1,
-                "replies": 13
-              },
-              {
-                "text": "So much tech commentary is focused on \"What does it all mean?\", \"When will it happen?\" etc etc The answer is \"No one knows, just chill, more will be revealed\".",
-                "createdAt": "2026-12-14T23:22:39.000Z",
-                "url": "https://x.com/adityaag/status/2132617294014734762",
-                "likes": 16,
-                "retweets": 0,
-                "replies": 3
-              }
-            ]
-          },
-          {
-            "name": "Sam Altman",
-            "handle": "sama",
-            "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
-            "tweets": [
-              {
-                "text": "Skydive is very fast and when it works well you feel like a superhero. It is a small reminder of how much better technology can get.",
-                "createdAt": "2026-12-14T20:16:26.000Z",
-                "url": "https://x.com/sama/status/2132570430586376613",
-                "likes": 16328,
-                "retweets": 523,
-                "replies": 1025
-              },
-              {
-                "text": "This is not our Christmas present, but I am nonetheless very very happy about it.",
-                "createdAt": "2026-12-14T18:47:03.000Z",
-                "url": "https://x.com/sama/status/2132547936395403413",
-                "likes": 9934,
-                "retweets": 295,
-                "replies": 997
-              },
-              {
-                "text": "got some magic for you today!",
-                "createdAt": "2026-12-14T16:38:01.000Z",
-                "url": "https://x.com/sama/status/2132515465570419164",
-                "likes": 10833,
-                "retweets": 459,
-                "replies": 899
-              }
-            ]
-          },
-          {
-            "name": "Claude",
-            "handle": "claudeai",
-            "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on or download the app.",
-            "tweets": [
-              {
-                "text": "Widgets are in beta on Pro, Max, and Ultra plans, for iOS 26.4 or later and Android 12 or later. Update the Claude app and ask for a Home Screen widget to get started:",
-                "createdAt": "2026-12-14T17:52:33.000Z",
-                "url": "https://x.com/claudeai/status/2132534218920202273",
-                "likes": 1246,
-                "retweets": 18,
-                "replies": 20
-              },
-              {
-                "text": "On Android, you can also scroll through and type into the widgets you make with Claude. For example, scroll through your upcoming meetings, or type in your groceries and have them sorted by aisle.",
-                "createdAt": "2026-12-14T17:52:32.000Z",
-                "url": "https://x.com/claudeai/status/2132534216324006208",
-                "likes": 1773,
-                "retweets": 64,
-                "replies": 26
-              },
-              {
-                "text": "Make your own Home Screen widgets with Claude. Describe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to date. Now in beta on iOS and Android.",
-                "createdAt": "2026-12-14T17:52:31.000Z",
-                "url": "https://x.com/claudeai/status/2132534213522149429",
-                "likes": 71925,
-                "retweets": 4192,
-                "replies": 1220
               }
             ]
           }
