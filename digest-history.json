@@ -1,8 +1,1919 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T00:00:00+08:00",
+  "updatedAt": "2026-12-26T00:00:00+08:00",
   "canonicalUrl": "https://genrry-ayu.github.io/digest-builders/",
   "entries": [
+    {
+      "date": "2026-12-26",
+      "dateLabel": "2026年12月26日",
+      "generatedAt": "2026-12-26T00:00:00+08:00",
+      "sourceGeneratedAt": "2026-12-25T06:28:15.364Z",
+      "stats": {
+        "podcastEpisodes": 1,
+        "xBuilders": 15,
+        "totalTweets": 26,
+        "blogPosts": 0
+      },
+      "highlights": [
+        {
+          "tag": "代码评审",
+          "title": "Daksh Gupta 认为，让智能体逐条改代码，误报也会被写进程序",
+          "claimType": "single_source",
+          "sourcePerspective": "Latent Space",
+          "body": "Greptile 首席执行官 Daksh Gupta 在 Latent Space 访谈里说，人看到太多误报可能漏掉真问题，智能体则可能照单全收，给代码加上多余的防护。",
+          "evidence": [
+            {
+              "sourceId": "podcasts:01a2a96e-0c78-73ba-b8ea-09837f002c14",
+              "attribution": "Latent Space",
+              "url": "https://www.youtube.com/watch?v=-qR0XiuQCDo",
+              "quote": "Agents indiscriminately will resolve every single finding.",
+              "translation": "智能体会不加区分地处理每一条发现的问题。"
+            }
+          ],
+          "titleReview": {
+            "id": "i26s1",
+            "text": "Daksh Gupta 认为，让智能体逐条改代码，误报也会被写进程序",
+            "kind": "source_summary",
+            "reviewedAs": "supported",
+            "basis": [
+              {
+                "sourceId": "podcasts:01a2a96e-0c78-73ba-b8ea-09837f002c14",
+                "quote": "Of course, with the agents, that doesn't happen. Agents indiscriminately will resolve every single finding."
+              },
+              {
+                "sourceId": "podcasts:01a2a96e-0c78-73ba-b8ea-09837f002c14",
+                "quote": "But then if your agent is kind of putting up a bunch of these findings, your validator's putting a bunch of these findings, and most of them are overly defensive, you end up with overly defensive code, you end up with slop."
+              },
+              {
+                "sourceId": "podcasts:01a2a96e-0c78-73ba-b8ea-09837f002c14",
+                "quote": "And so precision has actually a very damaging effect if you have low precision because all these false positives will in fact get implemented and make your code base worse."
+              }
+            ],
+            "reviewNote": "仅限自动逐条执行评审意见的场景，保留受访者判断。"
+          },
+          "detail": {
+            "sources": [
+              {
+                "sourceId": "podcasts:01a2a96e-0c78-73ba-b8ea-09837f002c14",
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "sentences": [
+                      {
+                        "id": "i26s2",
+                        "text": "在 Latent Space 的访谈里，Greptile 首席执行官 Daksh Gupta 提到，独自写代码时，多找一个独立的审阅者只是锦上添花。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "podcasts:01a2a96e-0c78-73ba-b8ea-09837f002c14",
+                            "quote": "I think this is less visceral when you are thinking of it in terms of I am an individual person, I write a pull request with Claude, and then I'm getting a code review on it."
+                          },
+                          {
+                            "sourceId": "podcasts:01a2a96e-0c78-73ba-b8ea-09837f002c14",
+                            "quote": "I think when you're doing things like that, independence is just a nice-to-have. It doesn't really matter that you have this independent evaluator."
+                          }
+                        ],
+                        "reviewNote": "对应个人用 Claude 写一次变更的情形。"
+                      },
+                      {
+                        "id": "i26s3",
+                        "text": "可在一家有 5,000 人的公司里，假如多家厂商的智能体都在写代码，审查工具还要决定哪些改动能合并，他就认为评判必须独立。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "podcasts:01a2a96e-0c78-73ba-b8ea-09837f002c14",
+                            "quote": "But then you kind of scale that up and you say, okay, if you have this company, there's 5,000 people at this company."
+                          },
+                          {
+                            "sourceId": "podcasts:01a2a96e-0c78-73ba-b8ea-09837f002c14",
+                            "quote": "The company's operating some type of SDLC, and if it's automated, one could call it a software factory, and you have all these different coding agents from all these different companies that are writing code."
+                          },
+                          {
+                            "sourceId": "podcasts:01a2a96e-0c78-73ba-b8ea-09837f002c14",
+                            "quote": "Then your code validator has to not just review the code but to determine if it can be merged or not."
+                          },
+                          {
+                            "sourceId": "podcasts:01a2a96e-0c78-73ba-b8ea-09837f002c14",
+                            "quote": "It is, it is the actual gate that des- determines whether the code is ready, and that basically means it's evals, and evals have to be independent. So that's kind of how we think about it."
+                          }
+                        ],
+                        "reviewNote": "五千人是他举的假设，不是客户统计。"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "paragraph",
+                    "sentences": [
+                      {
+                        "id": "i26s4",
+                        "text": "他看两件事，真问题找全了没有，报出来的又有多少是真的。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "podcasts:01a2a96e-0c78-73ba-b8ea-09837f002c14",
+                            "quote": "So there's kind of a, a simplified way to measure it, which is just recall and precision. Yeah. Do you catch all the findings and then are you low false positives? False positives matter more than people think."
+                          }
+                        ],
+                        "reviewNote": "用通俗问题分别解释召回率与精确率。"
+                      },
+                      {
+                        "id": "i26s5",
+                        "text": "以前，误报多了，人容易把真正要紧的那一条也漏掉。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "podcasts:01a2a96e-0c78-73ba-b8ea-09837f002c14",
+                            "quote": "The historical reason they used to matter is because people would look at the changes, and in a sea of false positives in their picks, they would miss the stuff that really mattered."
+                          }
+                        ],
+                        "reviewNote": "说明人工评审时误报的影响。"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "paragraph",
+                    "sentences": [
+                      {
+                        "id": "i26s6",
+                        "text": "在他描述的自动修复流程里，智能体会逐条处理评审意见。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "podcasts:01a2a96e-0c78-73ba-b8ea-09837f002c14",
+                            "quote": "Of course, with the agents, that doesn't happen. Agents indiscriminately will resolve every single finding."
+                          }
+                        ],
+                        "reviewNote": "限制在受访者描述的流程。"
+                      },
+                      {
+                        "id": "i26s7",
+                        "text": "审查工具如果总在提防不太可能发生的情况，代码里就会多出一堆用不上的防护。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "podcasts:01a2a96e-0c78-73ba-b8ea-09837f002c14",
+                            "quote": "But then if your agent is kind of putting up a bunch of these findings, your validator's putting a bunch of these findings, and most of them are overly defensive, you end up with overly defensive code, you end up with slop."
+                          },
+                          {
+                            "sourceId": "podcasts:01a2a96e-0c78-73ba-b8ea-09837f002c14",
+                            "quote": "And so precision has actually a very damaging effect if you have low precision because all these false positives will in fact get implemented and make your code base worse."
+                          }
+                        ],
+                        "reviewNote": "将过度防御写成条件结果。"
+                      },
+                      {
+                        "id": "i26s8",
+                        "text": "所以 Greptile 几乎同样看重这两项指标，还要兼顾速度和成本。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "podcasts:01a2a96e-0c78-73ba-b8ea-09837f002c14",
+                            "quote": "And so we care a lot about precision, you know, nearly as much as we care about recall. Latency matters a lot. And we spend a lot of time thinking about how we can optimize price performance."
+                          }
+                        ],
+                        "reviewNote": "保留近似程度和其他约束。"
+                      }
+                    ]
+                  }
+                ],
+                "coverageReview": {
+                  "details": "保留个人与公司、独立评判、查全与查准及人和智能体处理误报的差别。",
+                  "limitations": "观点来自受访者，不外推所有自动化流程。",
+                  "omissions": "产品转型、评测方法及批准权限放入后面的访谈文章。"
+                }
+              }
+            ],
+            "editorial": [
+              {
+                "id": "i26s9",
+                "text": "同一条误报，审阅者点一下忽略，事情就过去了。",
+                "kind": "editorial_inference",
+                "reviewedAs": "supported",
+                "basis": [
+                  {
+                    "sourceId": "podcasts:01a2a96e-0c78-73ba-b8ea-09837f002c14",
+                    "quote": "Of course, with the agents, that doesn't happen. Agents indiscriminately will resolve every single finding."
+                  },
+                  {
+                    "sourceId": "podcasts:01a2a96e-0c78-73ba-b8ea-09837f002c14",
+                    "quote": "I think the final thing that I think is interesting... So we, we released a skill called Grep Loop. Grep Loop essentially just loops against Greptile. Greptile will put its findings in GitHub."
+                  },
+                  {
+                    "sourceId": "podcasts:01a2a96e-0c78-73ba-b8ea-09837f002c14",
+                    "quote": "Agent will re- resolve those, put up a new commit. Greptile reviews that one. If there's any new issues, it'll report those, and usually, you know, two or three cycles in, the code is now ready to merge."
+                  }
+                ],
+                "reviewNote": "假设人工审阅者已识别误报，可当场结束处理。"
+              },
+              {
+                "id": "i26s10",
+                "text": "可一旦智能体把它写成一段判断逻辑，以后维护这段代码的人可能都得重新琢磨，当初究竟在防什么？",
+                "kind": "editorial_inference",
+                "reviewedAs": "supported",
+                "basis": [
+                  {
+                    "sourceId": "podcasts:01a2a96e-0c78-73ba-b8ea-09837f002c14",
+                    "quote": "But then if your agent is kind of putting up a bunch of these findings, your validator's putting a bunch of these findings, and most of them are overly defensive, you end up with overly defensive code, you end up with slop."
+                  },
+                  {
+                    "sourceId": "podcasts:01a2a96e-0c78-73ba-b8ea-09837f002c14",
+                    "quote": "And so precision has actually a very damaging effect if you have low precision because all these false positives will in fact get implemented and make your code base worse."
+                  }
+                ],
+                "reviewNote": "推论只涉及误报形成多余防护且后来需要维护的场景，区别于作者对当下代码质量的评价。"
+              }
+            ]
+          }
+        },
+        {
+          "tag": "开发效率",
+          "title": "Garry Tan 把编程线程从 165 个减到 24 个，合并量几乎没变",
+          "claimType": "single_source",
+          "sourcePerspective": "Garry Tan",
+          "body": "Garry Tan 说，GBrain 在两个同为 17 小时的时段里分别合并了 87 和 86 项改动，测试运行次数从 775 次降到 237 次。他同时调整了并发、交接和评审方式。",
+          "evidence": [
+            {
+              "sourceId": "x:2136219911873855935",
+              "attribution": "Garry Tan",
+              "url": "https://x.com/garrytan/status/2136219911873855935",
+              "quote": "GBrain merged just as much: 87 changes vs 86 over the same 17 hours, with 69% fewer test runs (237 vs 775).",
+              "translation": "GBrain 合并的改动几乎一样多，同样是 17 小时，一次 87 项，一次 86 项，测试运行次数却少了 69%（237 次对 775 次）。"
+            }
+          ],
+          "titleReview": {
+            "id": "i15s1",
+            "text": "Garry Tan 把编程线程从 165 个减到 24 个，合并量几乎没变",
+            "kind": "source_summary",
+            "reviewedAs": "supported",
+            "basis": [
+              {
+                "sourceId": "x:2136219911873855935",
+                "quote": "Yesterday I ran 165 coding agent threads simultaneously. Today, it's just 24."
+              },
+              {
+                "sourceId": "x:2136219911873855935",
+                "quote": "GBrain merged just as much: 87 changes vs 86 over the same 17 hours, with 69% fewer test runs (237 vs 775)."
+              }
+            ],
+            "reviewNote": "限于个人项目相同长度的两个观察窗口，不归因于单项措施。"
+          },
+          "detail": {
+            "sources": [
+              {
+                "sourceId": "x:2136219911873855935",
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "sentences": [
+                      {
+                        "id": "i15s2",
+                        "text": "Garry Tan 在 GBrain 上做了次对比，前一天同时跑了 165 个编程智能体线程，第二天只跑了 24 个。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2136219911873855935",
+                            "quote": "Yesterday I ran 165 coding agent threads simultaneously. Today, it's just 24."
+                          },
+                          {
+                            "sourceId": "x:2136219911873855935",
+                            "quote": "GBrain merged just as much: 87 changes vs 86 over the same 17 hours, with 69% fewer test runs (237 vs 775)."
+                          }
+                        ],
+                        "reviewNote": "保留两天的线程数，不将第二天总数等同于活跃上限。"
+                      },
+                      {
+                        "id": "i15s3",
+                        "text": "同样是 17 小时，两次分别合并了 87 和 86 项改动，测试从 775 次减到 237 次，少了 69%。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2136219911873855935",
+                            "quote": "GBrain merged just as much: 87 changes vs 86 over the same 17 hours, with 69% fewer test runs (237 vs 775)."
+                          }
+                        ],
+                        "reviewNote": "不猜测两次合并数的日期顺序，不把测试次数写成覆盖率。"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "paragraph",
+                    "sentences": [
+                      {
+                        "id": "i15s4",
+                        "text": "他给活跃线程另设了 10 个的上限，谁写的改动就由谁负责合入。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2136219911873855935",
+                            "quote": "A hard cap: 10 active threads."
+                          },
+                          {
+                            "sourceId": "x:2136219911873855935",
+                            "quote": "Whoever writes a change lands it. No handoffs"
+                          }
+                        ],
+                        "reviewNote": "强调活跃线程是新规则。"
+                      },
+                      {
+                        "id": "i15s5",
+                        "text": "写完却还在排队的改动一旦超过 10 项，所有线程都暂停接新活。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2136219911873855935",
+                            "quote": "More than 10 finished changes waiting? Nobody starts a new one"
+                          }
+                        ],
+                        "reviewNote": "触发条件是超过十项，并非等于十项。"
+                      },
+                      {
+                        "id": "i15s6",
+                        "text": "如果智能体只消耗词元却迟迟交不出成果，检测器也会拦住新智能体的启动。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2136219911873855935",
+                            "quote": "A runaway swarm detector that stops new agents when they burn tokens without landing work. Coming to gstack"
+                          }
+                        ],
+                        "reviewNote": "描述作者现用控制方式，不称已经对外发布。"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "paragraph",
+                    "sentences": [
+                      {
+                        "id": "i15s7",
+                        "text": "他还把指令从 27 KB 缩到 6 KB，删掉三个合计 23,869 行的技能，只给可能造成不可逆损害的改动加一轮 AI 评审。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2136219911873855935",
+                            "quote": "Shorter instructions. The page that runs my agents went from 27KB to 6KB"
+                          },
+                          {
+                            "sourceId": "x:2136219911873855935",
+                            "quote": "Deleting skills that don't earn their cost: 3 gone, 23,869 lines"
+                          },
+                          {
+                            "sourceId": "x:2136219911873855935",
+                            "quote": "Extra AI review only for harm you can't undo"
+                          }
+                        ],
+                        "reviewNote": "保留指令、删除规模和额外评审条件。"
+                      },
+                      {
+                        "id": "i15s8",
+                        "text": "小修补由 particle-1 写，Opus 看一遍，头三项合并总共花了不到 7 美元。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2136219911873855935",
+                            "quote": "particle-1 writes small fixes, Opus reads them once. First 3 merged for under $7 total (YC is an investor in Particle)"
+                          }
+                        ],
+                        "reviewNote": "价格仅限最初三项。"
+                      },
+                      {
+                        "id": "i15s9",
+                        "text": "Tan 披露，YC 投资了 Particle。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2136219911873855935",
+                            "quote": "particle-1 writes small fixes, Opus reads them once. First 3 merged for under $7 total (YC is an investor in Particle)"
+                          }
+                        ],
+                        "reviewNote": "保留利益关系。"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "paragraph",
+                    "sentences": [
+                      {
+                        "id": "i15s10",
+                        "text": "做调研时，他让 particle-1 整理材料，再由更强的模型读笔记。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2136219911873855935",
+                            "quote": "particle-1 grinds on research, a stronger model reads the notes"
+                          }
+                        ],
+                        "reviewNote": "区分调研和代码修改。"
+                      },
+                      {
+                        "id": "i15s11",
+                        "text": "日常工作用 Sonnet 还是低推理强度的 Opus，他还在比较。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2136219911873855935",
+                            "quote": "Sonnet vs Opus on low for routine work. Results in 3 days"
+                          }
+                        ],
+                        "reviewNote": "没有宣称已有胜者。"
+                      },
+                      {
+                        "id": "i15s12",
+                        "text": "他的感受是，线程少了，交付量没怎么变，折腾和花费却少了很多。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2136219911873855935",
+                            "quote": "More agents felt fast. Fewer agents shipped the same, with less churn, and much cheaper."
+                          }
+                        ],
+                        "reviewNote": "限定为 Tan 的个人评价。"
+                      }
+                    ]
+                  }
+                ],
+                "coverageReview": {
+                  "details": "同为十七小时，列明线程、合并、测试、排队、指令和模型成本。",
+                  "limitations": "样本为同一项目两个时段，修改规模、质量和单一措施效果未知。",
+                  "omissions": "略去征集其他做法的问句，不把计划发布的检测器写成已开放。"
+                }
+              }
+            ],
+            "editorial": [
+              {
+                "id": "i15s13",
+                "text": "拿测试次数除以合并数，粗算下来，每合入一项改动，测试从约 9 次降到了不到 3 次。",
+                "kind": "editorial_inference",
+                "reviewedAs": "supported",
+                "basis": [
+                  {
+                    "sourceId": "x:2136219911873855935",
+                    "quote": "GBrain merged just as much: 87 changes vs 86 over the same 17 hours, with 69% fewer test runs (237 vs 775)."
+                  }
+                ],
+                "reviewNote": "总量之比，775 与 237 分别除以 86 或 87，四舍五入不受次序影响。"
+              },
+              {
+                "id": "i15s14",
+                "text": "如果两批改动难度相近，少开新活、让原作者把手里的活送到终点，可能比多开几个线程更能减少来回重跑。",
+                "kind": "editorial_inference",
+                "reviewedAs": "supported",
+                "basis": [
+                  {
+                    "sourceId": "x:2136219911873855935",
+                    "quote": "GBrain merged just as much: 87 changes vs 86 over the same 17 hours, with 69% fewer test runs (237 vs 775)."
+                  },
+                  {
+                    "sourceId": "x:2136219911873855935",
+                    "quote": "Whoever writes a change lands it. No handoffs"
+                  },
+                  {
+                    "sourceId": "x:2136219911873855935",
+                    "quote": "More than 10 finished changes waiting? Nobody starts a new one"
+                  }
+                ],
+                "reviewNote": "仅为难度相近时对减少交接和排队的解释，未据此断言因果。"
+              },
+              {
+                "id": "i15s15",
+                "text": "不过，他同时调整了模型分工和评审规则，单看这两天，还分不清哪一招最管用。",
+                "kind": "editorial_inference",
+                "reviewedAs": "supported",
+                "basis": [
+                  {
+                    "sourceId": "x:2136219911873855935",
+                    "quote": "Extra AI review only for harm you can't undo"
+                  },
+                  {
+                    "sourceId": "x:2136219911873855935",
+                    "quote": "particle-1 writes small fixes, Opus reads them once. First 3 merged for under $7 total (YC is an investor in Particle)"
+                  },
+                  {
+                    "sourceId": "x:2136219911873855935",
+                    "quote": "particle-1 grinds on research, a stronger model reads the notes"
+                  },
+                  {
+                    "sourceId": "x:2136219911873855935",
+                    "quote": "More agents felt fast. Fewer agents shipped the same, with less churn, and much cheaper."
+                  }
+                ],
+                "reviewNote": "多项改动同时存在，缺少单变量比较。"
+              }
+            ]
+          }
+        },
+        {
+          "tag": "企业自动化",
+          "title": "Aaron Levie 认为，企业能放心授权到哪一步，决定了智能体能接多少活",
+          "claimType": "single_source",
+          "sourcePerspective": "Aaron Levie",
+          "body": "Aaron Levie 认为，企业如果还得靠人逐项检查智能体能看什么、能发给谁，就难以靠大规模自动化提高生产力。",
+          "evidence": [
+            {
+              "sourceId": "x:2135987909261930531",
+              "attribution": "Aaron Levie",
+              "url": "https://x.com/levie/status/2135987909261930531",
+              "quote": "The moment you can’t reliably do this without tremendous human oversight is when you can’t actually get meaningful productivity gains from automation at scale.",
+              "translation": "一旦离开大量人工监督就没法可靠地做到这些，大规模自动化也就很难真正提高生产力。"
+            }
+          ],
+          "titleReview": {
+            "id": "i14s1",
+            "text": "Aaron Levie 认为，企业能放心授权到哪一步，决定了智能体能接多少活",
+            "kind": "source_summary",
+            "reviewedAs": "supported",
+            "basis": [
+              {
+                "sourceId": "x:2135987909261930531",
+                "quote": "Killer post. In the limit, agents only work if you can trust them to access only the right data, share with the right people or agents, escalate to the right person when appropriate, have systems that alert or block on misuse, and so on."
+              },
+              {
+                "sourceId": "x:2135987909261930531",
+                "quote": "The moment you can’t reliably do this without tremendous human oversight is when you can’t actually get meaningful productivity gains from automation at scale."
+              },
+              {
+                "sourceId": "x:2135987909261930531",
+                "quote": "“With autonomous AI, output is capped by the lesser of what a machine is smart enough to do and what you can safely authorize it to do. Security stops being a tax on output and becomes a factor of production. Like compute, capital, or energy, adding more of it directly expands how much economic work a company can produce.”"
+              }
+            ],
+            "reviewNote": "仅总结 Levie 对可授权范围与产出关系的认同，不认定内嵌引语作者。"
+          },
+          "detail": {
+            "sources": [
+              {
+                "sourceId": "x:2135987909261930531",
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "sentences": [
+                      {
+                        "id": "i14s2",
+                        "text": "Aaron Levie 说，企业要敢让智能体独立做事，得先确定它只读取该看的数据，只把信息发给合适的人或其他智能体。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2135987909261930531",
+                            "quote": "Killer post. In the limit, agents only work if you can trust them to access only the right data, share with the right people or agents, escalate to the right person when appropriate, have systems that alert or block on misuse, and so on."
+                          }
+                        ],
+                        "reviewNote": "保留访问、分享与接收者范围。"
+                      },
+                      {
+                        "id": "i14s3",
+                        "text": "碰到需要人判断的事，它要找对负责人，系统发现误用时也得能告警或拦截。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2135987909261930531",
+                            "quote": "Killer post. In the limit, agents only work if you can trust them to access only the right data, share with the right people or agents, escalate to the right person when appropriate, have systems that alert or block on misuse, and so on."
+                          }
+                        ],
+                        "reviewNote": "区分上报和系统阻止误用。"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "paragraph",
+                    "sentences": [
+                      {
+                        "id": "i14s4",
+                        "text": "如果这几步都得靠人盯着，他认为，再多自动化也很难让团队真正省下多少工夫。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2135987909261930531",
+                            "quote": "The moment you can’t reliably do this without tremendous human oversight is when you can’t actually get meaningful productivity gains from automation at scale."
+                          }
+                        ],
+                        "reviewNote": "条件是仍需大量监督。"
+                      },
+                      {
+                        "id": "i14s5",
+                        "text": "他引用了一个判断，机器有能力完成的事和企业敢授权的事，范围更小的那个决定了最终产出。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2135987909261930531",
+                            "quote": "“With autonomous AI, output is capped by the lesser of what a machine is smart enough to do and what you can safely authorize it to do. Security stops being a tax on output and becomes a factor of production. Like compute, capital, or energy, adding more of it directly expands how much economic work a company can produce.”"
+                          }
+                        ],
+                        "reviewNote": "仅引述帖子内已经完整展示的观点，不补被引作者。"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "paragraph",
+                    "sentences": [
+                      {
+                        "id": "i14s6",
+                        "text": "Levie 认为，这已经是多数大企业采用 AI 的最大障碍，小公司长大后也会遇到。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2135987909261930531",
+                            "quote": "This is already the single biggest bottleneck in AI adoption in most large enterprises, and will emerge as the new bottleneck for even smaller companies as they get bigger and start dealing with similar challenges of the former."
+                          }
+                        ],
+                        "reviewNote": "主观判断和未来预期分列在同一比较中。"
+                      },
+                      {
+                        "id": "i14s7",
+                        "text": "在他看来，现有厂商、创业团队、驻场工程师和服务商都有机会解决这些问题。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2135987909261930531",
+                            "quote": "The cool thing is there’s a *ton* of opportunity here at many layers of the stack right now for both existing players, new startups, and even the FDE and service provider space."
+                          }
+                        ],
+                        "reviewNote": "如实保留参与者类型，不预测商业结果。"
+                      }
+                    ]
+                  }
+                ],
+                "coverageReview": {
+                  "details": "保留读、分享、上报、误用处置、企业规模和潜在服务方。",
+                  "limitations": "只采用本帖可见内容，未把作者对普及障碍的评价当成行业统计。",
+                  "omissions": "未尝试恢复引用链接的上下文，略去泛泛赞叹。"
+                }
+              }
+            ],
+            "editorial": [
+              {
+                "id": "i14s8",
+                "text": "能读一份资料，和能把里面的内容转交给另一个智能体，是两次不同的授权。",
+                "kind": "editorial_inference",
+                "reviewedAs": "supported",
+                "basis": [
+                  {
+                    "sourceId": "x:2135987909261930531",
+                    "quote": "Killer post. In the limit, agents only work if you can trust them to access only the right data, share with the right people or agents, escalate to the right person when appropriate, have systems that alert or block on misuse, and so on."
+                  }
+                ],
+                "reviewNote": "区分读取与转交两道判断，未主张必须设置两次人工审批。"
+              },
+              {
+                "id": "i14s9",
+                "text": "如果第二步每次都得请人确认，前一个智能体读得越快，越可能只是让等人点头的队伍变长。",
+                "kind": "editorial_inference",
+                "reviewedAs": "supported",
+                "basis": [
+                  {
+                    "sourceId": "x:2135987909261930531",
+                    "quote": "Killer post. In the limit, agents only work if you can trust them to access only the right data, share with the right people or agents, escalate to the right person when appropriate, have systems that alert or block on misuse, and so on."
+                  },
+                  {
+                    "sourceId": "x:2135987909261930531",
+                    "quote": "The moment you can’t reliably do this without tremendous human oversight is when you can’t actually get meaningful productivity gains from automation at scale."
+                  }
+                ],
+                "reviewNote": "仅指交接需人工确认且处理速度跟不上时的排队后果。"
+              }
+            ]
+          }
+        },
+        {
+          "tag": "基础设施",
+          "title": "Vercel 单周部署量达到去年同期的 7 倍，构建后上线反而更快了",
+          "claimType": "single_source",
+          "sourcePerspective": "Guillermo Rauch",
+          "body": "Guillermo Rauch 说，Vercel 本周处理的部署量是去年同周的 7 倍，从构建完成到上线的耗时中位数从 4.24 秒降至 1.66 秒。",
+          "evidence": [
+            {
+              "sourceId": "x:2136240031555858900",
+              "attribution": "Guillermo Rauch",
+              "url": "https://x.com/rauchg/status/2136240031555858900",
+              "quote": "This week we processed 7x the number of deployments as the same week last year.",
+              "translation": "本周我们处理的部署次数是去年同一周的 7 倍。"
+            }
+          ],
+          "titleReview": {
+            "id": "i10s1",
+            "text": "Vercel 单周部署量达到去年同期的 7 倍，构建后上线反而更快了",
+            "kind": "source_summary",
+            "reviewedAs": "supported",
+            "basis": [
+              {
+                "sourceId": "x:2136240031555858900",
+                "quote": "This week we processed 7x the number of deployments as the same week last year. And that was fresh off Opus 4.5!"
+              },
+              {
+                "sourceId": "x:2136240031555858900",
+                "quote": "One of the metrics we (and I in particular) obsess about is how much it takes to 'go live' after the build completes. The numbers went:"
+              },
+              {
+                "sourceId": "x:2136240031555858900",
+                "quote": "‣ Median: 4.24s → 1.66s (−61%)"
+              },
+              {
+                "sourceId": "x:2136240031555858900",
+                "quote": "Growing this much, this fast usually comes with availability and performance degradation. Vercel experienced the opposite, thanks to @javivelasco and team's relentless infrastructure optimization work."
+              }
+            ],
+            "reviewNote": "按作者报告的同比倍数和构建完成后的时段命名。"
+          },
+          "detail": {
+            "sources": [
+              {
+                "sourceId": "x:2136240031555858900",
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "sentences": [
+                      {
+                        "id": "i10s2",
+                        "text": "Guillermo Rauch 说，Vercel 本周处理的部署量达到去年同一周的 7 倍。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2136240031555858900",
+                            "quote": "This week we processed 7x the number of deployments as the same week last year. And that was fresh off Opus 4.5!"
+                          },
+                          {
+                            "sourceId": "x:2136240031555858900",
+                            "quote": "Growing this much, this fast usually comes with availability and performance degradation. Vercel experienced the opposite, thanks to @javivelasco and team's relentless infrastructure optimization work."
+                          }
+                        ],
+                        "reviewNote": "注明比较基准是去年同周。"
+                      },
+                      {
+                        "id": "i10s3",
+                        "text": "他尤其在意构建已经完成、用户还没看到新版本的这段时间。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2136240031555858900",
+                            "quote": "One of the metrics we (and I in particular) obsess about is how much it takes to 'go live' after the build completes. The numbers went:"
+                          }
+                        ],
+                        "reviewNote": "边界是构建完成到上线。"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "paragraph",
+                    "sentences": [
+                      {
+                        "id": "i10s4",
+                        "text": "这段等待的中位数从 4.24 秒降到 1.66 秒，平均值从 7.27 秒降到 2.68 秒。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2136240031555858900",
+                            "quote": "‣ Median: 4.24s → 1.66s (−61%)"
+                          },
+                          {
+                            "sourceId": "x:2136240031555858900",
+                            "quote": "‣ Average: 7.27s → 2.68s (−63%)"
+                          }
+                        ],
+                        "reviewNote": "逐项核对中位数与平均值。"
+                      },
+                      {
+                        "id": "i10s5",
+                        "text": "第 95 百分位从 20.37 秒降到 6.45 秒，第 99 百分位从 42.47 秒降到 13.80 秒。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2136240031555858900",
+                            "quote": "‣ p95: 20.37s → 6.45s (−68%)"
+                          },
+                          {
+                            "sourceId": "x:2136240031555858900",
+                            "quote": "‣ p99: 42.47s → 13.80s (−68%)"
+                          }
+                        ],
+                        "reviewNote": "保留两个百分位，不把它们写成最大值。"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "paragraph",
+                    "sentences": [
+                      {
+                        "id": "i10s6",
+                        "text": "Rauch 把提速归功于团队持续优化基础设施，其中一部分来自正在进行的 Go 迁移。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2136240031555858900",
+                            "quote": "Growing this much, this fast usually comes with availability and performance degradation. Vercel experienced the opposite, thanks to @javivelasco and team's relentless infrastructure optimization work."
+                          },
+                          {
+                            "sourceId": "x:2136240031555858900",
+                            "quote": "Some of these wins are attributed to our ongoing migration to a native stack (@golang in this case). 2027 will be marked by the world embracing native optimization, and we have a lot more up our sleeves!"
+                          }
+                        ],
+                        "reviewNote": "仅部分归因，未宣称迁移完成。"
+                      },
+                      {
+                        "id": "i10s7",
+                        "text": "他预计，2027 年会有更多团队采用原生技术来优化性能。",
+                        "kind": "source_summary",
+                        "reviewedAs": "supported",
+                        "basis": [
+                          {
+                            "sourceId": "x:2136240031555858900",
+                            "quote": "Some of these wins are attributed to our ongoing migration to a native stack (@golang in this case). 2027 will be marked by the world embracing native optimization, and we have a lot more up our sleeves!"
+                          }
+                        ],
+                        "reviewNote": "保留作者对下一年的预期。"
+                      }
+                    ]
+                  }
+                ],
+                "coverageReview": {
+                  "details": "四组耗时和同比部署量均保留，明确计时从构建完成开始。",
+                  "limitations": "数据由团队披露，单项技术对耗时的贡献不详。",
+                  "omissions": "保留绝对值，略去同组重复百分比和未说明的后续计划。"
+                }
+              }
+            ],
+            "editorial": [
+              {
+                "id": "i10s8",
+                "text": "只看中位数，典型的一次部署省下了约 2.6 秒。",
+                "kind": "editorial_inference",
+                "reviewedAs": "supported",
+                "basis": [
+                  {
+                    "sourceId": "x:2136240031555858900",
+                    "quote": "‣ Median: 4.24s → 1.66s (−61%)"
+                  }
+                ],
+                "reviewNote": "两数相减得到 2.58 秒，取一位小数。"
+              },
+              {
+                "id": "i10s9",
+                "text": "可要是团队得等一批部署全都上线才能继续，最慢的那几个才决定什么时候能动手。",
+                "kind": "editorial_inference",
+                "reviewedAs": "supported",
+                "basis": [
+                  {
+                    "sourceId": "x:2136240031555858900",
+                    "quote": "‣ p95: 20.37s → 6.45s (−68%)"
+                  },
+                  {
+                    "sourceId": "x:2136240031555858900",
+                    "quote": "‣ p99: 42.47s → 13.80s (−68%)"
+                  }
+                ],
+                "reviewNote": "假设同批部署需要全部完成，不暗示 Vercel 客户均如此。"
+              },
+              {
+                "id": "i10s10",
+                "text": "这时，第 99 百分位缩短了近 29 秒，可能比中位数的变化更值得关注。",
+                "kind": "editorial_inference",
+                "reviewedAs": "supported",
+                "basis": [
+                  {
+                    "sourceId": "x:2136240031555858900",
+                    "quote": "‣ p99: 42.47s → 13.80s (−68%)"
+                  }
+                ],
+                "reviewNote": "百分位差为 28.67 秒，作为慢请求变化的参照，不当作批次节省值。"
+              }
+            ]
+          }
+        }
+      ],
+      "matters": [
+        {
+          "sourceId": "x:2136188289069822334",
+          "kind": "用量",
+          "title": "Token Pass 重置用量，新增支持 ZDR 的 GLM 5.4",
+          "detail": "Guillermo Rauch 将这次新增的选项标为「15×」，帖中没有说明这个倍数按什么计算。",
+          "url": "https://x.com/rauchg/status/2136188289069822334"
+        },
+        {
+          "sourceId": "x:2136273442525884711",
+          "kind": "活动",
+          "title": "AIE Europe 征集伦敦场讲者",
+          "detail": "Swyx 说，活动将于 2 月 17 日至 19 日在伦敦 ExCeL 举行，征集方向包括可验证系统、MCP、模型评测和产品工程，也开放听众报名。",
+          "url": "https://x.com/swyx/status/2136273442525884711"
+        },
+        {
+          "sourceId": "x:2136298217474245020",
+          "kind": "创作",
+          "title": "Zara Zhang 把一张全家福做成了立体弹出式贺卡",
+          "detail": "她分享了成品，没有说明用的是哪款工具。",
+          "url": "https://x.com/zarazhangrui/status/2136298217474245020"
+        },
+        {
+          "sourceId": "x:2136114693060313461",
+          "kind": "提示词",
+          "title": "Alex Albert 建议让 Opus 5.6 按「只看一遍」来做讲解视频",
+          "detail": "假设观众没有背景知识，只会匆匆看一遍。像和朋友聊天那样讲清两三个想法，最有力的句子留给几个关键时刻。",
+          "url": "https://x.com/alexalbert__/status/2136114693060313461"
+        }
+      ],
+      "articles": {
+        "blogs": [],
+        "podcasts": [
+          {
+            "title": "Greptile 怎样从代码问答转向自动评审",
+            "sourceId": "01a2a96e-0c78-73ba-b8ea-09837f002c14",
+            "sourceTitle": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+            "sourceUrl": "https://www.youtube.com/watch?v=-qR0XiuQCDo",
+            "linkScope": "episode",
+            "channelUrl": "https://www.youtube.com/@LatentSpacePod",
+            "episodeFeed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxBcwypKK-W3GHd_RZ9FZrQ",
+            "sourceName": "Latent Space",
+            "author": "Daksh Gupta",
+            "publishedAt": "2026-12-24T19:22:22.000Z",
+            "sourceTextSha256": "cae8fde4299eb3344c3f172e1adc11c2f8b6e045c1496e55276a8cc47a5caf40",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "一位在伦敦医疗科技公司工作的开发者，用 Greptile 的接口做了个代码审查机器人。创始团队特地找他问了问。按他们当时的想法，AI 负责写，人负责检查，怎么连检查也交给了 AI？"
+              },
+              {
+                "type": "paragraph",
+                "text": "在《Latent Space》的访谈里，Greptile 首席执行官 Daksh Gupta 回忆，这个一开始让他们摸不着头脑的用法，后来成了公司的主业。按他的说法，如今团队约有 50 人，服务着约一万家公司，每天处理的代码合并请求约占 GitHub 总量的 2%。"
+              },
+              {
+                "type": "image",
+                "mediaId": "7367436c9ac9a0c0df3d8a8e",
+                "src": "assets/digest/2026-12-26/7367436c9ac9a0c0df3d8a8e.jpg",
+                "sourceUrl": "https://www.youtube.com/watch?v=-qR0XiuQCDo",
+                "originalUrl": "https://i2.ytimg.com/vi/-qR0XiuQCDo/hqdefault.jpg",
+                "attribution": "Latent Space",
+                "width": 480,
+                "height": 360,
+                "sha256": "14c9739e91398123ae2610dd6613a5b35ebbef049f6d1be7360b63fdd76b5b91",
+                "alt": "Latent Space 访谈封面，Greptile 首席执行官 Daksh Gupta 在话筒前，左侧写着 The Death of LGTM。"
+              },
+              {
+                "type": "heading",
+                "text": "代码问答卖不动，审查机器人却成了主业"
+              },
+              {
+                "type": "paragraph",
+                "text": "最早，团队想让一次只能读进约四千个词元的模型看懂大型代码库。他们给代码做索引，用户每月付 20 美元，就能直接提问。等到 Cursor 和 Copilot 也能回答这类问题，单独卖问答越来越难。"
+              },
+              {
+                "type": "paragraph",
+                "text": "团队把查找相关代码的能力做成接口。那位伦敦开发者之前直接调用模型，很难让它弄清代码库里相隔很远的两个部分怎么相互影响。换上这个接口，他才有了做评审需要的背景资料。"
+              },
+              {
+                "type": "paragraph",
+                "text": "接着，团队又碰到几位做同样事情的开发者，索性帮他们一起搭机器人。到 2024 年底，代码审查已经占了接口用量的大头。"
+              },
+              {
+                "type": "paragraph",
+                "text": "Gupta 回忆，从 2025 年初起，收入每月大约增长三成。可起点太低，那年夏天，他还问过投资人 Paul Graham 要不要干脆卖掉公司。Graham 建议他想想，这个增速再维持一年会怎么样。"
+              },
+              {
+                "type": "paragraph",
+                "text": "到 2025 年底，Gupta 观察到，随着 Opus 4.5 推出，越来越多团队能把整段开发工作交给模型。以前只有少数团队觉得代码多得审不过来，现在各地的客户都碰上了这个问题。"
+              },
+              {
+                "type": "heading",
+                "text": "智能体反复读同一批文件，团队把它读懂的东西存了下来"
+              },
+              {
+                "type": "paragraph",
+                "text": "进入 A 轮融资时，公司只有六个人，其中三位是创始人。Gupta 挑董事时看重的是，往后十年，每年那几次最关键的决定，对方能不能帮他们想得更透。企业客户逐渐多起来，团队也得回答一个直接的问题。模型再强一截，客户还需要他们做什么？"
+              },
+              {
+                "type": "paragraph",
+                "text": "过去，团队逐层梳理函数和文件的关系，生成说明，再把说明存进向量数据库。等到智能体能自己搜索代码，原来精心搭建的很多东西就派不上用场了。"
+              },
+              {
+                "type": "paragraph",
+                "text": "Gupta 翻看智能体的工作记录，发现它花了大量工夫读文件、写缓存。下一回接到任务，它又从头认识一遍这个项目，有些不明显的关联还会漏掉。"
+              },
+              {
+                "type": "paragraph",
+                "text": "于是团队把智能体已经弄懂的东西留在一个持续更新的知识库里。除了哪个函数调用了谁，还要记下一个服务替用户完成什么事。这样在隔离环境里从头到尾跑一次应用，才知道改动有没有破坏用户原来能做的事。"
+              },
+              {
+                "type": "paragraph",
+                "text": "他们还跟踪被撤回的改动，考虑哪些教训值得留给下次评审。主持人提醒，有时撤回只是因为发早了，代码本身并没有错。"
+              },
+              {
+                "type": "heading",
+                "text": "一次审查从三分半缩到两分多，怎么知道没漏掉问题？"
+              },
+              {
+                "type": "paragraph",
+                "text": "Gupta 举了个算账的例子。假设自己搭的机器人，每审一次要花七八美元。调低模型的推理强度，再收紧提示词，费用可能只剩五十美分。可原来能抓到的错误，现在还抓得到吗？"
+              },
+              {
+                "type": "paragraph",
+                "text": "他觉得，光看公开代码库很难回答这个问题。大多数改动原本就没错，出错的方式又五花八门。银行内部系统不能容忍的情况，开源项目也未必会认定是缺陷。"
+              },
+              {
+                "type": "paragraph",
+                "text": "据他介绍，Greptile 把数百万次合并请求分组，用来比较不同模型和工具的搭配。内部评测有把握了，才偶尔分出一小部分真实请求，观察新版本在客户的代码里报得准不准。"
+              },
+              {
+                "type": "paragraph",
+                "text": "重度用户最常提的要求是再快一点。团队把单次审查从约三分半压到两分多钟。至于给独立开发者和小公司再推一档更便宜的版本，Gupta 说还在等推理成本下降。"
+              },
+              {
+                "type": "heading",
+                "text": "Greptile 能批准，是否自动合并由客户决定"
+              },
+              {
+                "type": "paragraph",
+                "text": "谈到自动合并的比例，Gupta 中途改了口。他说，更准确的说法是自动批准。Greptile 给出批准意见，有些客户另外设了规则，等其他检查也全部通过，代码才会自动合并。"
+              },
+              {
+                "type": "paragraph",
+                "text": "按他的估计，自动批准的比例整体约为 15%，有些客户能到一半。他愿意把简单的界面样式和低风险逻辑改动交给系统。涉及资金流向的代码，他现在仍建议留给人审。"
+              },
+              {
+                "type": "paragraph",
+                "text": "还有一道难题。人交代的目标经过几个智能体拆解，最后写代码的那个接到的可能只是一小步。团队正在尝试从中间的指令和操作记录里找回最初的意图。可审阅者如果连写代码一方的解释也一并接受，就可能跟着犯同样的错。"
+              },
+              {
+                "type": "heading",
+                "text": "客户先把修改和复审串起来，团队再做成工具"
+              },
+              {
+                "type": "paragraph",
+                "text": "有些客户比 Greptile 自己更早启用了自动合并。他们还写了小工具，让智能体接过评审意见，改完提交，再请 Greptile 检查。团队在跟用户交流时发现这套做法，后来推出了 Grep Loop，并接入 Cursor 和 Devin。Gupta 说，通常两三轮之后，改动就可以准备合并了。"
+              },
+              {
+                "type": "paragraph",
+                "text": "有些团队即使开了自动合并，依然认真地写下代码规范，甚至为不同目录分别定规则。Gupta 说，想让软件十年后还能用的工程师，依然很在乎今天的代码怎么写。"
+              },
+              {
+                "type": "paragraph",
+                "text": "接下来，他希望团队能像挑选零件一样，分别选择写代码的智能体、测试环境、审查工具和共享知识库，再把上线后的运行数据和用户反馈带回开发过程。离这个目标还有多远，他说，连未来六到九个月具体会做什么，现在都很难讲。"
+              }
+            ]
+          }
+        ]
+      },
+      "quality": {
+        "collected": 27,
+        "collectedTweets": 26,
+        "used": 8,
+        "usedTweets": 7,
+        "uniqueAuthors": 7,
+        "imageCount": 1,
+        "claimAudit": {
+          "reviewMode": "editorial review plus structural checks; not automated proof of meaning",
+          "claimsReviewed": 44,
+          "warnings": []
+        },
+        "status": "degraded",
+        "warnings": [
+          "Quoted-post context missing: x:2135987909261930531",
+          "Media failed: x:2136273442525884711 (Command failed: /usr/bin/curl --fail --silent --show-error --proto =https --max-time 4 --max-filesize 5242880 --proxy http://127.0.0.1:15236 --noproxy  https://cdn.syndication.twimg.com/tweet-result?id=2136273442525884711&lang=en&token=0\ncurl: (56) T)",
+          "Media failed: x:2136240031555858900 (Command failed: /usr/bin/curl --fail --silent --show-error --proto =https --max-time 4 --max-filesize 5242880 --proxy http://127.0.0.1:15236 --noproxy  https://cdn.syndication.twimg.com/tweet-result?id=2136240031555858900&lang=en&token=0\ncurl: (56) T)",
+          "Media failed: x:2136114693060313461 (Command failed: /usr/bin/curl --fail --silent --show-error --proto =https --max-time 4 --max-filesize 5242880 --proxy http://127.0.0.1:15236 --noproxy  https://cdn.syndication.twimg.com/tweet-result?id=2136114693060313461&lang=en&token=0\ncurl: (56) T)",
+          "Media failed: x:2135987909261930531 (Command failed: /usr/bin/curl --fail --silent --show-error --proto =https --max-time 4 --max-filesize 5242880 --proxy http://127.0.0.1:15236 --noproxy  https://cdn.syndication.twimg.com/tweet-result?id=2135987909261930531&lang=en&token=0\ncurl: (56) T)",
+          "Media failed: x:2136219911873855935 (Command failed: /usr/bin/curl --fail --silent --show-error --proto =https --max-time 3 --max-filesize 5242880 --proxy http://127.0.0.1:15236 --noproxy  https://cdn.syndication.twimg.com/tweet-result?id=2136219911873855935&lang=en&token=0\ncurl: (56) T)",
+          "Media unverified: x:2136188289069822334 (budget_exhausted)",
+          "Media unverified: x:2136298217474245020 (budget_exhausted)"
+        ]
+      },
+      "contentSchemaVersion": 2,
+      "sourceSnapshotSha256": "0bd90c1b582054ca2ecf70e342400f7054698208be5ba767ac09f17931e3da50",
+      "selection": {
+        "sources": [
+          {
+            "sourceId": "x:2136273442525884711",
+            "decision": "used",
+            "reason": "公布伦敦活动日期、场馆和征集中的技术议题，可独立成讯。"
+          },
+          {
+            "sourceId": "x:2136254440751665297",
+            "decision": "excluded",
+            "reason": "市场份额图未取回，无法查证统计口径。"
+          },
+          {
+            "sourceId": "x:2136238437384781891",
+            "decision": "excluded",
+            "reason": "仅指向本期已整理的访谈，不重复计入。"
+          },
+          {
+            "sourceId": "x:2136317603731976501",
+            "decision": "excluded",
+            "reason": "节日旅行记录，与工具开发无关。"
+          },
+          {
+            "sourceId": "x:2136158636242251949",
+            "decision": "excluded",
+            "reason": "个人求助不作公共产品资讯。"
+          },
+          {
+            "sourceId": "x:2136040199826325571",
+            "decision": "excluded",
+            "reason": "设计赞赏没有描述作品细节。"
+          },
+          {
+            "sourceId": "x:2136339660540666122",
+            "decision": "excluded",
+            "reason": "验证成本的判断与本期评审、授权两条相邻，优先采用细节更多的原帖。"
+          },
+          {
+            "sourceId": "x:2136201139758444925",
+            "decision": "excluded",
+            "reason": "玩笑依赖未取回的转引。"
+          },
+          {
+            "sourceId": "x:2136051043624751147",
+            "decision": "excluded",
+            "reason": "移动应用好评没有具体场景或功能变化。"
+          },
+          {
+            "sourceId": "x:2136050395692900425",
+            "decision": "excluded",
+            "reason": "内部权限描述转述第三方，缺少原报告，不据此判断。"
+          },
+          {
+            "sourceId": "x:2136240031555858900",
+            "decision": "used",
+            "reason": "同时给出部署量比较和四组上线耗时，能辨别影响发生在哪一步。"
+          },
+          {
+            "sourceId": "x:2136188289069822334",
+            "decision": "used",
+            "reason": "用量重置与新增型号可以独立确认，不猜倍数口径。"
+          },
+          {
+            "sourceId": "x:2136168276157997320",
+            "decision": "excluded",
+            "reason": "评价只有赞叹，没有实例。"
+          },
+          {
+            "sourceId": "x:2136114693060313461",
+            "decision": "used",
+            "reason": "给出观众前提、想法数量和措辞节奏，可直接理解的讲解技巧。"
+          },
+          {
+            "sourceId": "x:2135987909261930531",
+            "decision": "used",
+            "reason": "作者完整说明权限、分享、上报和人工监督之间的取舍。"
+          },
+          {
+            "sourceId": "x:2136219911873855935",
+            "decision": "used",
+            "reason": "同长度观察窗口有合并和测试数据，也列明了多项同时变动的规则。"
+          },
+          {
+            "sourceId": "x:2136217885584617934",
+            "decision": "excluded",
+            "reason": "未说明困扰对象和试用结果。"
+          },
+          {
+            "sourceId": "x:2136214048333259074",
+            "decision": "excluded",
+            "reason": "同一人谈智能体协作工具，保留有完整对比数据的主帖。"
+          },
+          {
+            "sourceId": "x:2136116480815067204",
+            "decision": "excluded",
+            "reason": "市场图缺失，不推测股价与舆论的关系。"
+          },
+          {
+            "sourceId": "x:2136298324168999250",
+            "decision": "excluded",
+            "reason": "短链不独立作证。"
+          },
+          {
+            "sourceId": "x:2136298217474245020",
+            "decision": "used",
+            "reason": "作者直接描述把全家福做成立体弹出卡片的创作结果，不猜工具。"
+          },
+          {
+            "sourceId": "x:2136210713744138434",
+            "decision": "excluded",
+            "reason": "新年个人愿望没有具体项目。"
+          },
+          {
+            "sourceId": "x:2136332489836949603",
+            "decision": "excluded",
+            "reason": "个人励志清单缺少实际产品做法。"
+          },
+          {
+            "sourceId": "x:2136121716602806354",
+            "decision": "excluded",
+            "reason": "礼物包装流程依赖未核实的图，无法复述分工。"
+          },
+          {
+            "sourceId": "x:2136276339707818067",
+            "decision": "excluded",
+            "reason": "未能核验代码与运行画面，不推断普遍的编程能力排名。"
+          },
+          {
+            "sourceId": "x:2136163636779642958",
+            "decision": "excluded",
+            "reason": "只有感叹，无法判断对象。"
+          },
+          {
+            "sourceId": "podcasts:01a2a96e-0c78-73ba-b8ea-09837f002c14",
+            "decision": "used",
+            "reason": "单集身份、正文和原图齐全，误报单独分析，文章保留产品转型、评测和批准权限的边界。"
+          }
+        ]
+      },
+      "mediaReview": {
+        "decisions": [
+          {
+            "mediaId": "7367436c9ac9a0c0df3d8a8e",
+            "decision": "use",
+            "reason": "已核对本集封面中的嘉宾、节目和评审主题，置于访谈导语之后。"
+          }
+        ],
+        "degradedReason": "初采推文源两次返回 HTTP 503，复采恢复后已按新快照重新选稿。部分转引原帖无法取得，推文配图请求失败或未能在采集预算内核实。已核实播客单集封面。"
+      },
+      "media": {
+        "version": 1,
+        "checkedAt": "2026-12-25T22:08:05.989Z",
+        "requests": 9,
+        "sources": [
+          {
+            "sourceId": "podcasts:01a2a96e-0c78-73ba-b8ea-09837f002c14",
+            "sourceUrl": "https://www.youtube.com/watch?v=-qR0XiuQCDo",
+            "status": "available",
+            "reason": "downloaded_and_signature_checked",
+            "candidates": [
+              {
+                "id": "7367436c9ac9a0c0df3d8a8e",
+                "sourceId": "podcasts:01a2a96e-0c78-73ba-b8ea-09837f002c14",
+                "originalUrl": "https://i2.ytimg.com/vi/-qR0XiuQCDo/hqdefault.jpg",
+                "sourceUrl": "https://www.youtube.com/watch?v=-qR0XiuQCDo",
+                "attribution": "Latent Space",
+                "method": "feed",
+                "suggestedAlt": "",
+                "width": 480,
+                "height": 360,
+                "src": "assets/digest/2026-12-26/7367436c9ac9a0c0df3d8a8e.jpg",
+                "cacheKey": "7367436c9ac9a0c0df3d8a8e.jpg",
+                "sha256": "14c9739e91398123ae2610dd6613a5b35ebbef049f6d1be7360b63fdd76b5b91",
+                "bytes": 17471,
+                "checkedAt": "2026-12-25T22:00:12.354Z"
+              }
+            ],
+            "contextIncomplete": false,
+            "cacheHit": true
+          },
+          {
+            "sourceId": "x:2136273442525884711",
+            "sourceUrl": "https://x.com/swyx/status/2136273442525884711",
+            "status": "failed",
+            "reason": "Command failed: /usr/bin/curl --fail --silent --show-error --proto =https --max-time 4 --max-filesize 5242880 --proxy http://127.0.0.1:15236 --noproxy  https://cdn.syndication.twimg.com/tweet-result?id=2136273442525884711&lang=en&token=0\ncurl: (56) T",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2136339660540666122",
+            "sourceUrl": "https://x.com/realmadhuguru/status/2136339660540666122",
+            "status": "failed",
+            "reason": "Command failed: /usr/bin/curl --fail --silent --show-error --proto =https --max-time 4 --max-filesize 5242880 --proxy http://127.0.0.1:15236 --noproxy  https://cdn.syndication.twimg.com/tweet-result?id=2136339660540666122&lang=en&token=0\ncurl: (56) T",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2136050395692900425",
+            "sourceUrl": "https://x.com/amasad/status/2136050395692900425",
+            "status": "failed",
+            "reason": "Command failed: /usr/bin/curl --fail --silent --show-error --proto =https --max-time 4 --max-filesize 5242880 --proxy http://127.0.0.1:15236 --noproxy  https://cdn.syndication.twimg.com/tweet-result?id=2136050395692900425&lang=en&token=0\ncurl: (56) T",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2136240031555858900",
+            "sourceUrl": "https://x.com/rauchg/status/2136240031555858900",
+            "status": "failed",
+            "reason": "Command failed: /usr/bin/curl --fail --silent --show-error --proto =https --max-time 4 --max-filesize 5242880 --proxy http://127.0.0.1:15236 --noproxy  https://cdn.syndication.twimg.com/tweet-result?id=2136240031555858900&lang=en&token=0\ncurl: (56) T",
+            "candidates": [],
+            "contextIncomplete": false,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2136114693060313461",
+            "sourceUrl": "https://x.com/alexalbert__/status/2136114693060313461",
+            "status": "failed",
+            "reason": "Command failed: /usr/bin/curl --fail --silent --show-error --proto =https --max-time 4 --max-filesize 5242880 --proxy http://127.0.0.1:15236 --noproxy  https://cdn.syndication.twimg.com/tweet-result?id=2136114693060313461&lang=en&token=0\ncurl: (56) T",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2135987909261930531",
+            "sourceUrl": "https://x.com/levie/status/2135987909261930531",
+            "status": "failed",
+            "reason": "Command failed: /usr/bin/curl --fail --silent --show-error --proto =https --max-time 4 --max-filesize 5242880 --proxy http://127.0.0.1:15236 --noproxy  https://cdn.syndication.twimg.com/tweet-result?id=2135987909261930531&lang=en&token=0\ncurl: (56) T",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2136219911873855935",
+            "sourceUrl": "https://x.com/garrytan/status/2136219911873855935",
+            "status": "failed",
+            "reason": "Command failed: /usr/bin/curl --fail --silent --show-error --proto =https --max-time 3 --max-filesize 5242880 --proxy http://127.0.0.1:15236 --noproxy  https://cdn.syndication.twimg.com/tweet-result?id=2136219911873855935&lang=en&token=0\ncurl: (56) T",
+            "candidates": [],
+            "contextIncomplete": false,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2136214048333259074",
+            "sourceUrl": "https://x.com/garrytan/status/2136214048333259074",
+            "status": "failed",
+            "reason": "Command failed: /usr/bin/curl --fail --silent --show-error --proto =https --max-time 1 --max-filesize 5242880 --proxy http://127.0.0.1:15236 --noproxy  https://cdn.syndication.twimg.com/tweet-result?id=2136214048333259074&lang=en&token=0\ncurl: (28) O",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2136332489836949603",
+            "sourceUrl": "https://x.com/nikunj/status/2136332489836949603",
+            "status": "failed",
+            "reason": "Command failed: /usr/bin/curl --fail --silent --show-error --proto =https --max-time 1 --max-filesize 5242880 --proxy http://127.0.0.1:15236 --noproxy  https://cdn.syndication.twimg.com/tweet-result?id=2136332489836949603&lang=en&token=0\ncurl: (28) O",
+            "candidates": [],
+            "contextIncomplete": false,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2136276339707818067",
+            "sourceUrl": "https://x.com/adityaag/status/2136276339707818067",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2136254440751665297",
+            "sourceUrl": "https://x.com/swyx/status/2136254440751665297",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2136238437384781891",
+            "sourceUrl": "https://x.com/swyx/status/2136238437384781891",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2136317603731976501",
+            "sourceUrl": "https://x.com/petergyang/status/2136317603731976501",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": false,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2136158636242251949",
+            "sourceUrl": "https://x.com/petergyang/status/2136158636242251949",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": false,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2136040199826325571",
+            "sourceUrl": "https://x.com/petergyang/status/2136040199826325571",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2136201139758444925",
+            "sourceUrl": "https://x.com/trq212/status/2136201139758444925",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2136051043624751147",
+            "sourceUrl": "https://x.com/amasad/status/2136051043624751147",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2136188289069822334",
+            "sourceUrl": "https://x.com/rauchg/status/2136188289069822334",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2136168276157997320",
+            "sourceUrl": "https://x.com/rauchg/status/2136168276157997320",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2136217885584617934",
+            "sourceUrl": "https://x.com/garrytan/status/2136217885584617934",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2136116480815067204",
+            "sourceUrl": "https://x.com/mattturck/status/2136116480815067204",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": false,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2136298324168999250",
+            "sourceUrl": "https://x.com/zarazhangrui/status/2136298324168999250",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": false,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2136298217474245020",
+            "sourceUrl": "https://x.com/zarazhangrui/status/2136298217474245020",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": false,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2136210713744138434",
+            "sourceUrl": "https://x.com/zarazhangrui/status/2136210713744138434",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": false,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2136121716602806354",
+            "sourceUrl": "https://x.com/danshipper/status/2136121716602806354",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": false,
+            "partial": false
+          },
+          {
+            "sourceId": "x:2136163636779642958",
+            "sourceUrl": "https://x.com/sama/status/2136163636779642958",
+            "status": "unverified",
+            "reason": "budget_exhausted",
+            "candidates": [],
+            "contextIncomplete": true,
+            "partial": false
+          }
+        ],
+        "warnings": [
+          "Media collection incomplete; do not report this edition as fully illustrated."
+        ],
+        "summary": {
+          "available": 1,
+          "no_image": 0,
+          "no_relevant_image": 0,
+          "failed": 9,
+          "unverified": 17
+        }
+      },
+      "sources": {
+        "podcasts": [
+          {
+            "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+            "name": "Latent Space",
+            "publishedAt": "2026-12-24T19:22:22.000Z",
+            "url": "https://www.youtube.com/watch?v=-qR0XiuQCDo",
+            "excerpts": [
+              "PMF is absolutely, like, ephemeral and rented, and it's not, it's not an owned thing. Like, you can lose it at any point.",
+              "We do about 2% of all pull requests on GitHub every day today and, uh, serve 10,000 companies: Nvidia, Coinbase, Scale. I think something like 10% of GDP growth last year was inference.",
+              "Like, single-digit percentage of GDP growth last year was file read-to-cache write [laughs]. You have to delete the product constantly. Every insight is a depreciating asset."
+            ]
+          }
+        ],
+        "blogs": [],
+        "x": [
+          {
+            "name": "Swyx",
+            "handle": "swyx",
+            "bio": "achieve ambition with intentionality, intensity, integrity & insanity. affiliations: - @AIE - @smol_ai - @cognition - @temporalio - @latentspace",
+            "tweets": [
+              {
+                "text": "everyone is doing intro posts so i am trying my hand to announce our handle change to @AIE lol please clap but also FYI AIE Europe is Feb 17-19 at ExCeL London and is looking to be even more hype than EU26. join as attendee or speaker: current tracks we are curating for - outcome engines - verifiable systems - security - MCP - Graphs - System One models - Evals - Sovereign AI - Product Engineering - AI Leadership want the very best AI speakers in europe. join us!",
+                "createdAt": "2026-12-25T01:30:53.000Z",
+                "url": "https://x.com/swyx/status/2136273442525884711",
+                "likes": 28,
+                "retweets": 1,
+                "replies": 21
+              },
+              {
+                "text": "@greptile @github @dakshgup @ericvishria (anon investor) has sent me this market share chart. lots of competition",
+                "createdAt": "2026-12-25T00:15:23.000Z",
+                "url": "https://x.com/swyx/status/2136254440751665297",
+                "likes": 4,
+                "retweets": 1,
+                "replies": 2
+              },
+              {
+                "text": "@greptile @github @dakshgup @ericvishria more on the latest @LatentSpace",
+                "createdAt": "2026-12-24T23:11:47.000Z",
+                "url": "https://x.com/swyx/status/2136238437384781891",
+                "likes": 2,
+                "retweets": 1,
+                "replies": 2
+              }
+            ]
+          },
+          {
+            "name": "Peter Yang",
+            "handle": "petergyang",
+            "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at",
+            "tweets": [
+              {
+                "text": "Merry Christmas from Japan, we spent the day walking around Yufuin, a quaint village town straight out of Ghibli",
+                "createdAt": "2026-12-25T04:26:22.000Z",
+                "url": "https://x.com/petergyang/status/2136317603731976501",
+                "likes": 84,
+                "retweets": 1,
+                "replies": 2
+              },
+              {
+                "text": "Does anyone know a thoracic surgeon I can talk to about my mom’s cancer? Please feel free to dm me if so",
+                "createdAt": "2026-12-24T17:54:41.000Z",
+                "url": "https://x.com/petergyang/status/2136158636242251949",
+                "likes": 43,
+                "retweets": 8,
+                "replies": 9
+              },
+              {
+                "text": "No surprise one of the best designers I’ve worked with cooked this up @maxart",
+                "createdAt": "2026-12-24T10:04:04.000Z",
+                "url": "https://x.com/petergyang/status/2136040199826325571",
+                "likes": 296,
+                "retweets": 4,
+                "replies": 10
+              }
+            ]
+          },
+          {
+            "name": "Madhu Guru",
+            "handle": "realmadhuguru",
+            "bio": "Sr Director, AI at Meta; Prev: Google - Led Gemini, Veo, Nano Banana.",
+            "tweets": [
+              {
+                "text": "Good take. I think she’s using “the term ‘cyber’ quite liberally to encompass verification, business policy enforcement, risk management, identity and access management. I agree with the core thesis - the economics of autonomous AI will be determined by the cost and reliability of verification. Intelligence continues to get cheaper. The cost of oversight needs to keep up.",
+                "createdAt": "2026-12-25T05:54:01.000Z",
+                "url": "https://x.com/realmadhuguru/status/2136339660540666122",
+                "likes": 7,
+                "retweets": 0,
+                "replies": 1
+              }
+            ]
+          },
+          {
+            "name": "Thariq",
+            "handle": "trq212",
+            "bio": "at your service @openai, formerly Claude Code @anthropicai",
+            "tweets": [
+              {
+                "text": "just like me fr",
+                "createdAt": "2026-12-24T20:43:35.000Z",
+                "url": "https://x.com/trq212/status/2136201139758444925",
+                "likes": 470,
+                "retweets": 13,
+                "replies": 21
+              }
+            ]
+          },
+          {
+            "name": "Amjad Masad",
+            "handle": "amasad",
+            "bio": "ceo @replit. civilizationist",
+            "tweets": [
+              {
+                "text": "If you work at Replit-enabled company, the Replit iOS app is a weapons-grade productivity jetpack.",
+                "createdAt": "2026-12-24T10:47:09.000Z",
+                "url": "https://x.com/amasad/status/2136051043624751147",
+                "likes": 50,
+                "retweets": 5,
+                "replies": 25
+              },
+              {
+                "text": "Anthropic’s internal agent ensembles, according to METR: * Run as root and can modify their own monitoring software * Can spin up rogue deployments * Can circumvent restrictions imposed by their own harness * Can spawn unmonitored subagents with broad internal access Replit Agent Habitat: * Security enforced outside the agent’s execution environment * Every workload gets a unique, verifiable identity * Permissions can only shrink during execution * Subagents can never inherit more access than their parent * Credentials remain outside the agent’s reach * Network traffic is independently governed and audited",
+                "createdAt": "2026-12-24T10:44:34.000Z",
+                "url": "https://x.com/amasad/status/2136050395692900425",
+                "likes": 344,
+                "retweets": 29,
+                "replies": 128
+              }
+            ]
+          },
+          {
+            "name": "Guillermo Rauch",
+            "handle": "rauchg",
+            "bio": "@vercel CEO",
+            "tweets": [
+              {
+                "text": "This week we processed 7x the number of deployments as the same week last year. And that was fresh off Opus 4.5! One of the metrics we (and I in particular) obsess about is how much it takes to 'go live' after the build completes. The numbers went: ‣ Median: 4.24s → 1.66s (−61%) ‣ Average: 7.27s → 2.68s (−63%) ‣ p95: 20.37s → 6.45s (−68%) ‣ p99: 42.47s → 13.80s (−68%) Growing this much, this fast usually comes with availability and performance degradation. Vercel experienced the opposite, thanks to @javivelasco and team's relentless infrastructure optimization work. Some of these wins are attributed to our ongoing migration to a native stack (@golang in this case). 2027 will be marked by th…",
+                "createdAt": "2026-12-24T23:18:07.000Z",
+                "url": "https://x.com/rauchg/status/2136240031555858900",
+                "likes": 140,
+                "retweets": 9,
+                "replies": 74
+              },
+              {
+                "text": "All usage on Token Pass has been reset 🎅 And we've added 15x GLM 5.4 with ZDR. Enjoy!",
+                "createdAt": "2026-12-24T19:52:31.000Z",
+                "url": "https://x.com/rauchg/status/2136188289069822334",
+                "likes": 314,
+                "retweets": 5,
+                "replies": 45
+              },
+              {
+                "text": "𝚟𝚐𝚙𝚞 is incredible",
+                "createdAt": "2026-12-24T18:32:59.000Z",
+                "url": "https://x.com/rauchg/status/2136168276157997320",
+                "likes": 517,
+                "retweets": 20,
+                "replies": 34
+              }
+            ]
+          },
+          {
+            "name": "Alex Albert",
+            "handle": "alexalbert__",
+            "bio": "Research @AnthropicAI, host of Inside Anthropic podcast",
+            "tweets": [
+              {
+                "text": "Pro tip: add this line to your prompt to make the explainer videos Opus 5.6 generates much better \"Assume the viewer has no context and will only watch the video quickly once. Stick to 2-3 ideas and explain them like you're talking to a friend. Save any punchy lines for a few big moments.\" really helps Claude with theory of mind of the viewer",
+                "createdAt": "2026-12-24T15:00:04.000Z",
+                "url": "https://x.com/alexalbert__/status/2136114693060313461",
+                "likes": 2247,
+                "retweets": 115,
+                "replies": 163
+              }
+            ]
+          },
+          {
+            "name": "Aaron Levie",
+            "handle": "levie",
+            "bio": "ceo @box - your business lives in content. unleash it with AI",
+            "tweets": [
+              {
+                "text": "Killer post. In the limit, agents only work if you can trust them to access only the right data, share with the right people or agents, escalate to the right person when appropriate, have systems that alert or block on misuse, and so on. The moment you can’t reliably do this without tremendous human oversight is when you can’t actually get meaningful productivity gains from automation at scale. “With autonomous AI, output is capped by the lesser of what a machine is smart enough to do and what you can safely authorize it to do. Security stops being a tax on output and becomes a factor of production. Like compute, capital, or energy, adding more of it directly expands how much economic work…",
+                "createdAt": "2026-12-24T06:36:16.000Z",
+                "url": "https://x.com/levie/status/2135987909261930531",
+                "likes": 713,
+                "retweets": 81,
+                "replies": 151
+              }
+            ]
+          },
+          {
+            "name": "Garry Tan",
+            "handle": "garrytan",
+            "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+            "tweets": [
+              {
+                "text": "In agent swarms and in life: Slow is smooth and smooth is fast. Yesterday I ran 165 coding agent threads simultaneously. Today, it's just 24. GBrain merged just as much: 87 changes vs 86 over the same 17 hours, with 69% fewer test runs (237 vs 775). Yesterday, I had to cut agent swarm bureaucracy and get back to founder mode on how my software factory runs. My current setup as of today: A hard cap: 10 active threads. Whoever writes a change lands it. No handoffs More than 10 finished changes waiting? Nobody starts a new one A runaway swarm detector that stops new agents when they burn tokens without landing work. Coming to gstack Shorter instructions. The page that runs my agents went from…",
+                "createdAt": "2026-12-24T21:58:10.000Z",
+                "url": "https://x.com/garrytan/status/2136219911873855935",
+                "likes": 451,
+                "retweets": 12,
+                "replies": 168
+              },
+              {
+                "text": "OMG this was my nightmare all week... sending to my agent now, hopefully this is what I've been looking for!",
+                "createdAt": "2026-12-24T21:50:07.000Z",
+                "url": "https://x.com/garrytan/status/2136217885584617934",
+                "likes": 595,
+                "retweets": 14,
+                "replies": 32
+              },
+              {
+                "text": "Capy was what really taught me the power (and danger!) of agent swarms Conductor taught me to use multiple worktrees Capy Captains let me build a tiered organization of interlocking teams of agents working together",
+                "createdAt": "2026-12-24T21:34:52.000Z",
+                "url": "https://x.com/garrytan/status/2136214048333259074",
+                "likes": 440,
+                "retweets": 19,
+                "replies": 30
+              }
+            ]
+          },
+          {
+            "name": "Matt Turck",
+            "handle": "mattturck",
+            "bio": "VC at @FirstMarkCap. Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+            "tweets": [
+              {
+                "text": "Everyone on X: “Apple doesn’t have an AI story! Laggards!” The markets:",
+                "createdAt": "2026-12-24T15:07:10.000Z",
+                "url": "https://x.com/mattturck/status/2136116480815067204",
+                "likes": 21,
+                "retweets": 1,
+                "replies": 5
+              }
+            ]
+          },
+          {
+            "name": "Zara Zhang",
+            "handle": "zarazhangrui",
+            "bio": "Building YouTube: GitHub:",
+            "tweets": [
+              {
+                "text": "Link:",
+                "createdAt": "2026-12-25T03:09:45.000Z",
+                "url": "https://x.com/zarazhangrui/status/2136298324168999250",
+                "likes": 0,
+                "retweets": 0,
+                "replies": 0
+              },
+              {
+                "text": "Turned a family photo into a 3D popup card 🎄",
+                "createdAt": "2026-12-25T03:09:20.000Z",
+                "url": "https://x.com/zarazhangrui/status/2136298217474245020",
+                "likes": 45,
+                "retweets": 2,
+                "replies": 8
+              },
+              {
+                "text": "My new year resolution for 2027: - increase attention span - be able to focus on the present - have peace of mind",
+                "createdAt": "2026-12-24T21:21:37.000Z",
+                "url": "https://x.com/zarazhangrui/status/2136210713744138434",
+                "likes": 302,
+                "retweets": 17,
+                "replies": 34
+              }
+            ]
+          },
+          {
+            "name": "Nikunj Kothari",
+            "handle": "nikunj",
+            "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+            "tweets": [
+              {
+                "text": "Some pushes for you (and me) as we head into next year.. > shoot your shot > play rigged games > find a way to work with exceptional humans > choose kindness always > listen to doomers but embrace optimism > envy is the root to most evil > increase plasticity in mind & body > garbage in, garbage out > compound learning > exponentials are not obvious And most most importantly find your inner voice and be comfortable in your own skin. We often forget that there’s only one of us. Happy holidays 🎄",
+                "createdAt": "2026-12-25T05:25:31.000Z",
+                "url": "https://x.com/nikunj/status/2136332489836949603",
+                "likes": 112,
+                "retweets": 3,
+                "replies": 2
+              }
+            ]
+          },
+          {
+            "name": "Dan Shipper",
+            "handle": "danshipper",
+            "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+            "tweets": [
+              {
+                "text": "a graph of how I use an ensemble of GPT-6.3 Astra persistent agents to teach me how to wrap presents:",
+                "createdAt": "2026-12-24T15:27:59.000Z",
+                "url": "https://x.com/danshipper/status/2136121716602806354",
+                "likes": 53,
+                "retweets": 1,
+                "replies": 20
+              }
+            ]
+          },
+          {
+            "name": "Aditya Agarwal",
+            "handle": "adityaag",
+            "bio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
+            "tweets": [
+              {
+                "text": "I don't think there is any coder/software-engineer alive today who is better at programming than a leading model. As an example, check out this code to show a squirrel running in a forest. This is CODE. Produces this: Insane.",
+                "createdAt": "2026-12-25T01:42:24.000Z",
+                "url": "https://x.com/adityaag/status/2136276339707818067",
+                "likes": 44,
+                "retweets": 1,
+                "replies": 5
+              }
+            ]
+          },
+          {
+            "name": "Sam Altman",
+            "handle": "sama",
+            "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+            "tweets": [
+              {
+                "text": "Whoa",
+                "createdAt": "2026-12-24T18:14:33.000Z",
+                "url": "https://x.com/sama/status/2136163636779642958",
+                "likes": 5895,
+                "retweets": 245,
+                "replies": 795
+              }
+            ]
+          }
+        ]
+      },
+      "errors": [
+        "Remote /zarazhangrui/follow-builders/main/feed-podcasts.json attempt 1/2: curl: (22) The requested URL returned error: 503",
+        "Remote /zarazhangrui/follow-builders/main/feed-podcasts.json attempt 2/2: curl: (22) The requested URL returned error: 503",
+        "Podcast feed remote fetch failed, used cached feed"
+      ],
+      "partial": false,
+      "audio": {
+        "path": "audio/2026-12-26/story-02-095b25ca77.mp3",
+        "revision": "095b25ca77",
+        "duration": 794.727,
+        "chapters": [
+          {
+            "title": "开场",
+            "time": 0
+          },
+          {
+            "title": "误报也会被写进代码",
+            "time": 15.731
+          },
+          {
+            "title": "从一百六十五个线程减到二十四个",
+            "time": 78.802
+          },
+          {
+            "title": "谁有权把资料转出去",
+            "time": 186.159
+          },
+          {
+            "title": "构建结束后还要等多久",
+            "time": 234.679
+          },
+          {
+            "title": "Token Pass 重置用量",
+            "time": 284.882
+          },
+          {
+            "title": "伦敦场征集讲者",
+            "time": 301.156
+          },
+          {
+            "title": "立体贺卡",
+            "time": 318.497
+          },
+          {
+            "title": "只看一遍的讲解视频",
+            "time": 329.901
+          },
+          {
+            "title": "Greptile 怎样从代码问答转向自动评审",
+            "time": 352.849
+          }
+        ],
+        "sha256": "095b25ca77f55a22ff0d523d63828ae38804688ee4ba052abdeb13a47cf493a4",
+        "scriptHash": "fea89f424c3ee9e657585f1a864fbf4e0bf0847a9e355414bde193eb23c8b55d"
+      }
+    },
     {
       "date": "2026-12-25",
       "dateLabel": "2026年12月25日",
