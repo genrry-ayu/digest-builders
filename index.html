@@ -313,10 +313,10 @@ body:has(.listen-slot:not([hidden])) .shell {padding-bottom:var(--player-space)}
 @keyframes pod-in {from{opacity:0;transform:translateY(5px) scale(.98)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.pod,.pod *{animation:none!important;transition:none!important}}
 
-#content .cue-target {cursor:pointer;scroll-margin:70px 0 155px}
+#content .cue-target {scroll-margin:70px 0 155px}
 #content .card.speaking > h3,#content .longform .speaking {color:#994536}
-.cue-jump:not(:focus-visible) {position:absolute;width:1px;height:1px;padding:0;border:0;clip-path:inset(50%);overflow:hidden}
-.cue-jump:focus-visible {float:right;color:#994536;background:transparent;border:0;outline:1px solid currentColor}
+.cue-jump {cursor:pointer}
+.cue-jump:focus-visible {outline:1px solid currentColor;outline-offset:3px}
   </style>
 </head>
 <body>
@@ -858,14 +858,22 @@ body:has(.listen-slot:not([hidden])) .shell {padding-bottom:var(--player-space)}
     if(targets.length!==chapters.length){targets=[];return;}
     targets.forEach((el,i)=>{
       if(!el || !chapters[i])return;
-      const btn=document.createElement('button');
-      btn.type='button';btn.className='cue-jump';
-      btn.setAttribute('aria-label','从这里听：'+chapters[i].title);
-      btn.innerHTML='<svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 9v2m4-6v10m4-13v16m4-12v8m4-6v4"/></svg>';
+      const heading=el.querySelector('h3')||el;
+      const title=document.createElement('span');
+      title.className='cue-jump';
+      title.tabIndex=0;
+      title.setAttribute('role','button');
+      title.setAttribute('aria-label','从这里听：'+heading.textContent);
+      title.textContent=heading.textContent;
+      heading.replaceChildren(title);
       el.classList.add('cue-target');
-      (el.querySelector('h3')||el).prepend(btn);
-      el.addEventListener('click',e=>{
-        if(e.target.closest('a,img,video,summary,input') || (e.target.closest('button') && !btn.contains(e.target)) || (!btn.contains(e.target)&& !getSelection().isCollapsed))return;
+      title.addEventListener('keydown',e=>{
+        if(e.key!=='Enter' && e.key!==' ')return;
+        e.preventDefault();
+        if(!e.repeat)title.click();
+      });
+      title.addEventListener('click',e=>{
+        if(e.detail && !getSelection().isCollapsed)return;
         if(!opened)open();
         closeMenus();seek(chapters[i].time);play();
       });
