@@ -93,7 +93,7 @@
     .article-image { width: min(100%, 640px); margin: 20px 0 0; }
     .article-image a { display: block; border-radius: 8px; }
     .article-image img { display: block; width: 100%; height: auto; border-radius: 8px; }
-    /* UI v1.3.9 · Reserve the same full-width frame for the poster and player. */
+    /* UI v1.3.10 · Reserve the same full-width frame for the poster and player. */
     .tweet-clip { scroll-margin-top: 120px; margin: 16px 0 0; width: 100%; }
     .clip-frame { position: relative; isolation: isolate; overflow: hidden; border-radius: 10px; aspect-ratio: var(--ratio); max-height: clamp(220px, 36svh, 320px); background: #ebe8e3; }
     .tweet-clip[data-portrait] .clip-frame { aspect-ratio: auto; height: clamp(220px, 36svh, 320px); }
@@ -590,7 +590,7 @@ body:has(.listen-slot:not([hidden])) .shell {padding-bottom:var(--player-space)}
         return;
       }
       selectedDate = d.date;
-      content.querySelectorAll('.tweet-clip video').forEach(video => video.pause());
+      content.querySelectorAll('.tweet-clip video').forEach(video => { video.pause(); video.dispatchEvent(new Event('digestdispose')); });
       renderDates();
       renderStats(d);
       const listen = document.getElementById('listen');
@@ -634,9 +634,22 @@ body:has(.listen-slot:not([hidden])) .shell {padding-bottom:var(--player-space)}
         close.addEventListener('click',collapse);
       }
       const streams = JSON.parse(button.dataset.streams);
+      const smallest = streams.at(-1);
+      let fallback, objectUrl;
+      function releaseBuffer() {
+        fallback?.abort();
+        if (objectUrl) URL.revokeObjectURL(objectUrl);
+        objectUrl = null;
+      }
+      video.addEventListener('digestdispose',releaseBuffer);
       // Prefer the middle rendition in the compact frame, then try the lightest.
       if (streams.length === 3) streams.push(streams.shift());
       let timer, resumeAt = 0;
+      function reportFailure(message) {
+        collapse();
+        notice.firstChild.textContent = message + ' ';
+        notice.hidden = false;
+      }
       function clearStartup() { clearTimeout(timer); }
       function watchBuffer() {
         clearStartup();
@@ -645,6 +658,7 @@ body:has(.listen-slot:not([hidden])) .shell {padding-bottom:var(--player-space)}
         }, 6000);
       }
       function collapse() {
+        releaseBuffer();
         clearStartup();
         video.pause();
         video.removeAttribute('src');
@@ -654,12 +668,44 @@ body:has(.listen-slot:not([hidden])) .shell {padding-bottom:var(--player-space)}
         video.replaceWith(button);
         button.focus({preventScroll:true});
       }
+      async function trySmallClip() {
+        fallback = new AbortController();
+        progress.disabled = true;
+        progress.textContent = '正在缓冲…';
+        progress.hidden = false;
+        const timeout = setTimeout(() => fallback.abort(), 12000);
+        try {
+          const response = await fetch(smallest,{signal:fallback.signal,credentials:'omit',referrerPolicy:'no-referrer'});
+          if (!response.ok) return reportFailure('视频请求失败（HTTP ' + response.status + '）。');
+          const size = Number(response.headers.get('content-length'));
+          if (!(size > 0 && size <= 8 * 1024 * 1024) || !response.headers.get('content-type')?.startsWith('video/mp4'))
+            return reportFailure('视频源无法直接播放（E4）。');
+          const blob = await response.blob();
+          if (!video.isConnected || fallback.signal.aborted) return;
+          video.src = objectUrl = URL.createObjectURL(blob);
+          requestPlay();
+        } catch (err) {
+          if (video.isConnected) reportFailure(err.name === 'AbortError' ? '视频加载超时。' : '无法连接视频源 video.twimg.com。');
+        } finally {
+          clearTimeout(timeout);
+        }
+      }
       function playNext() {
         clearStartup();
         if (!video.isConnected) return;
         if (!streams.length) {
-          collapse();
-          notice.hidden = false;
+          const code = video.error?.code;
+          if (!fallback && smallest && code !== 3 && video.canPlayType('video/mp4; codecs="avc1.42E01E"')) {
+            trySmallClip();
+            return;
+          }
+          const reason = !video.canPlayType('video/mp4; codecs="avc1.42E01E"')
+            ? '浏览器未声明支持 H.264 视频。'
+            : code === 3 ? '视频解码失败（E3）。'
+            : code === 2 ? '视频网络中断（E2）。'
+            : code === 4 ? '视频源无法访问或格式不支持（E4）。'
+            : '视频加载超时。';
+          reportFailure(reason);
           return;
         }
         resumeAt = video.currentTime || resumeAt;
